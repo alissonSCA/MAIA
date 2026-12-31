@@ -34,7 +34,7 @@
     "href": "cronograma.html",
     "title": "Cronograma 2027",
     "section": "",
-    "text": "Unidade 1: Python como ferramenta para estudar matemática\nSão 40 encontros semanais de 2 horas, 80 horas no total. As datas entram quando o dia da aula e o calendário letivo do campus estiverem definidos.",
+    "text": "Unidade 1: Python como ferramenta para estudar matemática\nSão 40 encontros semanais de 2 horas, 80 horas no total. As aulas são às quartas-feiras à tarde, a partir de 27 de janeiro.\nNo primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes). As datas dos encontros 21 a 40 entram quando sair o calendário de 2027.2.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
     ]
@@ -44,7 +44,7 @@
     "href": "cronograma.html#unidade-1-python-como-ferramenta-para-estudar-matemática",
     "title": "Cronograma 2027",
     "section": "",
-    "text": "Encontro\nData\nTema\nTipo\n\n\n\n\n1\na definir\nOnde está a matemática da IA?\nAula\n\n\n2\na definir\nNúmeros, variáveis e tipos\nAula\n\n\n3\na definir\nFunções: da regra ao código\nAula\n\n\n4\na definir\nNumPy: muitos números de uma vez\nAula\n\n\n5\na definir\nOperações vetorizadas\nAula\n\n\n6\na definir\nGráficos com Matplotlib\nAula\n\n\n7\na definir\nFamílias de funções\nAula\n\n\n8\na definir\nDecidir: estruturas condicionais\nAula\n\n\n9\na definir\nRepetir: laços e aproximações\nAula\n\n\n10\na definir\nAvaliação 1: Python e funções\nAvaliação",
+    "text": "Encontro\nData\nTema\nTipo\n\n\n\n\n1\n27/01\nOnde está a matemática da IA?\nAula\n\n\n2\n03/02\nNúmeros, variáveis e tipos\nAula\n\n\n3\n17/02\nFunções: da regra ao código\nAula\n\n\n4\n24/02\nNumPy: muitos números de uma vez\nAula\n\n\n5\n03/03\nOperações vetorizadas\nAula\n\n\n6\n10/03\nGráficos com Matplotlib\nAula\n\n\n7\n17/03\nFamílias de funções\nAula\n\n\n8\n24/03\nDecidir: estruturas condicionais\nAula\n\n\n9\n31/03\nRepetir: laços e aproximações\nAula\n\n\n10\n07/04\nAvaliação 1: Python e funções\nAvaliação",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
     ]
@@ -54,7 +54,7 @@
     "href": "cronograma.html#unidade-2-vetores-e-matrizes-com-numpy",
     "title": "Cronograma 2027",
     "section": "Unidade 2: Vetores e matrizes com NumPy",
-    "text": "Unidade 2: Vetores e matrizes com NumPy\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n11\na definir\nO que é um vetor?\nAula\n\n\n12\na definir\nSomar e esticar vetores\nAula\n\n\n13\na definir\nO tamanho de um vetor\nAula\n\n\n14\na definir\nProduto escalar\nAula\n\n\n15\na definir\nMatrizes como tabelas\nAula\n\n\n16\na definir\nMultiplicar matrizes\nAula\n\n\n17\na definir\nImagens são matrizes\nAula\n\n\n18\na definir\nSistemas lineares\nAula\n\n\n19\na definir\nOficina: matrizes em movimento\nFlexível\n\n\n20\na definir\nAvaliação 2: vetores e matrizes\nAvaliação",
+    "text": "Unidade 2: Vetores e matrizes com NumPy\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n11\n14/04\nO que é um vetor?\nAula\n\n\n12\n28/04\nSomar e esticar vetores\nAula\n\n\n13\n05/05\nO tamanho de um vetor\nAula\n\n\n14\n12/05\nProduto escalar\nAula\n\n\n15\n19/05\nMatrizes como tabelas\nAula\n\n\n16\n26/05\nMultiplicar matrizes\nAula\n\n\n17\n02/06\nImagens são matrizes\nAula\n\n\n18\n09/06\nSistemas lineares\nAula\n\n\n19\n16/06\nAvaliação 2: vetores e matrizes\nAvaliação\n\n\n20\n23/06\nOficina: matrizes em movimento e retomada\nFlexível",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
     ]
@@ -64,7 +64,7 @@
     "href": "cronograma.html#unidade-3-distância-similaridade-e-representação-vetorial-de-dados",
     "title": "Cronograma 2027",
     "section": "Unidade 3: Distância, similaridade e representação vetorial de dados",
-    "text": "Unidade 3: Distância, similaridade e representação vetorial de dados\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n21\na definir\nDados como vetores\nAula\n\n\n22\na definir\nMuitas dimensões\nAula\n\n\n23\na definir\nDistância euclidiana\nAula\n\n\n24\na definir\nEscala e normalização\nAula\n\n\n25\na definir\nSimilaridade de cosseno\nAula\n\n\n26\na definir\nQual medida usar?\nAula\n\n\n27\na definir\nVizinho mais próximo\nAula\n\n\n28\na definir\nAgrupar por proximidade\nAula\n\n\n29\na definir\nVer muitas dimensões em duas\nFlexível\n\n\n30\na definir\nAvaliação 3: distância e similaridade\nAvaliação",
+    "text": "Unidade 3: Distância, similaridade e representação vetorial de dados\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n21\n2027.2\nDados como vetores\nAula\n\n\n22\n2027.2\nMuitas dimensões\nAula\n\n\n23\n2027.2\nDistância euclidiana\nAula\n\n\n24\n2027.2\nEscala e normalização\nAula\n\n\n25\n2027.2\nSimilaridade de cosseno\nAula\n\n\n26\n2027.2\nQual medida usar?\nAula\n\n\n27\n2027.2\nVizinho mais próximo\nAula\n\n\n28\n2027.2\nAgrupar por proximidade\nAula\n\n\n29\n2027.2\nVer muitas dimensões em duas\nFlexível\n\n\n30\n2027.2\nAvaliação 3: distância e similaridade\nAvaliação",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
     ]
@@ -74,7 +74,7 @@
     "href": "cronograma.html#unidade-4-otimização-e-fundamentos-matemáticos-de-machine-learning",
     "title": "Cronograma 2027",
     "section": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
-    "text": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n31\na definir\nModelo, previsão e erro\nAula\n\n\n32\na definir\nProcurar o menor custo\nAula\n\n\n33\na definir\nInclinação: para que lado descer?\nAula\n\n\n34\na definir\nGradiente descendente em uma variável\nAula\n\n\n35\na definir\nO tamanho do passo\nAula\n\n\n36\na definir\nDois parâmetros e o gradiente\nAula\n\n\n37\na definir\nRegressão linear por gradiente descendente\nAula\n\n\n38\na definir\nA matemática nas IAs de hoje\nFlexível\n\n\n39\na definir\nOficina do Projeto Integrador\nAula\n\n\n40\na definir\nApresentação dos projetos\nAvaliação",
+    "text": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n31\n2027.2\nModelo, previsão e erro\nAula\n\n\n32\n2027.2\nProcurar o menor custo\nAula\n\n\n33\n2027.2\nInclinação: para que lado descer?\nAula\n\n\n34\n2027.2\nGradiente descendente em uma variável\nAula\n\n\n35\n2027.2\nO tamanho do passo\nAula\n\n\n36\n2027.2\nDois parâmetros e o gradiente\nAula\n\n\n37\n2027.2\nRegressão linear por gradiente descendente\nAula\n\n\n38\n2027.2\nA matemática nas IAs de hoje\nFlexível\n\n\n39\n2027.2\nOficina do Projeto Integrador\nAula\n\n\n40\n2027.2\nApresentação dos projetos\nAvaliação",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
     ]
@@ -274,7 +274,7 @@
     "href": "unidade-2.html#encontro-18",
     "title": "Unidade 2: Vetores e matrizes com NumPy",
     "section": "Encontro 18: Sistemas lineares",
-    "text": "Encontro 18: Sistemas lineares\nObjetivo: Escrever um sistema 2×2 como Ax=bAx=b e resolvê-lo no computador.\n\nConceito: Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.\nLaboratório: Resolver um problema de ingressos à mão, no gráfico e com np.linalg.solve; observar o que ocorre com retas paralelas.\nFechamento: Conferir a solução multiplicando AA por xx.",
+    "text": "Encontro 18: Sistemas lineares\nObjetivo: Escrever um sistema 2×2 como Ax=bAx=b e resolvê-lo no computador.\n\nConceito: Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.\nLaboratório: Resolver um problema de ingressos à mão, no gráfico e com np.linalg.solve; observar o que ocorre com retas paralelas.\nFechamento: Conferir a solução multiplicando AA por xx. Montar uma folha de resumo de uma página para consulta na avaliação.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
     ]
@@ -283,8 +283,8 @@
     "objectID": "unidade-2.html#encontro-19",
     "href": "unidade-2.html#encontro-19",
     "title": "Unidade 2: Vetores e matrizes com NumPy",
-    "section": "Encontro 19: Oficina: matrizes em movimento",
-    "text": "Encontro 19: Oficina: matrizes em movimento\nObjetivo: Usar matrizes para transformar figuras e consolidar a unidade.\n\nConceito: Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.\nLaboratório: Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.\nFechamento: Montar uma folha de resumo de uma página para consulta na avaliação.\n\n\n\n\n\n\n\nNotaEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "section": "Encontro 19: Avaliação 2: vetores e matrizes",
+    "text": "Encontro 19: Avaliação 2: vetores e matrizes\nObjetivo: Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.\n\nConceito: Parte escrita, sem computador: contas pequenas e interpretação (40 min).\nLaboratório: Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.\nFechamento: Autoavaliação e registro das dúvidas que ficaram.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
     ]
@@ -293,8 +293,8 @@
     "objectID": "unidade-2.html#encontro-20",
     "href": "unidade-2.html#encontro-20",
     "title": "Unidade 2: Vetores e matrizes com NumPy",
-    "section": "Encontro 20: Avaliação 2: vetores e matrizes",
-    "text": "Encontro 20: Avaliação 2: vetores e matrizes\nObjetivo: Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.\n\nConceito: Parte escrita, sem computador: contas pequenas e interpretação (40 min).\nLaboratório: Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.\nFechamento: Fechamento da 1ª etapa e combinados de recuperação paralela.",
+    "section": "Encontro 20: Oficina: matrizes em movimento e retomada",
+    "text": "Encontro 20: Oficina: matrizes em movimento e retomada\nObjetivo: Usar matrizes para transformar figuras e retomar o que ficou pendente.\n\nConceito: Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.\nLaboratório: Devolutiva da Avaliação 2 e estações de retomada, conforme a dificuldade de cada grupo. Em seguida, transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito.\nFechamento: Balanço do semestre e combinados de recuperação paralela.\n\n\n\n\n\n\n\nNotaEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
     ]
@@ -314,7 +314,7 @@
     "href": "unidade-3.html#encontro-21",
     "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
     "section": "",
-    "text": "Conceito: Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.\nLaboratório: Devolutiva da Avaliação 2. A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.\nFechamento: Que informação importante não coube nos números?",
+    "text": "Conceito: Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.\nLaboratório: A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.\nFechamento: Que informação importante não coube nos números?",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
     ]
@@ -574,7 +574,7 @@
     "href": "avaliacao.html#composição-da-nota",
     "title": "Avaliação",
     "section": "",
-    "text": "Etapa\nInstrumento\nQuando\nPeso\n\n\n\n\n1ª\nAvaliação 1: Python e funções\nEncontro 10\n40%\n\n\n1ª\nAvaliação 2: vetores e matrizes\nEncontro 20\n40%\n\n\n1ª\nCaderno de laboratório\nEncontros 1 a 20\n20%\n\n\n2ª\nAvaliação 3: distância e similaridade\nEncontro 30\n40%\n\n\n2ª\nProjeto Integrador\nEncontros 29 a 40\n40%\n\n\n2ª\nCaderno de laboratório\nEncontros 21 a 40\n20%",
+    "text": "Etapa\nInstrumento\nQuando\nPeso\n\n\n\n\n1ª\nAvaliação 1: Python e funções\nEncontro 10 (07/04)\n40%\n\n\n1ª\nAvaliação 2: vetores e matrizes\nEncontro 19 (16/06)\n40%\n\n\n1ª\nCaderno de laboratório\nEncontros 1 a 20\n20%\n\n\n2ª\nAvaliação 3: distância e similaridade\nEncontro 30\n40%\n\n\n2ª\nProjeto Integrador\nEncontros 29 a 40\n40%\n\n\n2ª\nCaderno de laboratório\nEncontros 21 a 40\n20%",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
     ]
