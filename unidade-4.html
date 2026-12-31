@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning – Matemática para IA</title>
+<title>Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning – Matemática para IA</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unidade-4.html"><span class="chapter-title">Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./cronograma.html">Planejamento</a></li><li class="breadcrumb-item"><a href="./unidade-4.html">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -124,49 +153,74 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Apresentação</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unidade 1: Python para estudar matemática</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./cronograma.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Cronograma 2027</span></a>
+  <a href="./aula-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Onde está a matemática da IA?</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Planejamento</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 1: Python como ferramenta para estudar matemática</span></a>
+  <a href="./cronograma.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cronograma 2027</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./aula-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></a>
+  <a href="./unidade-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 1: Python como ferramenta para estudar matemática</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></a>
+  <a href="./unidade-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 2: Vetores e matrizes com NumPy</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 3: Distância, similaridade e representação vetorial de dados</span></a>
+  <a href="./unidade-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-4.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></a>
+  <a href="./unidade-4.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./projeto.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Projeto Integrador</span></a>
+  <a href="./projeto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Projeto Integrador</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./avaliacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Avaliação</span></a>
+  <a href="./avaliacao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Avaliação</span></a>
   </div>
 </li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -176,28 +230,28 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Nesta página</h2>
+    <h2 id="toc-title">Nesta aula</h2>
    
   <ul class="collapse">
-  <li><a href="#encontro-31" id="toc-encontro-31" class="nav-link active" data-scroll-target="#encontro-31">Encontro 31: Modelo, previsão e erro</a></li>
-  <li><a href="#encontro-32" id="toc-encontro-32" class="nav-link" data-scroll-target="#encontro-32">Encontro 32: Procurar o menor custo</a></li>
-  <li><a href="#encontro-33" id="toc-encontro-33" class="nav-link" data-scroll-target="#encontro-33">Encontro 33: Inclinação: para que lado descer?</a></li>
-  <li><a href="#encontro-34" id="toc-encontro-34" class="nav-link" data-scroll-target="#encontro-34">Encontro 34: Gradiente descendente em uma variável</a></li>
-  <li><a href="#encontro-35" id="toc-encontro-35" class="nav-link" data-scroll-target="#encontro-35">Encontro 35: O tamanho do passo</a></li>
-  <li><a href="#encontro-36" id="toc-encontro-36" class="nav-link" data-scroll-target="#encontro-36">Encontro 36: Dois parâmetros e o gradiente</a></li>
-  <li><a href="#encontro-37" id="toc-encontro-37" class="nav-link" data-scroll-target="#encontro-37">Encontro 37: Laboratório 5: regressão linear</a></li>
-  <li><a href="#encontro-38" id="toc-encontro-38" class="nav-link" data-scroll-target="#encontro-38">Encontro 38: A matemática nas IAs de hoje</a></li>
-  <li><a href="#encontro-39" id="toc-encontro-39" class="nav-link" data-scroll-target="#encontro-39">Encontro 39: Laboratório 6: oficina do projeto</a></li>
-  <li><a href="#encontro-40" id="toc-encontro-40" class="nav-link" data-scroll-target="#encontro-40">Encontro 40: Apresentação dos projetos</a></li>
+  <li><a href="#encontro-31" id="toc-encontro-31" class="nav-link active" data-scroll-target="#encontro-31">Aula 31: Modelo, previsão e erro</a></li>
+  <li><a href="#encontro-32" id="toc-encontro-32" class="nav-link" data-scroll-target="#encontro-32">Aula 32: Procurar o menor custo</a></li>
+  <li><a href="#encontro-33" id="toc-encontro-33" class="nav-link" data-scroll-target="#encontro-33">Aula 33: Inclinação: para que lado descer?</a></li>
+  <li><a href="#encontro-34" id="toc-encontro-34" class="nav-link" data-scroll-target="#encontro-34">Aula 34: Gradiente descendente em uma variável</a></li>
+  <li><a href="#encontro-35" id="toc-encontro-35" class="nav-link" data-scroll-target="#encontro-35">Aula 35: O tamanho do passo</a></li>
+  <li><a href="#encontro-36" id="toc-encontro-36" class="nav-link" data-scroll-target="#encontro-36">Aula 36: Dois parâmetros e o gradiente</a></li>
+  <li><a href="#encontro-37" id="toc-encontro-37" class="nav-link" data-scroll-target="#encontro-37">Aula 37: Laboratório 5: regressão linear</a></li>
+  <li><a href="#encontro-38" id="toc-encontro-38" class="nav-link" data-scroll-target="#encontro-38">Aula 38: A matemática nas IAs de hoje</a></li>
+  <li><a href="#encontro-39" id="toc-encontro-39" class="nav-link" data-scroll-target="#encontro-39">Aula 39: Laboratório 6: oficina do projeto</a></li>
+  <li><a href="#encontro-40" id="toc-encontro-40" class="nav-link" data-scroll-target="#encontro-40">Aula 40: Apresentação dos projetos</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./cronograma.html">Planejamento</a></li><li class="breadcrumb-item"><a href="./unidade-4.html">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></h1>
+<h1 class="title">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</h1>
 </div>
 
 
@@ -215,7 +269,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Entender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas.</p>
-<p>4ª etapa · Encontros 31 a 40 · 2027.2</p>
+<p>4ª etapa · Aulas 31 a 40 · 2027.2</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -230,7 +284,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <section id="encontro-31" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-31">Encontro 31: Modelo, previsão e erro</h2>
+<h2 class="anchored" data-anchor-id="encontro-31">Aula 31: Modelo, previsão e erro</h2>
 <p><strong>Objetivo:</strong> Medir o quanto uma reta erra.</p>
 <ul>
 <li><strong>Conceito:</strong> Erro de cada ponto; custo como média dos erros ao quadrado.</li>
@@ -240,16 +294,16 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-32" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-32">Encontro 32: Procurar o menor custo</h2>
+<h2 class="anchored" data-anchor-id="encontro-32">Aula 32: Procurar o menor custo</h2>
 <p><strong>Objetivo:</strong> Relacionar o valor de um parâmetro ao custo.</p>
 <ul>
 <li><strong>Conceito:</strong> Para cada inclinação da reta, um custo. O gráfico é uma parábola.</li>
-<li><strong>Atividade:</strong> Cada grupo calcula o custo para um valor de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>; a turma junta os pontos e desenha a curva.</li>
+<li><strong>Atividade:</strong> Cada grupo calcula o custo para um valor de <span class="math inline">\(a\)</span>; a turma junta os pontos e desenha a curva.</li>
 <li><strong>Fechamento:</strong> E se houvesse mil parâmetros?</li>
 </ul>
 </section>
 <section id="encontro-33" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-33">Encontro 33: Inclinação: para que lado descer?</h2>
+<h2 class="anchored" data-anchor-id="encontro-33">Aula 33: Inclinação: para que lado descer?</h2>
 <p><strong>Objetivo:</strong> Estimar a inclinação de uma curva e usar seu sinal.</p>
 <ul>
 <li><strong>Conceito:</strong> Variação da saída dividida por uma variação pequena da entrada.</li>
@@ -259,7 +313,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-34" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-34">Encontro 34: Gradiente descendente em uma variável</h2>
+<h2 class="anchored" data-anchor-id="encontro-34">Aula 34: Gradiente descendente em uma variável</h2>
 <p><strong>Objetivo:</strong> Executar o método e acompanhar a convergência.</p>
 <ul>
 <li><strong>Conceito:</strong> Novo valor = valor atual − taxa × inclinação.</li>
@@ -269,7 +323,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-35" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-35">Encontro 35: O tamanho do passo</h2>
+<h2 class="anchored" data-anchor-id="encontro-35">Aula 35: O tamanho do passo</h2>
 <p><strong>Objetivo:</strong> Avaliar o efeito da taxa de aprendizado.</p>
 <ul>
 <li><strong>Conceito:</strong> Passo pequeno demora; passo grande pode oscilar ou se afastar.</li>
@@ -279,7 +333,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-36" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-36">Encontro 36: Dois parâmetros e o gradiente</h2>
+<h2 class="anchored" data-anchor-id="encontro-36">Aula 36: Dois parâmetros e o gradiente</h2>
 <p><strong>Objetivo:</strong> Interpretar o gradiente como seta de maior subida.</p>
 <ul>
 <li><strong>Conceito:</strong> Curvas de nível como mapa de relevo; caminho contrário ao gradiente.</li>
@@ -289,7 +343,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-37" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-37">Encontro 37: Laboratório 5: regressão linear</h2>
+<h2 class="anchored" data-anchor-id="encontro-37">Aula 37: Laboratório 5: regressão linear</h2>
 <p><strong>Objetivo:</strong> Ajustar uma reta a dados por gradiente descendente.</p>
 <ul>
 <li><strong>Conceito:</strong> Dados, modelo, custo, gradiente e repetição, agora juntos.</li>
@@ -298,7 +352,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-38" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-38">Encontro 38: A matemática nas IAs de hoje</h2>
+<h2 class="anchored" data-anchor-id="encontro-38">Aula 38: A matemática nas IAs de hoje</h2>
 <p><strong>Objetivo:</strong> Reconhecer vetores, similaridade e otimização em sistemas atuais.</p>
 <ul>
 <li><strong>Conceito:</strong> Aprendizado de máquina, visão computacional e IA generativa.</li>
@@ -308,7 +362,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-39" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-39">Encontro 39: Laboratório 6: oficina do projeto</h2>
+<h2 class="anchored" data-anchor-id="encontro-39">Aula 39: Laboratório 6: oficina do projeto</h2>
 <p><strong>Objetivo:</strong> Concluir e revisar o notebook do projeto.</p>
 <ul>
 <li><strong>Conceito:</strong> Como contar uma história com dados: pergunta, método, resultado e limite.</li>
@@ -317,7 +371,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-40" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-40">Encontro 40: Apresentação dos projetos</h2>
+<h2 class="anchored" data-anchor-id="encontro-40">Aula 40: Apresentação dos projetos</h2>
 <p><strong>Objetivo:</strong> Apresentar e defender as escolhas matemáticas do projeto.</p>
 <ul>
 <li><strong>Conceito:</strong> Combinados da apresentação e da escuta.</li>
@@ -831,13 +885,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Página">
   <div class="nav-page nav-page-previous">
-      <a href="./unidade-3.html" class="pagination-link" aria-label="Unidade 3: Distância, similaridade e representação vetorial de dados">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Unidade 3: Distância, similaridade e representação vetorial de dados</span></span>
+      <a href="./unidade-3.html" class="pagination-link" aria-label="Plano da Unidade 3: Distância, similaridade e representação vetorial de dados">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="./projeto.html" class="pagination-link" aria-label="Projeto Integrador">
-        <span class="nav-page-text"><span class="chapter-title">Projeto Integrador</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text">Projeto Integrador</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

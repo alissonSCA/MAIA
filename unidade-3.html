@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Unidade 3: Distância, similaridade e representação vetorial de dados – Matemática para IA</title>
+<title>Plano da Unidade 3: Distância, similaridade e representação vetorial de dados – Matemática para IA</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -78,6 +78,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -90,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unidade-3.html"><span class="chapter-title">Unidade 3: Distância, similaridade e representação vetorial de dados</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./cronograma.html">Planejamento</a></li><li class="breadcrumb-item"><a href="./unidade-3.html">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
@@ -124,49 +153,74 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Apresentação</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unidade 1: Python para estudar matemática</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./cronograma.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Cronograma 2027</span></a>
+  <a href="./aula-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Onde está a matemática da IA?</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Planejamento</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 1: Python como ferramenta para estudar matemática</span></a>
+  <a href="./cronograma.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cronograma 2027</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./aula-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></a>
+  <a href="./unidade-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 1: Python como ferramenta para estudar matemática</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></a>
+  <a href="./unidade-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 2: Vetores e matrizes com NumPy</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-3.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Unidade 3: Distância, similaridade e representação vetorial de dados</span></a>
+  <a href="./unidade-3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./unidade-4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></a>
+  <a href="./unidade-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./projeto.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Projeto Integrador</span></a>
+  <a href="./projeto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Projeto Integrador</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./avaliacao.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Avaliação</span></a>
+  <a href="./avaliacao.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Avaliação</span></a>
   </div>
 </li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./referencias.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Referências</span></a>
+  <a href="./referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Referências</span></a>
   </div>
 </li>
     </ul>
@@ -176,28 +230,28 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Nesta página</h2>
+    <h2 id="toc-title">Nesta aula</h2>
    
   <ul class="collapse">
-  <li><a href="#encontro-21" id="toc-encontro-21" class="nav-link active" data-scroll-target="#encontro-21">Encontro 21: Dados como vetores</a></li>
-  <li><a href="#encontro-22" id="toc-encontro-22" class="nav-link" data-scroll-target="#encontro-22">Encontro 22: Muitas dimensões</a></li>
-  <li><a href="#encontro-23" id="toc-encontro-23" class="nav-link" data-scroll-target="#encontro-23">Encontro 23: Distância euclidiana</a></li>
-  <li><a href="#encontro-24" id="toc-encontro-24" class="nav-link" data-scroll-target="#encontro-24">Encontro 24: Escala e normalização</a></li>
-  <li><a href="#encontro-25" id="toc-encontro-25" class="nav-link" data-scroll-target="#encontro-25">Encontro 25: Similaridade de cosseno</a></li>
-  <li><a href="#encontro-26" id="toc-encontro-26" class="nav-link" data-scroll-target="#encontro-26">Encontro 26: Qual medida usar?</a></li>
-  <li><a href="#encontro-27" id="toc-encontro-27" class="nav-link" data-scroll-target="#encontro-27">Encontro 27: Laboratório 4: vizinho mais próximo</a></li>
-  <li><a href="#encontro-28" id="toc-encontro-28" class="nav-link" data-scroll-target="#encontro-28">Encontro 28: Agrupar por proximidade</a></li>
-  <li><a href="#encontro-29" id="toc-encontro-29" class="nav-link" data-scroll-target="#encontro-29">Encontro 29: Ver muitas dimensões em duas</a></li>
-  <li><a href="#encontro-30" id="toc-encontro-30" class="nav-link" data-scroll-target="#encontro-30">Encontro 30: Avaliação 3: distância e similaridade</a></li>
+  <li><a href="#encontro-21" id="toc-encontro-21" class="nav-link active" data-scroll-target="#encontro-21">Aula 21: Dados como vetores</a></li>
+  <li><a href="#encontro-22" id="toc-encontro-22" class="nav-link" data-scroll-target="#encontro-22">Aula 22: Muitas dimensões</a></li>
+  <li><a href="#encontro-23" id="toc-encontro-23" class="nav-link" data-scroll-target="#encontro-23">Aula 23: Distância euclidiana</a></li>
+  <li><a href="#encontro-24" id="toc-encontro-24" class="nav-link" data-scroll-target="#encontro-24">Aula 24: Escala e normalização</a></li>
+  <li><a href="#encontro-25" id="toc-encontro-25" class="nav-link" data-scroll-target="#encontro-25">Aula 25: Similaridade de cosseno</a></li>
+  <li><a href="#encontro-26" id="toc-encontro-26" class="nav-link" data-scroll-target="#encontro-26">Aula 26: Qual medida usar?</a></li>
+  <li><a href="#encontro-27" id="toc-encontro-27" class="nav-link" data-scroll-target="#encontro-27">Aula 27: Laboratório 4: vizinho mais próximo</a></li>
+  <li><a href="#encontro-28" id="toc-encontro-28" class="nav-link" data-scroll-target="#encontro-28">Aula 28: Agrupar por proximidade</a></li>
+  <li><a href="#encontro-29" id="toc-encontro-29" class="nav-link" data-scroll-target="#encontro-29">Aula 29: Ver muitas dimensões em duas</a></li>
+  <li><a href="#encontro-30" id="toc-encontro-30" class="nav-link" data-scroll-target="#encontro-30">Aula 30: Avaliação 3: distância e similaridade</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./cronograma.html">Planejamento</a></li><li class="breadcrumb-item"><a href="./unidade-3.html">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Unidade 3: Distância, similaridade e representação vetorial de dados</span></h1>
+<h1 class="title">Plano da Unidade 3: Distância, similaridade e representação vetorial de dados</h1>
 </div>
 
 
@@ -215,7 +269,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Transformar filmes, imagens e palavras em vetores e medir o quanto se parecem.</p>
-<p>3ª etapa · Encontros 21 a 30 · 2027.2</p>
+<p>3ª etapa · Aulas 21 a 30 · 2027.2</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -230,7 +284,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <section id="encontro-21" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-21">Encontro 21: Dados como vetores</h2>
+<h2 class="anchored" data-anchor-id="encontro-21">Aula 21: Dados como vetores</h2>
 <p><strong>Objetivo:</strong> Transformar objetos em vetores escolhendo características.</p>
 <ul>
 <li><strong>Conceito:</strong> Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.</li>
@@ -239,7 +293,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-22" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-22">Encontro 22: Muitas dimensões</h2>
+<h2 class="anchored" data-anchor-id="encontro-22">Aula 22: Muitas dimensões</h2>
 <p><strong>Objetivo:</strong> Explicar dimensão e a ideia intuitiva de espaço vetorial.</p>
 <ul>
 <li><strong>Conceito:</strong> Dimensão como quantidade de números. Somar vetores e multiplicar por números mantém o resultado no mesmo espaço.</li>
@@ -249,16 +303,16 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-23" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-23">Encontro 23: Distância euclidiana</h2>
+<h2 class="anchored" data-anchor-id="encontro-23">Aula 23: Distância euclidiana</h2>
 <p><strong>Objetivo:</strong> Calcular a distância entre vetores com qualquer número de componentes.</p>
 <ul>
-<li><strong>Conceito:</strong> Distância como norma da diferença: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">‖</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow></mrow><annotation encoding="application/x-tex">d(u,v)=\lVert u-v\rVert</annotation></semantics></math>.</li>
+<li><strong>Conceito:</strong> Distância como norma da diferença: <span class="math inline">\(d(u,v)=\lVert u-v\rVert\)</span>.</li>
 <li><strong>Atividade:</strong> Calcular em grupos a tabela de distâncias entre filmes e localizar o par mais próximo.</li>
 <li><strong>Fechamento:</strong> O resultado faz sentido?</li>
 </ul>
 </section>
 <section id="encontro-24" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-24">Encontro 24: Escala e normalização</h2>
+<h2 class="anchored" data-anchor-id="encontro-24">Aula 24: Escala e normalização</h2>
 <p><strong>Objetivo:</strong> Perceber o efeito da escala e normalizar vetores.</p>
 <ul>
 <li><strong>Conceito:</strong> Uma coluna em reais pode esconder outra em anos. Duas ideias diferentes: mesma escala nas colunas e vetor com norma 1.</li>
@@ -268,17 +322,17 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-25" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-25">Encontro 25: Similaridade de cosseno</h2>
+<h2 class="anchored" data-anchor-id="encontro-25">Aula 25: Similaridade de cosseno</h2>
 <p><strong>Objetivo:</strong> Comparar a direção de dois vetores.</p>
 <ul>
 <li><strong>Conceito:</strong> Mesmo sentido, perpendicular e sentido oposto: 1, 0 e −1. Cálculo pelo produto escalar e pelas normas.</li>
 <li><strong>Atividade:</strong> Contar palavras de textos curtos, montar os vetores e calcular a similaridade.</li>
-<li><strong>Fechamento:</strong> Prever a similaridade entre <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">3v</annotation></semantics></math>.</li>
+<li><strong>Fechamento:</strong> Prever a similaridade entre <span class="math inline">\(v\)</span> e <span class="math inline">\(3v\)</span>.</li>
 <li><strong>Interativo:</strong> Duas setas móveis com distância e cosseno lado a lado.</li>
 </ul>
 </section>
 <section id="encontro-26" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-26">Encontro 26: Qual medida usar?</h2>
+<h2 class="anchored" data-anchor-id="encontro-26">Aula 26: Qual medida usar?</h2>
 <p><strong>Objetivo:</strong> Escolher entre distância, cosseno e produto escalar.</p>
 <ul>
 <li><strong>Conceito:</strong> O que cada medida valoriza: posição, direção ou direção com tamanho.</li>
@@ -287,7 +341,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-27" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-27">Encontro 27: Laboratório 4: vizinho mais próximo</h2>
+<h2 class="anchored" data-anchor-id="encontro-27">Aula 27: Laboratório 4: vizinho mais próximo</h2>
 <p><strong>Objetivo:</strong> Classificar um exemplo novo pelo mais parecido.</p>
 <ul>
 <li><strong>Conceito:</strong> Guardar exemplos, medir distâncias e copiar o rótulo do mais próximo. Separar dados para teste.</li>
@@ -296,7 +350,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-28" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-28">Encontro 28: Agrupar por proximidade</h2>
+<h2 class="anchored" data-anchor-id="encontro-28">Aula 28: Agrupar por proximidade</h2>
 <p><strong>Objetivo:</strong> Formar grupos de dados sem usar rótulos.</p>
 <ul>
 <li><strong>Conceito:</strong> Ligar cada ponto ao centro mais próximo e recalcular o centro pela média.</li>
@@ -306,7 +360,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-29" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-29">Encontro 29: Ver muitas dimensões em duas</h2>
+<h2 class="anchored" data-anchor-id="encontro-29">Aula 29: Ver muitas dimensões em duas</h2>
 <p><strong>Objetivo:</strong> Ler um gráfico plano de dados com várias dimensões e reconhecer a perda.</p>
 <ul>
 <li><strong>Conceito:</strong> A sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.</li>
@@ -316,7 +370,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="encontro-30" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-30">Encontro 30: Avaliação 3: distância e similaridade</h2>
+<h2 class="anchored" data-anchor-id="encontro-30">Aula 30: Avaliação 3: distância e similaridade</h2>
 <p><strong>Objetivo:</strong> Calcular, escolher e interpretar medidas de proximidade.</p>
 <ul>
 <li><strong>Conceito:</strong> Orientações.</li>
@@ -830,13 +884,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Página">
   <div class="nav-page nav-page-previous">
-      <a href="./unidade-2.html" class="pagination-link" aria-label="Unidade 2: Vetores e matrizes com NumPy">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></span>
+      <a href="./unidade-2.html" class="pagination-link" aria-label="Plano da Unidade 2: Vetores e matrizes com NumPy">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Plano da Unidade 2: Vetores e matrizes com NumPy</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./unidade-4.html" class="pagination-link" aria-label="Unidade 4: Otimização e fundamentos matemáticos de Machine Learning">
-        <span class="nav-page-text"><span class="chapter-title">Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./unidade-4.html" class="pagination-link" aria-label="Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning">
+        <span class="nav-page-text">Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
