@@ -1,0 +1,31 @@
+---
+title: "Avaliação"
+---
+
+A avaliação é contínua e acompanha as duas etapas do ano, com pelo menos duas avaliações em cada uma. **Os pesos abaixo são uma proposta e serão confirmados no início das aulas.**
+
+## Composição da nota
+
+| Etapa | Instrumento | Quando | Peso |
+|:--:|:-------------|:---|:--:|
+| 1ª | Avaliação 1: Python e funções | Encontro 10 | 40% |
+| 1ª | Avaliação 2: vetores e matrizes | Encontro 20 | 40% |
+| 1ª | Caderno de laboratório | Encontros 1 a 20 | 20% |
+| 2ª | Avaliação 3: distância e similaridade | Encontro 30 | 40% |
+| 2ª | Projeto Integrador | Encontros 29 a 40 | 40% |
+| 2ª | Caderno de laboratório | Encontros 21 a 40 | 20% |
+
+O **caderno de laboratório** reúne os notebooks das aulas. Conta o registro do raciocínio, inclusive das tentativas que não deram certo.
+
+## Aprovação
+
+- Média mínima de **6,0** e frequência de pelo menos **75%**.
+- Quem não atinge 6,0, mas tem pelo menos 3,0, pode fazer a prova final. A média final é a soma da média com a nota da prova final, dividida por 2, e precisa ser de pelo menos **5,0**.
+
+## Recuperação paralela
+
+Depois de cada avaliação, a devolutiva indica o que retomar. A recuperação acontece ao longo do ano, com listas dirigidas, refação comentada de atividades e atendimento.
+
+## Acessibilidade
+
+Atividades, tempos e instrumentos são adaptados conforme o Plano Educacional Individualizado de cada estudante que tenha esse direito.

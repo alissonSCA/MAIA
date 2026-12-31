@@ -1,0 +1,60 @@
+---
+toc: false
+---
+
+# Apresentação {.unnumbered}
+
+::: {.hero}
+Vetores, matrizes, distâncias e gradiente descendente: a matemática por trás da Inteligência Artificial, estudada na prática com Python.
+
+[Ver o cronograma de 2027](cronograma.qmd){.btn .btn-primary .btn-lg}
+:::
+
+Material da disciplina **Matemática para IA** (no projeto do curso, *Matemática Aplicada*, código MAIA), do 1º ano do Curso Técnico Integrado em Inteligência Artificial do IFCE, campus Maranguape. São 80 horas, 20 teóricas e 60 práticas, em 40 encontros semanais de 2 horas no laboratório.
+
+## As quatro unidades
+
+::: {.unidades}
+::: {.unidade .u1}
+[Unidade 1 · Encontros 1 a 10]{.tag}
+
+[Python para estudar matemática](unidade-1.qmd){.card-title}
+
+Números, funções, gráficos, decisões e repetições em notebooks.
+:::
+
+::: {.unidade .u2}
+[Unidade 2 · Encontros 11 a 20]{.tag}
+
+[Vetores e matrizes](unidade-2.qmd){.card-title}
+
+Setas, tabelas, imagens como números e sistemas lineares.
+:::
+
+::: {.unidade .u3}
+[Unidade 3 · Encontros 21 a 30]{.tag}
+
+[Distância e similaridade](unidade-3.qmd){.card-title}
+
+Dados como vetores, recomendação, vizinho mais próximo e grupos.
+:::
+
+::: {.unidade .u4}
+[Unidade 4 · Encontros 31 a 40]{.tag}
+
+[Otimização e aprendizado](unidade-4.qmd){.card-title}
+
+Erro, custo, gradiente descendente e ajuste de retas.
+:::
+
+:::
+
+## Como é cada encontro
+
+| Momento | Tempo | O que acontece |
+|:---|:--:|:-------------|
+| Conceito | 30 min | Um problema, a ideia matemática e contas pequenas no papel |
+| Laboratório | 75 min | Notebook em duplas: prever, executar, comparar e explicar |
+| Fechamento | 15 min | Uma pergunta para verificar a aprendizagem e o registro do dia |
+
+Nos encontros de avaliação e de projeto, os tempos mudam conforme a atividade.

@@ -1,0 +1,91 @@
+---
+title: "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning"
+---
+
+Entender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas: a inclinação é estudada por tabelas, gráficos e pequenas variações.
+
+Encontros 31 a 40 · 20 horas · 2ª etapa
+
+## Encontro 31: Modelo, previsão e erro {#encontro-31}
+
+**Objetivo:** Medir o quanto uma reta erra ao prever dados.
+
+- **Conceito:** Modelo como função com números ajustáveis; erro de cada ponto; custo como média dos erros ao quadrado.
+- **Laboratório:** Devolutiva da Avaliação 3. Ajustar uma reta “no olho” a dados de estudo e nota, calcular o custo e disputar o menor valor.
+- **Fechamento:** Por que não basta somar os erros com sinal?
+
+## Encontro 32: Procurar o menor custo {#encontro-32}
+
+**Objetivo:** Relacionar o valor de um parâmetro ao custo do modelo.
+
+- **Conceito:** O custo também é uma função: para cada inclinação da reta, um custo. O gráfico é uma parábola, como na Unidade 1.
+- **Laboratório:** Com $y=ax$, testar muitos valores de $a$, desenhar o custo e localizar o mínimo.
+- **Fechamento:** E se houvesse mil parâmetros? Por que testar tudo não funciona?
+
+## Encontro 33: Inclinação: para que lado descer? {#encontro-33}
+
+**Objetivo:** Estimar a inclinação de uma curva em um ponto e usar seu sinal.
+
+- **Conceito:** Variação da saída dividida por uma variação pequena da entrada. Inclinação positiva: para descer, diminua $x$; negativa: aumente $x$.
+- **Laboratório:** Calcular inclinações por aproximação em vários pontos de uma parábola e desenhar as setas de descida.
+- **Fechamento:** Jogo “descer a serra na neblina”: decidir o passo só com a inclinação. Entrega do projeto: dados organizados em matriz.
+
+## Encontro 34: Gradiente descendente em uma variável {#encontro-34}
+
+**Objetivo:** Programar o laço do gradiente descendente e acompanhar a convergência.
+
+- **Conceito:** Novo valor = valor atual − taxa × inclinação. Repetir até a mudança ficar pequena.
+- **Laboratório:** Fazer três passos à mão, programar o laço e desenhar o caminho na curva e a queda do custo.
+- **Fechamento:** Começar de outro ponto: o destino muda?
+
+## Encontro 35: O tamanho do passo {#encontro-35}
+
+**Objetivo:** Avaliar o efeito da taxa de aprendizado.
+
+- **Conceito:** Passo pequeno demora; passo grande pode oscilar ou se afastar do mínimo.
+- **Laboratório:** Comparar quatro taxas em um mesmo gráfico e escrever um guia para diagnosticar cada comportamento.
+- **Fechamento:** Diagnosticar três gráficos de custo sem ver o código.
+
+## Encontro 36: Dois parâmetros e o gradiente {#encontro-36}
+
+**Objetivo:** Interpretar o gradiente como seta que aponta para a maior subida.
+
+- **Conceito:** Curvas de nível como mapa de relevo; uma inclinação para cada parâmetro; o caminho contrário ao gradiente.
+- **Laboratório:** Explorar o custo de $y=ax+b$ em um mapa de cores e traçar o caminho da descida nos dois parâmetros.
+- **Fechamento:** Marcar no mapa a próxima posição. Entrega do projeto: gráficos e análise de proximidade.
+
+## Encontro 37: Regressão linear por gradiente descendente {#encontro-37}
+
+**Objetivo:** Ajustar uma reta a dados e interpretar o resultado.
+
+- **Conceito:** Juntar as peças: dados, modelo, custo, gradiente e repetição. Por que ajustar a escala ajuda.
+- **Laboratório:** Implementar o ajuste completo, comparar com a reta feita no olho e com `np.polyfit`, e fazer uma previsão.
+- **Fechamento:** Até onde dá para confiar na previsão fora dos dados?
+
+## Encontro 38: A matemática nas IAs de hoje {#encontro-38}
+
+**Objetivo:** Reconhecer vetores, similaridade e otimização em sistemas atuais.
+
+- **Conceito:** Três paradas: aprendizado de máquina, visão computacional e IA generativa. Palavras como vetores e treino como redução de erro.
+- **Laboratório:** Investigar um conjunto pequeno de vetores de palavras, já fornecido, e discutir vieses. Tempo de equipe para a etapa de gradiente descendente do projeto.
+- **Fechamento:** Mapa da disciplina: ligar cada unidade a um exemplo real.
+
+::: {.callout-note title="Encontro flexível"}
+Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
+:::
+
+## Encontro 39: Oficina do Projeto Integrador {#encontro-39}
+
+**Objetivo:** Concluir e revisar o notebook do projeto.
+
+- **Conceito:** Como contar uma história com dados: pergunta, método, resultado e limite.
+- **Laboratório:** Trabalho em equipe com atendimento; troca de notebooks entre equipes e revisão com a lista de critérios.
+- **Fechamento:** Entregar o notebook que executa do início ao fim.
+
+## Encontro 40: Apresentação dos projetos {#encontro-40}
+
+**Objetivo:** Apresentar e defender as escolhas matemáticas do projeto.
+
+- **Conceito:** Combinados da apresentação e da escuta.
+- **Laboratório:** Apresentações curtas, com uma pergunta de outra equipe e uma do professor para cada grupo.
+- **Fechamento:** Autoavaliação, balanço do ano e conexão com as disciplinas do 2º ano.

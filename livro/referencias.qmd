@@ -1,0 +1,21 @@
+---
+title: "Referências"
+---
+
+## Básica
+
+- IEZZI, Gelson; MURAKAMI, Carlos. *Fundamentos de matemática elementar, 1: conjuntos, funções*. 9. ed. São Paulo: Atual, 2013.
+- IEZZI, Gelson; HAZZAN, Samuel. *Fundamentos de matemática elementar, 4: sequências, matrizes, determinantes, sistemas*. 8. ed. São Paulo: Atual, 2013.
+- LIU, Yuxi Hayden. *Aprendizado de Máquina com Python na Prática*. São Paulo: Blucher, 2025.
+- CAETANO, Marco Antonio Leonel. *Pandas e o demônio dos dados: algoritmos em Python para Sistemas de Informação*. São Paulo: Blucher, 2025.
+- ESCOVEDO, Tatiana; KALINOWSKI, Marcos; MARQUES, Thiago. *Introdução à estatística para ciência de dados*. São Paulo: Casa do Código, 2024.
+- BARELLI, Felipe. *Introdução à visão computacional: uma abordagem prática com Python e OpenCV*. São Paulo: Casa do Código, 2018.
+
+## Complementar
+
+- DEITEL, Paul; DEITEL, Harvey. *Python para Programadores*. Pearson.
+- GERON, Aurélien. *Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras & TensorFlow*. Alta Books.
+- MONTGOMERY, Douglas C.; RUNGER, George C. *Estatística Aplicada e Probabilidade para Engenheiros*. LTC.
+- LAY, David C. *Álgebra Linear e suas Aplicações*. LTC.
+- GONICK, Larry. *Algebra in Comics*. São Paulo: Blucher, 2017.
+- TOZATTI, Hélio Vinicius Moreno; BASTOS JÚNIOR, Raimundo de Araújo. *Pré-cálculo sem mistério*. São Paulo: Blucher, 2024.

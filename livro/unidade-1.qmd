@@ -1,0 +1,87 @@
+---
+title: "Unidade 1: Python como ferramenta para estudar matemática"
+---
+
+Usar o notebook como caderno de matemática: calcular, montar tabelas, desenhar gráficos e testar hipóteses. Não supõe experiência com programação.
+
+Encontros 1 a 10 · 20 horas · 1ª etapa
+
+## Encontro 1: Onde está a matemática da IA? {#encontro-01}
+
+**Objetivo:** Reconhecer que dados, imagens e textos viram números e executar o primeiro notebook.
+
+- **Conceito:** Três exemplos (recomendação de filmes, foto, previsão) e a pergunta: que números o computador usa aqui? Apresentação da disciplina e das avaliações.
+- **Laboratório:** Diagnóstico curto, sem nota: porcentagem, potências, plano cartesiano e leitura de gráficos. Depois, abrir o notebook, executar células e usar o Python como calculadora.
+- **Fechamento:** Cada estudante registra no notebook uma dúvida e um exemplo de IA do cotidiano.
+
+## Encontro 2: Números, variáveis e tipos {#encontro-02}
+
+**Objetivo:** Guardar valores em variáveis e prever o resultado de uma expressão numérica.
+
+- **Conceito:** Variável como nome para um valor; inteiros e decimais; ordem das operações; por que `0.1 + 0.2` não mostra exatamente `0.3`.
+- **Laboratório:** Traduzir fórmulas para Python: IMC, desconto, velocidade média. Prever no papel antes de executar.
+- **Fechamento:** Corrigir em dupla um notebook com três erros plantados.
+
+## Encontro 3: Funções: da regra ao código {#encontro-03}
+
+**Objetivo:** Escrever uma função matemática em Python e montar sua tabela de valores.
+
+- **Conceito:** Função como regra entrada → saída; $f(x)=ax+b$ e o papel de $a$ e $b$.
+- **Laboratório:** Criar funções com `def`, calcular valores e comparar dois planos de celular para achar onde o preço empata.
+- **Fechamento:** Explicar em uma frase o que $a$ e $b$ significam no problema dos planos.
+
+## Encontro 4: NumPy: muitos números de uma vez {#encontro-04}
+
+**Objetivo:** Criar arrays de uma dimensão e acessar seus elementos.
+
+- **Conceito:** Sequência de números como um só objeto; posição começa em zero; passo constante com `arange` e `linspace`.
+- **Laboratório:** Montar arrays com temperaturas de uma semana; selecionar, fatiar, achar máximo, mínimo e média.
+- **Fechamento:** Desafio: gerar os múltiplos de 5 de duas maneiras.
+
+## Encontro 5: Operações vetorizadas {#encontro-05}
+
+**Objetivo:** Aplicar uma mesma conta a todos os elementos de um array.
+
+- **Conceito:** Operação elemento a elemento; comparação com repetir a conta um a um.
+- **Laboratório:** Converter Celsius em Fahrenheit, aplicar reajustes de preço e calcular $f(x)$ para 100 valores de $x$ em uma linha.
+- **Fechamento:** Prever o tamanho e os valores do resultado antes de executar.
+
+## Encontro 6: Gráficos com Matplotlib {#encontro-06}
+
+**Objetivo:** Construir e ler o gráfico de uma função.
+
+- **Conceito:** Do par $(x, y)$ à curva; escala, eixos, título e legenda; como uma escala mal escolhida engana.
+- **Laboratório:** Traçar retas variando $a$ e $b$; refazer o gráfico dos planos de celular e localizar o empate.
+- **Fechamento:** Trocar de gráfico com um colega e interpretar sem ler o código.
+
+## Encontro 7: Famílias de funções {#encontro-07}
+
+**Objetivo:** Comparar as funções afim, quadrática e exponencial ao variar parâmetros.
+
+- **Conceito:** Três formas de crescer: constante, em parábola e multiplicativa. Vértice da parábola como ponto mais baixo ou mais alto.
+- **Laboratório:** Galeria de gráficos: cada grupo varia um parâmetro e descreve o efeito. Comparar $2x$, $x^2$ e $2^x$ na mesma figura.
+- **Fechamento:** Associar três situações reais à família mais adequada. Guardar a parábola: ela volta na Unidade 4.
+
+## Encontro 8: Decidir: estruturas condicionais {#encontro-08}
+
+**Objetivo:** Usar condições para representar regras de decisão e funções por partes.
+
+- **Conceito:** Verdadeiro e falso; comparação; função definida por partes. A função ReLU como exemplo usado em redes neurais.
+- **Laboratório:** Programar uma tarifa por faixas, a ReLU e um filtro de mensagens que decide por um limite. Mudar o limite e contar os erros.
+- **Fechamento:** Discutir: quem escolhe o limite, e o que acontece quando ele está errado?
+
+## Encontro 9: Repetir: laços e aproximações {#encontro-09}
+
+**Objetivo:** Usar repetição para acumular valores e procurar o melhor resultado.
+
+- **Conceito:** `for` e `while`; acumulador; tentativa, medida e ajuste.
+- **Laboratório:** Simular crescimento de seguidores mês a mês; varrer valores de $x$ para achar o menor valor de uma parábola.
+- **Fechamento:** Revisão da unidade com uma lista curta, feita em dupla.
+
+## Encontro 10: Avaliação 1: Python e funções {#encontro-10}
+
+**Objetivo:** Mostrar autonomia para calcular, programar e interpretar gráficos.
+
+- **Conceito:** Orientações e leitura do problema.
+- **Laboratório:** Avaliação prática individual no notebook: uma situação com função, tabela, gráfico, condição e interpretação escrita.
+- **Fechamento:** Autoavaliação: o que já faço sozinho e o que preciso retomar.

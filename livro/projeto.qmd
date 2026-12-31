@@ -1,0 +1,36 @@
+---
+title: "Projeto Integrador"
+---
+
+Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente.
+
+## Etapas
+
+| Encontro | Entrega |
+|:--:|:----------------|
+| 29 | Equipes formadas, tema e pergunta |
+| 30 | Proposta: pergunta, dados e divisão de tarefas |
+| 33 | Dados organizados em matriz, com a explicação de cada coluna |
+| 36 | Gráficos e análise de distância ou similaridade |
+| 38 | Ajuste de uma reta por gradiente descendente em andamento |
+| 39 | Notebook completo, que executa do início ao fim |
+| 40 | Apresentação |
+
+## Ideias de tema
+
+- Músicas ou filmes: quais são parecidos, e a duração ajuda a prever a nota?
+- Clima de Maranguape: quais meses se parecem, e como a temperatura varia com a chuva?
+- Esportes: quais atletas têm perfil parecido, e o que o treino diz sobre o desempenho?
+- Celulares: quais modelos são equivalentes, e como o preço varia com a memória?
+
+Dados da própria turma só entram com autorização e sem identificar ninguém.
+
+## Critérios (proposta)
+
+| Critério | Peso |
+|:-------------|:--:|
+| Dados bem organizados e explicados | 20% |
+| Matemática correta: vetores, distância ou similaridade | 25% |
+| Ajuste por gradiente descendente, com o gráfico do custo | 25% |
+| Interpretação, limites e uso ético dos dados | 15% |
+| Clareza do notebook e da apresentação | 15% |

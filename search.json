@@ -1,0 +1,642 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Matemática para IA",
+    "section": "",
+    "text": "Apresentação\nMaterial da disciplina Matemática para IA (no projeto do curso, Matemática Aplicada, código MAIA), do 1º ano do Curso Técnico Integrado em Inteligência Artificial do IFCE, campus Maranguape. São 80 horas, 20 teóricas e 60 práticas, em 40 encontros semanais de 2 horas no laboratório.",
+    "crumbs": [
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "index.html#as-quatro-unidades",
+    "href": "index.html#as-quatro-unidades",
+    "title": "Matemática para IA",
+    "section": "As quatro unidades",
+    "text": "As quatro unidades\n\n\nUnidade 1 · Encontros 1 a 10\nPython para estudar matemática\nNúmeros, funções, gráficos, decisões e repetições em notebooks.\n\n\nUnidade 2 · Encontros 11 a 20\nVetores e matrizes\nSetas, tabelas, imagens como números e sistemas lineares.\n\n\nUnidade 3 · Encontros 21 a 30\nDistância e similaridade\nDados como vetores, recomendação, vizinho mais próximo e grupos.\n\n\nUnidade 4 · Encontros 31 a 40\nOtimização e aprendizado\nErro, custo, gradiente descendente e ajuste de retas.",
+    "crumbs": [
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "index.html#como-é-cada-encontro",
+    "href": "index.html#como-é-cada-encontro",
+    "title": "Matemática para IA",
+    "section": "Como é cada encontro",
+    "text": "Como é cada encontro\n\n\n\n\n\n\n\n\nMomento\nTempo\nO que acontece\n\n\n\n\nConceito\n30 min\nUm problema, a ideia matemática e contas pequenas no papel\n\n\nLaboratório\n75 min\nNotebook em duplas: prever, executar, comparar e explicar\n\n\nFechamento\n15 min\nUma pergunta para verificar a aprendizagem e o registro do dia\n\n\n\nNos encontros de avaliação e de projeto, os tempos mudam conforme a atividade.",
+    "crumbs": [
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "cronograma.html",
+    "href": "cronograma.html",
+    "title": "Cronograma 2027",
+    "section": "",
+    "text": "Unidade 1: Python como ferramenta para estudar matemática\nSão 40 encontros semanais de 2 horas, 80 horas no total. As datas entram quando o dia da aula e o calendário letivo do campus estiverem definidos.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#unidade-1-python-como-ferramenta-para-estudar-matemática",
+    "href": "cronograma.html#unidade-1-python-como-ferramenta-para-estudar-matemática",
+    "title": "Cronograma 2027",
+    "section": "",
+    "text": "Encontro\nData\nTema\nTipo\n\n\n\n\n1\na definir\nOnde está a matemática da IA?\nAula\n\n\n2\na definir\nNúmeros, variáveis e tipos\nAula\n\n\n3\na definir\nFunções: da regra ao código\nAula\n\n\n4\na definir\nNumPy: muitos números de uma vez\nAula\n\n\n5\na definir\nOperações vetorizadas\nAula\n\n\n6\na definir\nGráficos com Matplotlib\nAula\n\n\n7\na definir\nFamílias de funções\nAula\n\n\n8\na definir\nDecidir: estruturas condicionais\nAula\n\n\n9\na definir\nRepetir: laços e aproximações\nAula\n\n\n10\na definir\nAvaliação 1: Python e funções\nAvaliação",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#unidade-2-vetores-e-matrizes-com-numpy",
+    "href": "cronograma.html#unidade-2-vetores-e-matrizes-com-numpy",
+    "title": "Cronograma 2027",
+    "section": "Unidade 2: Vetores e matrizes com NumPy",
+    "text": "Unidade 2: Vetores e matrizes com NumPy\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n11\na definir\nO que é um vetor?\nAula\n\n\n12\na definir\nSomar e esticar vetores\nAula\n\n\n13\na definir\nO tamanho de um vetor\nAula\n\n\n14\na definir\nProduto escalar\nAula\n\n\n15\na definir\nMatrizes como tabelas\nAula\n\n\n16\na definir\nMultiplicar matrizes\nAula\n\n\n17\na definir\nImagens são matrizes\nAula\n\n\n18\na definir\nSistemas lineares\nAula\n\n\n19\na definir\nOficina: matrizes em movimento\nFlexível\n\n\n20\na definir\nAvaliação 2: vetores e matrizes\nAvaliação",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#unidade-3-distância-similaridade-e-representação-vetorial-de-dados",
+    "href": "cronograma.html#unidade-3-distância-similaridade-e-representação-vetorial-de-dados",
+    "title": "Cronograma 2027",
+    "section": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "text": "Unidade 3: Distância, similaridade e representação vetorial de dados\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n21\na definir\nDados como vetores\nAula\n\n\n22\na definir\nMuitas dimensões\nAula\n\n\n23\na definir\nDistância euclidiana\nAula\n\n\n24\na definir\nEscala e normalização\nAula\n\n\n25\na definir\nSimilaridade de cosseno\nAula\n\n\n26\na definir\nQual medida usar?\nAula\n\n\n27\na definir\nVizinho mais próximo\nAula\n\n\n28\na definir\nAgrupar por proximidade\nAula\n\n\n29\na definir\nVer muitas dimensões em duas\nFlexível\n\n\n30\na definir\nAvaliação 3: distância e similaridade\nAvaliação",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
+    ]
+  },
+  {
+    "objectID": "cronograma.html#unidade-4-otimização-e-fundamentos-matemáticos-de-machine-learning",
+    "href": "cronograma.html#unidade-4-otimização-e-fundamentos-matemáticos-de-machine-learning",
+    "title": "Cronograma 2027",
+    "section": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "text": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning\n\n\n\nEncontro\nData\nTema\nTipo\n\n\n\n\n31\na definir\nModelo, previsão e erro\nAula\n\n\n32\na definir\nProcurar o menor custo\nAula\n\n\n33\na definir\nInclinação: para que lado descer?\nAula\n\n\n34\na definir\nGradiente descendente em uma variável\nAula\n\n\n35\na definir\nO tamanho do passo\nAula\n\n\n36\na definir\nDois parâmetros e o gradiente\nAula\n\n\n37\na definir\nRegressão linear por gradiente descendente\nAula\n\n\n38\na definir\nA matemática nas IAs de hoje\nFlexível\n\n\n39\na definir\nOficina do Projeto Integrador\nAula\n\n\n40\na definir\nApresentação dos projetos\nAvaliação",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Cronograma 2027</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html",
+    "href": "unidade-1.html",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "",
+    "text": "Encontro 1: Onde está a matemática da IA?\nUsar o notebook como caderno de matemática: calcular, montar tabelas, desenhar gráficos e testar hipóteses. Não supõe experiência com programação.\nEncontros 1 a 10 · 20 horas · 1ª etapa\nObjetivo: Reconhecer que dados, imagens e textos viram números e executar o primeiro notebook.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-01",
+    "href": "unidade-1.html#encontro-01",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "",
+    "text": "Conceito: Três exemplos (recomendação de filmes, foto, previsão) e a pergunta: que números o computador usa aqui? Apresentação da disciplina e das avaliações.\nLaboratório: Diagnóstico curto, sem nota: porcentagem, potências, plano cartesiano e leitura de gráficos. Depois, abrir o notebook, executar células e usar o Python como calculadora.\nFechamento: Cada estudante registra no notebook uma dúvida e um exemplo de IA do cotidiano.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-02",
+    "href": "unidade-1.html#encontro-02",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 2: Números, variáveis e tipos",
+    "text": "Encontro 2: Números, variáveis e tipos\nObjetivo: Guardar valores em variáveis e prever o resultado de uma expressão numérica.\n\nConceito: Variável como nome para um valor; inteiros e decimais; ordem das operações; por que 0.1 + 0.2 não mostra exatamente 0.3.\nLaboratório: Traduzir fórmulas para Python: IMC, desconto, velocidade média. Prever no papel antes de executar.\nFechamento: Corrigir em dupla um notebook com três erros plantados.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-03",
+    "href": "unidade-1.html#encontro-03",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 3: Funções: da regra ao código",
+    "text": "Encontro 3: Funções: da regra ao código\nObjetivo: Escrever uma função matemática em Python e montar sua tabela de valores.\n\nConceito: Função como regra entrada → saída; f(x)=ax+bf(x)=ax+b e o papel de aa e bb.\nLaboratório: Criar funções com def, calcular valores e comparar dois planos de celular para achar onde o preço empata.\nFechamento: Explicar em uma frase o que aa e bb significam no problema dos planos.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-04",
+    "href": "unidade-1.html#encontro-04",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 4: NumPy: muitos números de uma vez",
+    "text": "Encontro 4: NumPy: muitos números de uma vez\nObjetivo: Criar arrays de uma dimensão e acessar seus elementos.\n\nConceito: Sequência de números como um só objeto; posição começa em zero; passo constante com arange e linspace.\nLaboratório: Montar arrays com temperaturas de uma semana; selecionar, fatiar, achar máximo, mínimo e média.\nFechamento: Desafio: gerar os múltiplos de 5 de duas maneiras.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-05",
+    "href": "unidade-1.html#encontro-05",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 5: Operações vetorizadas",
+    "text": "Encontro 5: Operações vetorizadas\nObjetivo: Aplicar uma mesma conta a todos os elementos de um array.\n\nConceito: Operação elemento a elemento; comparação com repetir a conta um a um.\nLaboratório: Converter Celsius em Fahrenheit, aplicar reajustes de preço e calcular f(x)f(x) para 100 valores de xx em uma linha.\nFechamento: Prever o tamanho e os valores do resultado antes de executar.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-06",
+    "href": "unidade-1.html#encontro-06",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 6: Gráficos com Matplotlib",
+    "text": "Encontro 6: Gráficos com Matplotlib\nObjetivo: Construir e ler o gráfico de uma função.\n\nConceito: Do par (x,y)(x, y) à curva; escala, eixos, título e legenda; como uma escala mal escolhida engana.\nLaboratório: Traçar retas variando aa e bb; refazer o gráfico dos planos de celular e localizar o empate.\nFechamento: Trocar de gráfico com um colega e interpretar sem ler o código.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-07",
+    "href": "unidade-1.html#encontro-07",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 7: Famílias de funções",
+    "text": "Encontro 7: Famílias de funções\nObjetivo: Comparar as funções afim, quadrática e exponencial ao variar parâmetros.\n\nConceito: Três formas de crescer: constante, em parábola e multiplicativa. Vértice da parábola como ponto mais baixo ou mais alto.\nLaboratório: Galeria de gráficos: cada grupo varia um parâmetro e descreve o efeito. Comparar 2x2x, x2x^2 e 2x2^x na mesma figura.\nFechamento: Associar três situações reais à família mais adequada. Guardar a parábola: ela volta na Unidade 4.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-08",
+    "href": "unidade-1.html#encontro-08",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 8: Decidir: estruturas condicionais",
+    "text": "Encontro 8: Decidir: estruturas condicionais\nObjetivo: Usar condições para representar regras de decisão e funções por partes.\n\nConceito: Verdadeiro e falso; comparação; função definida por partes. A função ReLU como exemplo usado em redes neurais.\nLaboratório: Programar uma tarifa por faixas, a ReLU e um filtro de mensagens que decide por um limite. Mudar o limite e contar os erros.\nFechamento: Discutir: quem escolhe o limite, e o que acontece quando ele está errado?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-09",
+    "href": "unidade-1.html#encontro-09",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 9: Repetir: laços e aproximações",
+    "text": "Encontro 9: Repetir: laços e aproximações\nObjetivo: Usar repetição para acumular valores e procurar o melhor resultado.\n\nConceito: for e while; acumulador; tentativa, medida e ajuste.\nLaboratório: Simular crescimento de seguidores mês a mês; varrer valores de xx para achar o menor valor de uma parábola.\nFechamento: Revisão da unidade com uma lista curta, feita em dupla.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-1.html#encontro-10",
+    "href": "unidade-1.html#encontro-10",
+    "title": "Unidade 1: Python como ferramenta para estudar matemática",
+    "section": "Encontro 10: Avaliação 1: Python e funções",
+    "text": "Encontro 10: Avaliação 1: Python e funções\nObjetivo: Mostrar autonomia para calcular, programar e interpretar gráficos.\n\nConceito: Orientações e leitura do problema.\nLaboratório: Avaliação prática individual no notebook: uma situação com função, tabela, gráfico, condição e interpretação escrita.\nFechamento: Autoavaliação: o que já faço sozinho e o que preciso retomar.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Unidade 1: Python como ferramenta para estudar matemática</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html",
+    "href": "unidade-2.html",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "",
+    "text": "Encontro 11: O que é um vetor?\nOrganizar números em vetores e matrizes e dar sentido às operações. Matrizes só aparecem em Matemática II, no 2º ano, por isso a unidade começa do zero.\nEncontros 11 a 20 · 20 horas · 1ª etapa\nObjetivo: Representar um vetor como lista ordenada e como seta no plano.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-11",
+    "href": "unidade-2.html#encontro-11",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "",
+    "text": "Conceito: Duas leituras do mesmo objeto: dados e deslocamento. A ordem das componentes importa.\nLaboratório: Devolutiva da Avaliação 1. Criar vetores em NumPy e desenhá-los com quiver; descrever um colega por três números e discutir o que ficou de fora.\nFechamento: Desenhar no papel o vetor que o código criou.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-12",
+    "href": "unidade-2.html#encontro-12",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 12: Somar e esticar vetores",
+    "text": "Encontro 12: Somar e esticar vetores\nObjetivo: Somar vetores e multiplicar por um número, no papel e no código.\n\nConceito: Soma como caminhos em sequência; multiplicação por escalar como mudança de tamanho ou de sentido.\nLaboratório: Programar o percurso de um drone em etapas e desenhar cada deslocamento e o resultado final.\nFechamento: Encontrar o vetor que leva o drone de volta ao início.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-13",
+    "href": "unidade-2.html#encontro-13",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 13: O tamanho de um vetor",
+    "text": "Encontro 13: O tamanho de um vetor\nObjetivo: Calcular e interpretar a norma de um vetor.\n\nConceito: Do teorema de Pitágoras à norma: ‖v‖=x2+y2\\lVert v\\rVert=\\sqrt{x^2+y^2}. Extensão para três ou mais componentes.\nLaboratório: Calcular a norma passo a passo e conferir com np.linalg.norm; comparar o caminho percorrido com a distância até o início.\nFechamento: Achar três vetores diferentes com norma 5.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-14",
+    "href": "unidade-2.html#encontro-14",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 14: Produto escalar",
+    "text": "Encontro 14: Produto escalar\nObjetivo: Calcular o produto escalar e interpretá-lo como soma ponderada.\n\nConceito: Multiplicar componentes correspondentes e somar. Exemplo: média ponderada. A mesma conta aparece em um neurônio artificial.\nLaboratório: Calcular médias com pesos, dar nota a filmes conforme preferências e observar o sinal do resultado ao girar um dos vetores.\nFechamento: Quando o resultado é zero? Investigar com setas perpendiculares.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-15",
+    "href": "unidade-2.html#encontro-15",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 15: Matrizes como tabelas",
+    "text": "Encontro 15: Matrizes como tabelas\nObjetivo: Criar matrizes, localizar elementos e fazer soma e transposta.\n\nConceito: Linhas, colunas e formato; soma de matrizes; o que a transposta troca.\nLaboratório: Organizar notas de uma turma fictícia em uma matriz; obter médias por estudante e por prova; somar matrizes de vendas.\nFechamento: Prever o formato (shape) de cinco matrizes.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-16",
+    "href": "unidade-2.html#encontro-16",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 16: Multiplicar matrizes",
+    "text": "Encontro 16: Multiplicar matrizes\nObjetivo: Multiplicar matrizes e reconhecer quando a conta é possível.\n\nConceito: Cada elemento do resultado é um produto escalar. Formatos compatíveis e matriz identidade.\nLaboratório: Fazer um caso 2×2 à mão e conferir com @; calcular a média ponderada da turma toda de uma vez.\nFechamento: Testar se ABAB e BABA dão o mesmo resultado.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-17",
+    "href": "unidade-2.html#encontro-17",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 17: Imagens são matrizes",
+    "text": "Encontro 17: Imagens são matrizes\nObjetivo: Abrir uma imagem como matriz e alterá-la com operações numéricas.\n\nConceito: Pixel como número; tons de cinza de 0 a 255; imagem colorida como três matrizes.\nLaboratório: Criar um desenho em pixels; abrir uma foto sem rostos; recortar, clarear, inverter e transpor.\nFechamento: Mostrar uma imagem alterada para a turma descobrir qual operação foi usada.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-18",
+    "href": "unidade-2.html#encontro-18",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 18: Sistemas lineares",
+    "text": "Encontro 18: Sistemas lineares\nObjetivo: Escrever um sistema 2×2 como Ax=bAx=b e resolvê-lo no computador.\n\nConceito: Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.\nLaboratório: Resolver um problema de ingressos à mão, no gráfico e com np.linalg.solve; observar o que ocorre com retas paralelas.\nFechamento: Conferir a solução multiplicando AA por xx.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-19",
+    "href": "unidade-2.html#encontro-19",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 19: Oficina: matrizes em movimento",
+    "text": "Encontro 19: Oficina: matrizes em movimento\nObjetivo: Usar matrizes para transformar figuras e consolidar a unidade.\n\nConceito: Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.\nLaboratório: Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.\nFechamento: Montar uma folha de resumo de uma página para consulta na avaliação.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-2.html#encontro-20",
+    "href": "unidade-2.html#encontro-20",
+    "title": "Unidade 2: Vetores e matrizes com NumPy",
+    "section": "Encontro 20: Avaliação 2: vetores e matrizes",
+    "text": "Encontro 20: Avaliação 2: vetores e matrizes\nObjetivo: Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.\n\nConceito: Parte escrita, sem computador: contas pequenas e interpretação (40 min).\nLaboratório: Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.\nFechamento: Fechamento da 1ª etapa e combinados de recuperação paralela.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html",
+    "href": "unidade-3.html",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "",
+    "text": "Encontro 21: Dados como vetores\nTransformar pessoas, filmes, imagens e palavras em vetores e medir o quanto se parecem. É a ideia por trás de recomendação, busca e classificação.\nEncontros 21 a 30 · 20 horas · 2ª etapa\nObjetivo: Transformar objetos em vetores escolhendo características.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-21",
+    "href": "unidade-3.html#encontro-21",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "",
+    "text": "Conceito: Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.\nLaboratório: Devolutiva da Avaliação 2. A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.\nFechamento: Que informação importante não coube nos números?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-22",
+    "href": "unidade-3.html#encontro-22",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 22: Muitas dimensões",
+    "text": "Encontro 22: Muitas dimensões\nObjetivo: Explicar dimensionalidade e a ideia intuitiva de espaço vetorial.\n\nConceito: Dimensão como quantidade de números de cada vetor. No espaço, somar vetores e multiplicar por números continua dando vetores do mesmo espaço.\nLaboratório: Explorar cores como vetores de 3 dimensões e imagens de dígitos 8×8 como vetores de 64. Calcular a “imagem média” de um dígito.\nFechamento: Dizer a dimensão de cinco conjuntos de dados.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-23",
+    "href": "unidade-3.html#encontro-23",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 23: Distância euclidiana",
+    "text": "Encontro 23: Distância euclidiana\nObjetivo: Calcular a distância entre dois vetores com qualquer número de componentes.\n\nConceito: Distância como norma da diferença: d(u,v)=‖u−v‖d(u,v)=\\lVert u-v\\rVert.\nLaboratório: Calcular distâncias entre gostos da turma, primeiro em duas dimensões e depois em todas; montar a tabela de distâncias.\nFechamento: Quem é o par mais próximo? O resultado faz sentido?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-24",
+    "href": "unidade-3.html#encontro-24",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 24: Escala e normalização",
+    "text": "Encontro 24: Escala e normalização\nObjetivo: Perceber o efeito da escala e normalizar vetores.\n\nConceito: Uma coluna em reais pode esconder outra em anos. Duas ideias diferentes: pôr as colunas na mesma escala e deixar um vetor com norma 1.\nLaboratório: Comparar celulares por preço e memória antes e depois do ajuste de escala; normalizar vetores e conferir a norma.\nFechamento: Explicar por que o vizinho mais próximo mudou.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-25",
+    "href": "unidade-3.html#encontro-25",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 25: Similaridade de cosseno",
+    "text": "Encontro 25: Similaridade de cosseno\nObjetivo: Comparar a direção de dois vetores com o cosseno.\n\nConceito: Mesmo sentido, perpendicular e sentido oposto: valores 1, 0 e −1. Fórmula a partir do produto escalar e das normas.\nLaboratório: Implementar a similaridade e comparar textos curtos pela contagem de palavras, inclusive textos de tamanhos diferentes.\nFechamento: Prever a similaridade entre vv e 3v3v e conferir.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-26",
+    "href": "unidade-3.html#encontro-26",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 26: Qual medida usar?",
+    "text": "Encontro 26: Qual medida usar?\nObjetivo: Escolher entre distância, cosseno e produto escalar conforme o problema.\n\nConceito: O que cada medida valoriza: posição, direção ou direção com tamanho.\nLaboratório: Construir um recomendador simples com os dados da turma e comparar as recomendações das três medidas.\nFechamento: Defender a escolha de uma medida em um minuto.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-27",
+    "href": "unidade-3.html#encontro-27",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 27: Vizinho mais próximo",
+    "text": "Encontro 27: Vizinho mais próximo\nObjetivo: Classificar um exemplo novo pelo mais parecido.\n\nConceito: Guardar exemplos, medir distâncias, copiar o rótulo do mais próximo. Separar dados para teste.\nLaboratório: Implementar o vizinho mais próximo só com NumPy e classificar dígitos; olhar os erros e calcular a proporção de acertos.\nFechamento: Por que testar com os mesmos exemplos guardados não vale?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-28",
+    "href": "unidade-3.html#encontro-28",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 28: Agrupar por proximidade",
+    "text": "Encontro 28: Agrupar por proximidade\nObjetivo: Formar grupos de dados sem usar rótulos.\n\nConceito: Ligar cada ponto ao centro mais próximo e recalcular o centro pela média.\nLaboratório: Fazer uma rodada no papel, com pontos no quadriculado, e depois repetir o processo no código com gráfico a cada passo.\nFechamento: Mudar os centros iniciais e comparar os grupos.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-29",
+    "href": "unidade-3.html#encontro-29",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 29: Ver muitas dimensões em duas",
+    "text": "Encontro 29: Ver muitas dimensões em duas\nObjetivo: Representar dados de várias dimensões em um gráfico plano e reconhecer a perda.\n\nConceito: Sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.\nLaboratório: Desenhar os dígitos em duas dimensões, com a projeção já fornecida, e conferir se vizinhos no gráfico são vizinhos nos dados. Lançamento do Projeto Integrador e formação das equipes.\nFechamento: Cada equipe escolhe um tema e uma pergunta para o projeto.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-3.html#encontro-30",
+    "href": "unidade-3.html#encontro-30",
+    "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
+    "section": "Encontro 30: Avaliação 3: distância e similaridade",
+    "text": "Encontro 30: Avaliação 3: distância e similaridade\nObjetivo: Calcular, escolher e interpretar medidas de proximidade.\n\nConceito: Parte escrita: contas pequenas e escolha justificada de uma medida (40 min).\nLaboratório: Parte prática no notebook: encontrar os itens mais parecidos em um conjunto novo e comentar o resultado.\nFechamento: Entrega da proposta do projeto: pergunta, dados e divisão de tarefas.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html",
+    "href": "unidade-4.html",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "",
+    "text": "Encontro 31: Modelo, previsão e erro\nEntender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas: a inclinação é estudada por tabelas, gráficos e pequenas variações.\nEncontros 31 a 40 · 20 horas · 2ª etapa\nObjetivo: Medir o quanto uma reta erra ao prever dados.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-31",
+    "href": "unidade-4.html#encontro-31",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "",
+    "text": "Conceito: Modelo como função com números ajustáveis; erro de cada ponto; custo como média dos erros ao quadrado.\nLaboratório: Devolutiva da Avaliação 3. Ajustar uma reta “no olho” a dados de estudo e nota, calcular o custo e disputar o menor valor.\nFechamento: Por que não basta somar os erros com sinal?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-32",
+    "href": "unidade-4.html#encontro-32",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 32: Procurar o menor custo",
+    "text": "Encontro 32: Procurar o menor custo\nObjetivo: Relacionar o valor de um parâmetro ao custo do modelo.\n\nConceito: O custo também é uma função: para cada inclinação da reta, um custo. O gráfico é uma parábola, como na Unidade 1.\nLaboratório: Com y=axy=ax, testar muitos valores de aa, desenhar o custo e localizar o mínimo.\nFechamento: E se houvesse mil parâmetros? Por que testar tudo não funciona?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-33",
+    "href": "unidade-4.html#encontro-33",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 33: Inclinação: para que lado descer?",
+    "text": "Encontro 33: Inclinação: para que lado descer?\nObjetivo: Estimar a inclinação de uma curva em um ponto e usar seu sinal.\n\nConceito: Variação da saída dividida por uma variação pequena da entrada. Inclinação positiva: para descer, diminua xx; negativa: aumente xx.\nLaboratório: Calcular inclinações por aproximação em vários pontos de uma parábola e desenhar as setas de descida.\nFechamento: Jogo “descer a serra na neblina”: decidir o passo só com a inclinação. Entrega do projeto: dados organizados em matriz.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-34",
+    "href": "unidade-4.html#encontro-34",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 34: Gradiente descendente em uma variável",
+    "text": "Encontro 34: Gradiente descendente em uma variável\nObjetivo: Programar o laço do gradiente descendente e acompanhar a convergência.\n\nConceito: Novo valor = valor atual − taxa × inclinação. Repetir até a mudança ficar pequena.\nLaboratório: Fazer três passos à mão, programar o laço e desenhar o caminho na curva e a queda do custo.\nFechamento: Começar de outro ponto: o destino muda?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-35",
+    "href": "unidade-4.html#encontro-35",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 35: O tamanho do passo",
+    "text": "Encontro 35: O tamanho do passo\nObjetivo: Avaliar o efeito da taxa de aprendizado.\n\nConceito: Passo pequeno demora; passo grande pode oscilar ou se afastar do mínimo.\nLaboratório: Comparar quatro taxas em um mesmo gráfico e escrever um guia para diagnosticar cada comportamento.\nFechamento: Diagnosticar três gráficos de custo sem ver o código.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-36",
+    "href": "unidade-4.html#encontro-36",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 36: Dois parâmetros e o gradiente",
+    "text": "Encontro 36: Dois parâmetros e o gradiente\nObjetivo: Interpretar o gradiente como seta que aponta para a maior subida.\n\nConceito: Curvas de nível como mapa de relevo; uma inclinação para cada parâmetro; o caminho contrário ao gradiente.\nLaboratório: Explorar o custo de y=ax+by=ax+b em um mapa de cores e traçar o caminho da descida nos dois parâmetros.\nFechamento: Marcar no mapa a próxima posição. Entrega do projeto: gráficos e análise de proximidade.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-37",
+    "href": "unidade-4.html#encontro-37",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 37: Regressão linear por gradiente descendente",
+    "text": "Encontro 37: Regressão linear por gradiente descendente\nObjetivo: Ajustar uma reta a dados e interpretar o resultado.\n\nConceito: Juntar as peças: dados, modelo, custo, gradiente e repetição. Por que ajustar a escala ajuda.\nLaboratório: Implementar o ajuste completo, comparar com a reta feita no olho e com np.polyfit, e fazer uma previsão.\nFechamento: Até onde dá para confiar na previsão fora dos dados?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-38",
+    "href": "unidade-4.html#encontro-38",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 38: A matemática nas IAs de hoje",
+    "text": "Encontro 38: A matemática nas IAs de hoje\nObjetivo: Reconhecer vetores, similaridade e otimização em sistemas atuais.\n\nConceito: Três paradas: aprendizado de máquina, visão computacional e IA generativa. Palavras como vetores e treino como redução de erro.\nLaboratório: Investigar um conjunto pequeno de vetores de palavras, já fornecido, e discutir vieses. Tempo de equipe para a etapa de gradiente descendente do projeto.\nFechamento: Mapa da disciplina: ligar cada unidade a um exemplo real.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-39",
+    "href": "unidade-4.html#encontro-39",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 39: Oficina do Projeto Integrador",
+    "text": "Encontro 39: Oficina do Projeto Integrador\nObjetivo: Concluir e revisar o notebook do projeto.\n\nConceito: Como contar uma história com dados: pergunta, método, resultado e limite.\nLaboratório: Trabalho em equipe com atendimento; troca de notebooks entre equipes e revisão com a lista de critérios.\nFechamento: Entregar o notebook que executa do início ao fim.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "unidade-4.html#encontro-40",
+    "href": "unidade-4.html#encontro-40",
+    "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
+    "section": "Encontro 40: Apresentação dos projetos",
+    "text": "Encontro 40: Apresentação dos projetos\nObjetivo: Apresentar e defender as escolhas matemáticas do projeto.\n\nConceito: Combinados da apresentação e da escuta.\nLaboratório: Apresentações curtas, com uma pergunta de outra equipe e uma do professor para cada grupo.\nFechamento: Autoavaliação, balanço do ano e conexão com as disciplinas do 2º ano.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
+    ]
+  },
+  {
+    "objectID": "projeto.html",
+    "href": "projeto.html",
+    "title": "Projeto Integrador",
+    "section": "",
+    "text": "Etapas\nEm equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Projeto Integrador</span>"
+    ]
+  },
+  {
+    "objectID": "projeto.html#etapas",
+    "href": "projeto.html#etapas",
+    "title": "Projeto Integrador",
+    "section": "",
+    "text": "Encontro\nEntrega\n\n\n\n\n29\nEquipes formadas, tema e pergunta\n\n\n30\nProposta: pergunta, dados e divisão de tarefas\n\n\n33\nDados organizados em matriz, com a explicação de cada coluna\n\n\n36\nGráficos e análise de distância ou similaridade\n\n\n38\nAjuste de uma reta por gradiente descendente em andamento\n\n\n39\nNotebook completo, que executa do início ao fim\n\n\n40\nApresentação",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Projeto Integrador</span>"
+    ]
+  },
+  {
+    "objectID": "projeto.html#ideias-de-tema",
+    "href": "projeto.html#ideias-de-tema",
+    "title": "Projeto Integrador",
+    "section": "Ideias de tema",
+    "text": "Ideias de tema\n\nMúsicas ou filmes: quais são parecidos, e a duração ajuda a prever a nota?\nClima de Maranguape: quais meses se parecem, e como a temperatura varia com a chuva?\nEsportes: quais atletas têm perfil parecido, e o que o treino diz sobre o desempenho?\nCelulares: quais modelos são equivalentes, e como o preço varia com a memória?\n\nDados da própria turma só entram com autorização e sem identificar ninguém.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Projeto Integrador</span>"
+    ]
+  },
+  {
+    "objectID": "projeto.html#critérios-proposta",
+    "href": "projeto.html#critérios-proposta",
+    "title": "Projeto Integrador",
+    "section": "Critérios (proposta)",
+    "text": "Critérios (proposta)\n\n\n\nCritério\nPeso\n\n\n\n\nDados bem organizados e explicados\n20%\n\n\nMatemática correta: vetores, distância ou similaridade\n25%\n\n\nAjuste por gradiente descendente, com o gráfico do custo\n25%\n\n\nInterpretação, limites e uso ético dos dados\n15%\n\n\nClareza do notebook e da apresentação\n15%",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Projeto Integrador</span>"
+    ]
+  },
+  {
+    "objectID": "avaliacao.html",
+    "href": "avaliacao.html",
+    "title": "Avaliação",
+    "section": "",
+    "text": "Composição da nota\nA avaliação é contínua e acompanha as duas etapas do ano, com pelo menos duas avaliações em cada uma. Os pesos abaixo são uma proposta e serão confirmados no início das aulas.\nO caderno de laboratório reúne os notebooks das aulas. Conta o registro do raciocínio, inclusive das tentativas que não deram certo.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
+    ]
+  },
+  {
+    "objectID": "avaliacao.html#composição-da-nota",
+    "href": "avaliacao.html#composição-da-nota",
+    "title": "Avaliação",
+    "section": "",
+    "text": "Etapa\nInstrumento\nQuando\nPeso\n\n\n\n\n1ª\nAvaliação 1: Python e funções\nEncontro 10\n40%\n\n\n1ª\nAvaliação 2: vetores e matrizes\nEncontro 20\n40%\n\n\n1ª\nCaderno de laboratório\nEncontros 1 a 20\n20%\n\n\n2ª\nAvaliação 3: distância e similaridade\nEncontro 30\n40%\n\n\n2ª\nProjeto Integrador\nEncontros 29 a 40\n40%\n\n\n2ª\nCaderno de laboratório\nEncontros 21 a 40\n20%",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
+    ]
+  },
+  {
+    "objectID": "avaliacao.html#aprovação",
+    "href": "avaliacao.html#aprovação",
+    "title": "Avaliação",
+    "section": "Aprovação",
+    "text": "Aprovação\n\nMédia mínima de 6,0 e frequência de pelo menos 75%.\nQuem não atinge 6,0, mas tem pelo menos 3,0, pode fazer a prova final. A média final é a soma da média com a nota da prova final, dividida por 2, e precisa ser de pelo menos 5,0.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
+    ]
+  },
+  {
+    "objectID": "avaliacao.html#recuperação-paralela",
+    "href": "avaliacao.html#recuperação-paralela",
+    "title": "Avaliação",
+    "section": "Recuperação paralela",
+    "text": "Recuperação paralela\nDepois de cada avaliação, a devolutiva indica o que retomar. A recuperação acontece ao longo do ano, com listas dirigidas, refação comentada de atividades e atendimento.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
+    ]
+  },
+  {
+    "objectID": "avaliacao.html#acessibilidade",
+    "href": "avaliacao.html#acessibilidade",
+    "title": "Avaliação",
+    "section": "Acessibilidade",
+    "text": "Acessibilidade\nAtividades, tempos e instrumentos são adaptados conforme o Plano Educacional Individualizado de cada estudante que tenha esse direito.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Avaliação</span>"
+    ]
+  },
+  {
+    "objectID": "referencias.html",
+    "href": "referencias.html",
+    "title": "Referências",
+    "section": "",
+    "text": "Básica",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Referências</span>"
+    ]
+  },
+  {
+    "objectID": "referencias.html#básica",
+    "href": "referencias.html#básica",
+    "title": "Referências",
+    "section": "",
+    "text": "IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, 1: conjuntos, funções. 9. ed. São Paulo: Atual, 2013.\nIEZZI, Gelson; HAZZAN, Samuel. Fundamentos de matemática elementar, 4: sequências, matrizes, determinantes, sistemas. 8. ed. São Paulo: Atual, 2013.\nLIU, Yuxi Hayden. Aprendizado de Máquina com Python na Prática. São Paulo: Blucher, 2025.\nCAETANO, Marco Antonio Leonel. Pandas e o demônio dos dados: algoritmos em Python para Sistemas de Informação. São Paulo: Blucher, 2025.\nESCOVEDO, Tatiana; KALINOWSKI, Marcos; MARQUES, Thiago. Introdução à estatística para ciência de dados. São Paulo: Casa do Código, 2024.\nBARELLI, Felipe. Introdução à visão computacional: uma abordagem prática com Python e OpenCV. São Paulo: Casa do Código, 2018.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Referências</span>"
+    ]
+  },
+  {
+    "objectID": "referencias.html#complementar",
+    "href": "referencias.html#complementar",
+    "title": "Referências",
+    "section": "Complementar",
+    "text": "Complementar\n\nDEITEL, Paul; DEITEL, Harvey. Python para Programadores. Pearson.\nGERON, Aurélien. Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras & TensorFlow. Alta Books.\nMONTGOMERY, Douglas C.; RUNGER, George C. Estatística Aplicada e Probabilidade para Engenheiros. LTC.\nLAY, David C. Álgebra Linear e suas Aplicações. LTC.\nGONICK, Larry. Algebra in Comics. São Paulo: Blucher, 2017.\nTOZATTI, Hélio Vinicius Moreno; BASTOS JÚNIOR, Raimundo de Araújo. Pré-cálculo sem mistério. São Paulo: Blucher, 2024.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Referências</span>"
+    ]
+  }
+]

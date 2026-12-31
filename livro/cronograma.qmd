@@ -1,0 +1,65 @@
+---
+title: "Cronograma 2027"
+---
+
+São 40 encontros semanais de 2 horas, 80 horas no total. As datas entram quando o dia da aula e o calendário letivo do campus estiverem definidos.
+
+## Unidade 1: Python como ferramenta para estudar matemática
+
+| Encontro | Data | Tema | Tipo |
+|:--:|:--:|:-----------------|:---|
+| 1 | a definir | [Onde está a matemática da IA?](unidade-1.qmd#encontro-01) | Aula |
+| 2 | a definir | [Números, variáveis e tipos](unidade-1.qmd#encontro-02) | Aula |
+| 3 | a definir | [Funções: da regra ao código](unidade-1.qmd#encontro-03) | Aula |
+| 4 | a definir | [NumPy: muitos números de uma vez](unidade-1.qmd#encontro-04) | Aula |
+| 5 | a definir | [Operações vetorizadas](unidade-1.qmd#encontro-05) | Aula |
+| 6 | a definir | [Gráficos com Matplotlib](unidade-1.qmd#encontro-06) | Aula |
+| 7 | a definir | [Famílias de funções](unidade-1.qmd#encontro-07) | Aula |
+| 8 | a definir | [Decidir: estruturas condicionais](unidade-1.qmd#encontro-08) | Aula |
+| 9 | a definir | [Repetir: laços e aproximações](unidade-1.qmd#encontro-09) | Aula |
+| 10 | a definir | [Avaliação 1: Python e funções](unidade-1.qmd#encontro-10) | Avaliação |
+
+## Unidade 2: Vetores e matrizes com NumPy
+
+| Encontro | Data | Tema | Tipo |
+|:--:|:--:|:-----------------|:---|
+| 11 | a definir | [O que é um vetor?](unidade-2.qmd#encontro-11) | Aula |
+| 12 | a definir | [Somar e esticar vetores](unidade-2.qmd#encontro-12) | Aula |
+| 13 | a definir | [O tamanho de um vetor](unidade-2.qmd#encontro-13) | Aula |
+| 14 | a definir | [Produto escalar](unidade-2.qmd#encontro-14) | Aula |
+| 15 | a definir | [Matrizes como tabelas](unidade-2.qmd#encontro-15) | Aula |
+| 16 | a definir | [Multiplicar matrizes](unidade-2.qmd#encontro-16) | Aula |
+| 17 | a definir | [Imagens são matrizes](unidade-2.qmd#encontro-17) | Aula |
+| 18 | a definir | [Sistemas lineares](unidade-2.qmd#encontro-18) | Aula |
+| 19 | a definir | [Oficina: matrizes em movimento](unidade-2.qmd#encontro-19) | Flexível |
+| 20 | a definir | [Avaliação 2: vetores e matrizes](unidade-2.qmd#encontro-20) | Avaliação |
+
+## Unidade 3: Distância, similaridade e representação vetorial de dados
+
+| Encontro | Data | Tema | Tipo |
+|:--:|:--:|:-----------------|:---|
+| 21 | a definir | [Dados como vetores](unidade-3.qmd#encontro-21) | Aula |
+| 22 | a definir | [Muitas dimensões](unidade-3.qmd#encontro-22) | Aula |
+| 23 | a definir | [Distância euclidiana](unidade-3.qmd#encontro-23) | Aula |
+| 24 | a definir | [Escala e normalização](unidade-3.qmd#encontro-24) | Aula |
+| 25 | a definir | [Similaridade de cosseno](unidade-3.qmd#encontro-25) | Aula |
+| 26 | a definir | [Qual medida usar?](unidade-3.qmd#encontro-26) | Aula |
+| 27 | a definir | [Vizinho mais próximo](unidade-3.qmd#encontro-27) | Aula |
+| 28 | a definir | [Agrupar por proximidade](unidade-3.qmd#encontro-28) | Aula |
+| 29 | a definir | [Ver muitas dimensões em duas](unidade-3.qmd#encontro-29) | Flexível |
+| 30 | a definir | [Avaliação 3: distância e similaridade](unidade-3.qmd#encontro-30) | Avaliação |
+
+## Unidade 4: Otimização e fundamentos matemáticos de Machine Learning
+
+| Encontro | Data | Tema | Tipo |
+|:--:|:--:|:-----------------|:---|
+| 31 | a definir | [Modelo, previsão e erro](unidade-4.qmd#encontro-31) | Aula |
+| 32 | a definir | [Procurar o menor custo](unidade-4.qmd#encontro-32) | Aula |
+| 33 | a definir | [Inclinação: para que lado descer?](unidade-4.qmd#encontro-33) | Aula |
+| 34 | a definir | [Gradiente descendente em uma variável](unidade-4.qmd#encontro-34) | Aula |
+| 35 | a definir | [O tamanho do passo](unidade-4.qmd#encontro-35) | Aula |
+| 36 | a definir | [Dois parâmetros e o gradiente](unidade-4.qmd#encontro-36) | Aula |
+| 37 | a definir | [Regressão linear por gradiente descendente](unidade-4.qmd#encontro-37) | Aula |
+| 38 | a definir | [A matemática nas IAs de hoje](unidade-4.qmd#encontro-38) | Flexível |
+| 39 | a definir | [Oficina do Projeto Integrador](unidade-4.qmd#encontro-39) | Aula |
+| 40 | a definir | [Apresentação dos projetos](unidade-4.qmd#encontro-40) | Avaliação |

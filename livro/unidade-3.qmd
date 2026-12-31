@@ -1,0 +1,91 @@
+---
+title: "Unidade 3: Distância, similaridade e representação vetorial de dados"
+---
+
+Transformar pessoas, filmes, imagens e palavras em vetores e medir o quanto se parecem. É a ideia por trás de recomendação, busca e classificação.
+
+Encontros 21 a 30 · 20 horas · 2ª etapa
+
+## Encontro 21: Dados como vetores {#encontro-21}
+
+**Objetivo:** Transformar objetos em vetores escolhendo características.
+
+- **Conceito:** Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.
+- **Laboratório:** Devolutiva da Avaliação 2. A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.
+- **Fechamento:** Que informação importante não coube nos números?
+
+## Encontro 22: Muitas dimensões {#encontro-22}
+
+**Objetivo:** Explicar dimensionalidade e a ideia intuitiva de espaço vetorial.
+
+- **Conceito:** Dimensão como quantidade de números de cada vetor. No espaço, somar vetores e multiplicar por números continua dando vetores do mesmo espaço.
+- **Laboratório:** Explorar cores como vetores de 3 dimensões e imagens de dígitos 8×8 como vetores de 64. Calcular a “imagem média” de um dígito.
+- **Fechamento:** Dizer a dimensão de cinco conjuntos de dados.
+
+## Encontro 23: Distância euclidiana {#encontro-23}
+
+**Objetivo:** Calcular a distância entre dois vetores com qualquer número de componentes.
+
+- **Conceito:** Distância como norma da diferença: $d(u,v)=\lVert u-v\rVert$.
+- **Laboratório:** Calcular distâncias entre gostos da turma, primeiro em duas dimensões e depois em todas; montar a tabela de distâncias.
+- **Fechamento:** Quem é o par mais próximo? O resultado faz sentido?
+
+## Encontro 24: Escala e normalização {#encontro-24}
+
+**Objetivo:** Perceber o efeito da escala e normalizar vetores.
+
+- **Conceito:** Uma coluna em reais pode esconder outra em anos. Duas ideias diferentes: pôr as colunas na mesma escala e deixar um vetor com norma 1.
+- **Laboratório:** Comparar celulares por preço e memória antes e depois do ajuste de escala; normalizar vetores e conferir a norma.
+- **Fechamento:** Explicar por que o vizinho mais próximo mudou.
+
+## Encontro 25: Similaridade de cosseno {#encontro-25}
+
+**Objetivo:** Comparar a direção de dois vetores com o cosseno.
+
+- **Conceito:** Mesmo sentido, perpendicular e sentido oposto: valores 1, 0 e −1. Fórmula a partir do produto escalar e das normas.
+- **Laboratório:** Implementar a similaridade e comparar textos curtos pela contagem de palavras, inclusive textos de tamanhos diferentes.
+- **Fechamento:** Prever a similaridade entre $v$ e $3v$ e conferir.
+
+## Encontro 26: Qual medida usar? {#encontro-26}
+
+**Objetivo:** Escolher entre distância, cosseno e produto escalar conforme o problema.
+
+- **Conceito:** O que cada medida valoriza: posição, direção ou direção com tamanho.
+- **Laboratório:** Construir um recomendador simples com os dados da turma e comparar as recomendações das três medidas.
+- **Fechamento:** Defender a escolha de uma medida em um minuto.
+
+## Encontro 27: Vizinho mais próximo {#encontro-27}
+
+**Objetivo:** Classificar um exemplo novo pelo mais parecido.
+
+- **Conceito:** Guardar exemplos, medir distâncias, copiar o rótulo do mais próximo. Separar dados para teste.
+- **Laboratório:** Implementar o vizinho mais próximo só com NumPy e classificar dígitos; olhar os erros e calcular a proporção de acertos.
+- **Fechamento:** Por que testar com os mesmos exemplos guardados não vale?
+
+## Encontro 28: Agrupar por proximidade {#encontro-28}
+
+**Objetivo:** Formar grupos de dados sem usar rótulos.
+
+- **Conceito:** Ligar cada ponto ao centro mais próximo e recalcular o centro pela média.
+- **Laboratório:** Fazer uma rodada no papel, com pontos no quadriculado, e depois repetir o processo no código com gráfico a cada passo.
+- **Fechamento:** Mudar os centros iniciais e comparar os grupos.
+
+## Encontro 29: Ver muitas dimensões em duas {#encontro-29}
+
+**Objetivo:** Representar dados de várias dimensões em um gráfico plano e reconhecer a perda.
+
+- **Conceito:** Sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.
+- **Laboratório:** Desenhar os dígitos em duas dimensões, com a projeção já fornecida, e conferir se vizinhos no gráfico são vizinhos nos dados. Lançamento do Projeto Integrador e formação das equipes.
+- **Fechamento:** Cada equipe escolhe um tema e uma pergunta para o projeto.
+
+::: {.callout-note title="Encontro flexível"}
+Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
+:::
+
+## Encontro 30: Avaliação 3: distância e similaridade {#encontro-30}
+
+**Objetivo:** Calcular, escolher e interpretar medidas de proximidade.
+
+- **Conceito:** Parte escrita: contas pequenas e escolha justificada de uma medida (40 min).
+- **Laboratório:** Parte prática no notebook: encontrar os itens mais parecidos em um conjunto novo e comentar o resultado.
+- **Fechamento:** Entrega da proposta do projeto: pergunta, dados e divisão de tarefas.

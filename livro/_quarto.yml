@@ -1,0 +1,42 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: pt-BR
+
+book:
+  title: "Matemática para IA"
+  subtitle: "Plano e materiais da disciplina, 2027"
+  author: "Alisson Sampaio de C. Alencar"
+  site-url: https://alissonsca.github.io/MAIA/
+  repo-url: https://github.com/alissonSCA/MAIA
+  search: true
+  sidebar:
+    style: floating
+    collapse-level: 1
+  page-navigation: true
+  page-footer:
+    left: "Matemática para IA · Prof. Alisson Sampaio de C. Alencar · IFCE Maranguape"
+  chapters:
+    - index.qmd
+    - cronograma.qmd
+    - unidade-1.qmd
+    - unidade-2.qmd
+    - unidade-3.qmd
+    - unidade-4.qmd
+    - projeto.qmd
+    - avaliacao.qmd
+    - referencias.qmd
+
+number-sections: false
+
+format:
+  html:
+    theme:
+      light: [cosmo, estilo.scss]
+    toc: true
+    toc-title: "Nesta página"
+    toc-depth: 2
+    link-external-newwindow: true
+    smooth-scroll: true
+    html-math-method: mathml

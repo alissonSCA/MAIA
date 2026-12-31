@@ -1,0 +1,91 @@
+---
+title: "Unidade 2: Vetores e matrizes com NumPy"
+---
+
+Organizar números em vetores e matrizes e dar sentido às operações. Matrizes só aparecem em Matemática II, no 2º ano, por isso a unidade começa do zero.
+
+Encontros 11 a 20 · 20 horas · 1ª etapa
+
+## Encontro 11: O que é um vetor? {#encontro-11}
+
+**Objetivo:** Representar um vetor como lista ordenada e como seta no plano.
+
+- **Conceito:** Duas leituras do mesmo objeto: dados e deslocamento. A ordem das componentes importa.
+- **Laboratório:** Devolutiva da Avaliação 1. Criar vetores em NumPy e desenhá-los com `quiver`; descrever um colega por três números e discutir o que ficou de fora.
+- **Fechamento:** Desenhar no papel o vetor que o código criou.
+
+## Encontro 12: Somar e esticar vetores {#encontro-12}
+
+**Objetivo:** Somar vetores e multiplicar por um número, no papel e no código.
+
+- **Conceito:** Soma como caminhos em sequência; multiplicação por escalar como mudança de tamanho ou de sentido.
+- **Laboratório:** Programar o percurso de um drone em etapas e desenhar cada deslocamento e o resultado final.
+- **Fechamento:** Encontrar o vetor que leva o drone de volta ao início.
+
+## Encontro 13: O tamanho de um vetor {#encontro-13}
+
+**Objetivo:** Calcular e interpretar a norma de um vetor.
+
+- **Conceito:** Do teorema de Pitágoras à norma: $\lVert v\rVert=\sqrt{x^2+y^2}$. Extensão para três ou mais componentes.
+- **Laboratório:** Calcular a norma passo a passo e conferir com `np.linalg.norm`; comparar o caminho percorrido com a distância até o início.
+- **Fechamento:** Achar três vetores diferentes com norma 5.
+
+## Encontro 14: Produto escalar {#encontro-14}
+
+**Objetivo:** Calcular o produto escalar e interpretá-lo como soma ponderada.
+
+- **Conceito:** Multiplicar componentes correspondentes e somar. Exemplo: média ponderada. A mesma conta aparece em um neurônio artificial.
+- **Laboratório:** Calcular médias com pesos, dar nota a filmes conforme preferências e observar o sinal do resultado ao girar um dos vetores.
+- **Fechamento:** Quando o resultado é zero? Investigar com setas perpendiculares.
+
+## Encontro 15: Matrizes como tabelas {#encontro-15}
+
+**Objetivo:** Criar matrizes, localizar elementos e fazer soma e transposta.
+
+- **Conceito:** Linhas, colunas e formato; soma de matrizes; o que a transposta troca.
+- **Laboratório:** Organizar notas de uma turma fictícia em uma matriz; obter médias por estudante e por prova; somar matrizes de vendas.
+- **Fechamento:** Prever o formato (`shape`) de cinco matrizes.
+
+## Encontro 16: Multiplicar matrizes {#encontro-16}
+
+**Objetivo:** Multiplicar matrizes e reconhecer quando a conta é possível.
+
+- **Conceito:** Cada elemento do resultado é um produto escalar. Formatos compatíveis e matriz identidade.
+- **Laboratório:** Fazer um caso 2×2 à mão e conferir com `@`; calcular a média ponderada da turma toda de uma vez.
+- **Fechamento:** Testar se $AB$ e $BA$ dão o mesmo resultado.
+
+## Encontro 17: Imagens são matrizes {#encontro-17}
+
+**Objetivo:** Abrir uma imagem como matriz e alterá-la com operações numéricas.
+
+- **Conceito:** Pixel como número; tons de cinza de 0 a 255; imagem colorida como três matrizes.
+- **Laboratório:** Criar um desenho em pixels; abrir uma foto sem rostos; recortar, clarear, inverter e transpor.
+- **Fechamento:** Mostrar uma imagem alterada para a turma descobrir qual operação foi usada.
+
+## Encontro 18: Sistemas lineares {#encontro-18}
+
+**Objetivo:** Escrever um sistema 2×2 como $Ax=b$ e resolvê-lo no computador.
+
+- **Conceito:** Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.
+- **Laboratório:** Resolver um problema de ingressos à mão, no gráfico e com `np.linalg.solve`; observar o que ocorre com retas paralelas.
+- **Fechamento:** Conferir a solução multiplicando $A$ por $x$.
+
+## Encontro 19: Oficina: matrizes em movimento {#encontro-19}
+
+**Objetivo:** Usar matrizes para transformar figuras e consolidar a unidade.
+
+- **Conceito:** Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.
+- **Laboratório:** Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.
+- **Fechamento:** Montar uma folha de resumo de uma página para consulta na avaliação.
+
+::: {.callout-note title="Encontro flexível"}
+Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
+:::
+
+## Encontro 20: Avaliação 2: vetores e matrizes {#encontro-20}
+
+**Objetivo:** Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.
+
+- **Conceito:** Parte escrita, sem computador: contas pequenas e interpretação (40 min).
+- **Laboratório:** Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.
+- **Fechamento:** Fechamento da 1ª etapa e combinados de recuperação paralela.
