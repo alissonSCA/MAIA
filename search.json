@@ -284,7 +284,7 @@
     "href": "unidade-2.html#encontro-19",
     "title": "Unidade 2: Vetores e matrizes com NumPy",
     "section": "Encontro 19: Oficina: matrizes em movimento",
-    "text": "Encontro 19: Oficina: matrizes em movimento\nObjetivo: Usar matrizes para transformar figuras e consolidar a unidade.\n\nConceito: Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.\nLaboratório: Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.\nFechamento: Montar uma folha de resumo de uma página para consulta na avaliação.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "text": "Encontro 19: Oficina: matrizes em movimento\nObjetivo: Usar matrizes para transformar figuras e consolidar a unidade.\n\nConceito: Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.\nLaboratório: Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.\nFechamento: Montar uma folha de resumo de uma página para consulta na avaliação.\n\n\n\n\n\n\n\nNotaEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Unidade 2: Vetores e matrizes com NumPy</span>"
     ]
@@ -394,7 +394,7 @@
     "href": "unidade-3.html#encontro-29",
     "title": "Unidade 3: Distância, similaridade e representação vetorial de dados",
     "section": "Encontro 29: Ver muitas dimensões em duas",
-    "text": "Encontro 29: Ver muitas dimensões em duas\nObjetivo: Representar dados de várias dimensões em um gráfico plano e reconhecer a perda.\n\nConceito: Sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.\nLaboratório: Desenhar os dígitos em duas dimensões, com a projeção já fornecida, e conferir se vizinhos no gráfico são vizinhos nos dados. Lançamento do Projeto Integrador e formação das equipes.\nFechamento: Cada equipe escolhe um tema e uma pergunta para o projeto.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "text": "Encontro 29: Ver muitas dimensões em duas\nObjetivo: Representar dados de várias dimensões em um gráfico plano e reconhecer a perda.\n\nConceito: Sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.\nLaboratório: Desenhar os dígitos em duas dimensões, com a projeção já fornecida, e conferir se vizinhos no gráfico são vizinhos nos dados. Lançamento do Projeto Integrador e formação das equipes.\nFechamento: Cada equipe escolhe um tema e uma pergunta para o projeto.\n\n\n\n\n\n\n\nNotaEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Unidade 3: Distância, similaridade e representação vetorial de dados</span>"
     ]
@@ -494,7 +494,7 @@
     "href": "unidade-4.html#encontro-38",
     "title": "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning",
     "section": "Encontro 38: A matemática nas IAs de hoje",
-    "text": "Encontro 38: A matemática nas IAs de hoje\nObjetivo: Reconhecer vetores, similaridade e otimização em sistemas atuais.\n\nConceito: Três paradas: aprendizado de máquina, visão computacional e IA generativa. Palavras como vetores e treino como redução de erro.\nLaboratório: Investigar um conjunto pequeno de vetores de palavras, já fornecido, e discutir vieses. Tempo de equipe para a etapa de gradiente descendente do projeto.\nFechamento: Mapa da disciplina: ligar cada unidade a um exemplo real.\n\n\n\n\n\n\n\nEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
+    "text": "Encontro 38: A matemática nas IAs de hoje\nObjetivo: Reconhecer vetores, similaridade e otimização em sistemas atuais.\n\nConceito: Três paradas: aprendizado de máquina, visão computacional e IA generativa. Palavras como vetores e treino como redução de erro.\nLaboratório: Investigar um conjunto pequeno de vetores de palavras, já fornecido, e discutir vieses. Tempo de equipe para a etapa de gradiente descendente do projeto.\nFechamento: Mapa da disciplina: ligar cada unidade a um exemplo real.\n\n\n\n\n\n\n\nNotaEncontro flexível\n\n\n\nSe a turma precisar de mais tempo, parte deste encontro pode virar retomada.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Unidade 4: Otimização e fundamentos matemáticos de Machine Learning</span>"
     ]
