@@ -1,0 +1,79 @@
+---
+title: "Aula 1: Onde está a matemática da IA?"
+---
+
+Um computador não vê uma foto, não gosta de um filme e não adivinha o futuro. Ele faz contas com números. Nesta aula, você vai mexer em três exemplos e descobrir que números são esses.
+
+## 1. Como o computador vê uma imagem?
+
+Uma imagem é uma tabela de números. Aqui, 0 é preto e 255 é branco. **Clique nos quadradinhos** para mudar o tom e observe a tabela ao lado.
+
+```{=html}
+<div class="itv" id="px">
+  <div class="itv-duo"><div class="px-grade" id="px-img" role="group" aria-label="Imagem de 8 por 8 quadradinhos"></div>
+  <div class="itv-rola"><div id="px-num"></div></div></div>
+  <div class="itv-bts"><button type="button" data-a="inv">Inverter</button><button type="button" data-a="cla">Clarear 60</button><button type="button" data-a="ini">Voltar ao início</button><button type="button" data-a="lim">Tudo preto</button></div>
+  <p class="itv-msg" id="px-msg" aria-live="polite"></p>
+</div>
+```
+
+**Antes de clicar em “Inverter”, faça a previsão:** o que acontece com um quadradinho que vale 0? E com um que vale 200?
+
+::: {.callout-tip title="A ideia" collapse="true"}
+Inverter é fazer a conta $255 - \text{valor}$ em todos os quadradinhos. O 0 vira 255 e o 200 vira 55. Mudar a imagem é fazer contas com a tabela, que se chama **matriz**. Voltaremos a ela na Unidade 2.
+:::
+
+## 2. Como um aplicativo compara gostos?
+
+Dê uma nota de 0 a 5 para ação e para comédia. O aplicativo coloca você no gráfico (ponto laranja) e procura o filme **mais perto**.
+
+```{=html}
+<div class="itv" id="gs">
+  <div class="itv-duo"><div class="itv-ctl"><label>Ação: <b id="gs-va"></b><input type="range" id="gs-a" min="0" max="5" step="0.5" value="4"></label>
+  <label>Comédia: <b id="gs-vc"></b><input type="range" id="gs-c" min="0" max="5" step="0.5" value="2"></label>
+  <ul id="gs-l" class="itv-lista"></ul></div>
+  <svg id="gs-s" viewBox="0 0 340 320" role="img" aria-label="Gráfico de ação por comédia com quatro filmes e você"></svg></div>
+  <p class="itv-msg" id="gs-msg" aria-live="polite"></p>
+</div>
+```
+
+**Desafio:** encontre notas em que dois filmes ficam empatados.
+
+::: {.callout-tip title="A ideia" collapse="true"}
+Cada filme e cada pessoa viraram um par de números, um **vetor**. “Parecido” virou “perto”, e perto se calcula com o teorema de Pitágoras. Com mais características, a conta é a mesma. Esse é o assunto da Unidade 3.
+:::
+
+## 3. Como uma máquina faz previsões?
+
+Cada ponto é um estudante fictício: horas de estudo e nota. **Ajuste a reta** para que ela passe o mais perto possível dos pontos. As linhas tracejadas mostram o erro de cada previsão.
+
+```{=html}
+<div class="itv" id="rt">
+  <div class="itv-duo"><div class="itv-ctl"><label>Inclinação a: <b id="rt-va"></b><input type="range" id="rt-a" min="-1" max="3" step="0.1" value="0"></label>
+  <label>Altura inicial b: <b id="rt-vb"></b><input type="range" id="rt-b" min="0" max="8" step="0.1" value="7"></label>
+  <p>Erro médio ao quadrado: <b id="rt-e"></b><br>Seu menor erro até agora: <b id="rt-m"></b></p></div>
+  <svg id="rt-s" viewBox="0 0 340 320" role="img" aria-label="Pontos de horas de estudo e nota, com uma reta ajustável"></svg></div>
+  <p class="itv-msg" id="rt-msg" aria-live="polite"></p>
+</div>
+<script src="interativos/aula-01.js"></script>
+```
+
+::: {.callout-tip title="A ideia" collapse="true"}
+Você mudou dois números, olhou o erro e tentou de novo. Muitos modelos de IA “aprendem” assim: ajustam seus números para diminuir o erro. O método que faz isso sozinho se chama **gradiente descendente** e fecha o ano, na Unidade 4.
+:::
+
+## No papel
+
+1. Desenhe uma letra em uma malha 5×5 usando só 0 e 1. Dite os números, linha por linha, para um colega reconstruir o desenho.
+2. Um quadradinho vale 90. Quanto ele vale depois de inverter? E se inverter duas vezes?
+3. Bia deu 4 para ação e 1 para comédia. O filme X é $(4, 3)$ e o filme Y é $(1, 1)$. Qual está mais perto de Bia? Mostre a conta.
+4. Uma reta prevê a nota com a regra $\text{nota} = 1 \cdot \text{horas} + 3$. Qual é a previsão para 4 horas? Se a nota real foi 6, qual foi o erro?
+5. Escolha uma IA que você usa. Que números ela pode estar usando?
+
+::: {.callout-note title="Respostas de 2 a 4" collapse="true"}
+**2.** $255-90=165$. Invertendo de novo, $255-165=90$: volta ao começo.
+
+**3.** Até X, a distância é $|3-1|=2$. Até Y, é $|4-1|=3$. O filme X está mais perto.
+
+**4.** A previsão é $1\cdot 4+3=7$. A diferença entre a previsão e a nota real é $7-6=1$.
+:::

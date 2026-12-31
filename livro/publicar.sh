@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 quarto render
 cd ..
-rm -rf site_libs search.json ./*.html
+rm -rf site_libs interativos search.json ./*.html
 cp -r livro/_book/. .
 touch .nojekyll
 echo "Site gerado na raiz. Faça o commit e o push."

@@ -2,7 +2,7 @@
 title: "Projeto Integrador"
 ---
 
-Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente.
+Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente. O trabalho no computador se concentra nos laboratórios dos encontros 37 e 39, a partir de um notebook-modelo.
 
 ## Etapas
 
@@ -12,7 +12,8 @@ Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um ún
 | 30 | Proposta: pergunta, dados e divisão de tarefas |
 | 33 | Dados organizados em matriz, com a explicação de cada coluna |
 | 36 | Gráficos e análise de distância ou similaridade |
-| 38 | Ajuste de uma reta por gradiente descendente em andamento |
+| 37 | Ajuste de uma reta aos dados da equipe por gradiente descendente |
+| 38 | Texto do projeto: pergunta, método e limites |
 | 39 | Notebook completo, que executa do início ao fim |
 | 40 | Apresentação |
 

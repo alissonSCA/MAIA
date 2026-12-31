@@ -48,3 +48,21 @@ a.mat-apx i { color: #e50012; }
 // tabelas e destaques
 table { font-size: .95rem; }
 .callout { border-radius: 10px; }
+
+// partes interativas
+.itv { border: 1px solid #cfe0e3; border-radius: 16px; background: #f8fbfb; padding: 1.1rem 1.2rem; margin: 1rem 0 1.25rem; }
+.itv-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 1.25rem; align-items: center; }
+.itv svg { width: 100%; max-width: 440px; height: auto; background: #fff; border-radius: 12px; }
+.itv-ctl label { display: block; margin-bottom: .8rem; }
+.itv input[type=range] { display: block; width: 100%; height: 32px; accent-color: $teal; }
+.itv-lista { list-style: none; padding: 0; margin: 0; }
+.itv-rola { overflow-x: auto; }
+.itv-bts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.itv-bts button { border: 1.5px solid $teal; background: #fff; color: $teal; border-radius: 999px; padding: .45rem .95rem; font-weight: 600; }
+.itv-bts button:hover { background: #eef6f7; }
+.itv-msg { margin: .8rem 0 0; font-weight: 600; color: $navy; min-height: 1.6em; }
+.px-grade { display: grid; grid-template-columns: repeat(8, 1fr); max-width: 320px; aspect-ratio: 1; gap: 1px; background: #9fb3ba; border: 1px solid #9fb3ba; }
+.px-grade button { border: 0; padding: 0; min-width: 0; }
+.px-grade button:focus-visible { outline: 3px solid $amber; outline-offset: -3px; }
+.itv table.px-num { margin: 0; width: 100%; table-layout: fixed; font-size: .8rem; font-variant-numeric: tabular-nums; }
+.itv table.px-num td { border: 0; padding: .3rem 0; text-align: center; }

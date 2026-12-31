@@ -2,66 +2,66 @@
 title: "Cronograma 2027"
 ---
 
-São 40 encontros semanais de 2 horas, 80 horas no total. As aulas são às quartas-feiras à tarde, a partir de 27 de janeiro.
+São 40 encontros de 2 horas, às quartas-feiras à tarde, a partir de 27 de janeiro. O ano tem quatro etapas, duas por semestre, e cada etapa corresponde a uma unidade. Seis encontros acontecem no laboratório de informática; os demais, em sala.
 
 No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes). As datas dos encontros 21 a 40 entram quando sair o calendário de 2027.2.
 
-## Unidade 1: Python como ferramenta para estudar matemática
+## 1ª etapa · Unidade 1: Python como ferramenta para estudar matemática
 
-| Encontro | Data | Tema | Tipo |
+| Encontro | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
-| 1 | 27/01 | [Onde está a matemática da IA?](unidade-1.qmd#encontro-01) | Aula |
-| 2 | 03/02 | [Números, variáveis e tipos](unidade-1.qmd#encontro-02) | Aula |
-| 3 | 17/02 | [Funções: da regra ao código](unidade-1.qmd#encontro-03) | Aula |
-| 4 | 24/02 | [NumPy: muitos números de uma vez](unidade-1.qmd#encontro-04) | Aula |
-| 5 | 03/03 | [Operações vetorizadas](unidade-1.qmd#encontro-05) | Aula |
-| 6 | 10/03 | [Gráficos com Matplotlib](unidade-1.qmd#encontro-06) | Aula |
-| 7 | 17/03 | [Famílias de funções](unidade-1.qmd#encontro-07) | Aula |
-| 8 | 24/03 | [Decidir: estruturas condicionais](unidade-1.qmd#encontro-08) | Aula |
-| 9 | 31/03 | [Repetir: laços e aproximações](unidade-1.qmd#encontro-09) | Aula |
-| 10 | 07/04 | [Avaliação 1: Python e funções](unidade-1.qmd#encontro-10) | Avaliação |
+| 1 | 27/01 | [Onde está a matemática da IA?](unidade-1.qmd#encontro-01) | Sala |
+| 2 | 03/02 | [Modelos: uma regra que faz previsões](unidade-1.qmd#encontro-02) | Sala |
+| 3 | 17/02 | [Laboratório 1: o notebook como caderno](unidade-1.qmd#encontro-03) | **Laboratório** |
+| 4 | 24/02 | [Muitos números de uma vez](unidade-1.qmd#encontro-04) | Sala |
+| 5 | 03/03 | [Uma conta para todos](unidade-1.qmd#encontro-05) | Sala |
+| 6 | 10/03 | [Gráficos que explicam e gráficos que enganam](unidade-1.qmd#encontro-06) | Sala |
+| 7 | 17/03 | [O que cada parâmetro muda](unidade-1.qmd#encontro-07) | Sala |
+| 8 | 24/03 | [Laboratório 2: arrays e gráficos](unidade-1.qmd#encontro-08) | **Laboratório** |
+| 9 | 31/03 | [Decidir e repetir](unidade-1.qmd#encontro-09) | Sala |
+| 10 | 07/04 | [Avaliação 1: modelos, sequências e gráficos](unidade-1.qmd#encontro-10) | Sala |
 
-## Unidade 2: Vetores e matrizes com NumPy
+## 2ª etapa · Unidade 2: Vetores e matrizes com NumPy
 
-| Encontro | Data | Tema | Tipo |
+| Encontro | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
-| 11 | 14/04 | [O que é um vetor?](unidade-2.qmd#encontro-11) | Aula |
-| 12 | 28/04 | [Somar e esticar vetores](unidade-2.qmd#encontro-12) | Aula |
-| 13 | 05/05 | [O tamanho de um vetor](unidade-2.qmd#encontro-13) | Aula |
-| 14 | 12/05 | [Produto escalar](unidade-2.qmd#encontro-14) | Aula |
-| 15 | 19/05 | [Matrizes como tabelas](unidade-2.qmd#encontro-15) | Aula |
-| 16 | 26/05 | [Multiplicar matrizes](unidade-2.qmd#encontro-16) | Aula |
-| 17 | 02/06 | [Imagens são matrizes](unidade-2.qmd#encontro-17) | Aula |
-| 18 | 09/06 | [Sistemas lineares](unidade-2.qmd#encontro-18) | Aula |
-| 19 | 16/06 | [Avaliação 2: vetores e matrizes](unidade-2.qmd#encontro-19) | Avaliação |
-| 20 | 23/06 | [Oficina: matrizes em movimento e retomada](unidade-2.qmd#encontro-20) | Flexível |
+| 11 | 14/04 | [O que é um vetor?](unidade-2.qmd#encontro-11) | Sala |
+| 12 | 28/04 | [Somar e esticar vetores](unidade-2.qmd#encontro-12) | Sala |
+| 13 | 05/05 | [O tamanho de um vetor](unidade-2.qmd#encontro-13) | Sala |
+| 14 | 12/05 | [Produto escalar](unidade-2.qmd#encontro-14) | Sala |
+| 15 | 19/05 | [Matrizes como tabelas](unidade-2.qmd#encontro-15) | Sala |
+| 16 | 26/05 | [Multiplicar matrizes](unidade-2.qmd#encontro-16) | Sala |
+| 17 | 02/06 | [Laboratório 3: imagens são matrizes](unidade-2.qmd#encontro-17) | **Laboratório** |
+| 18 | 09/06 | [Sistemas lineares](unidade-2.qmd#encontro-18) | Sala |
+| 19 | 16/06 | [Avaliação 2: vetores e matrizes](unidade-2.qmd#encontro-19) | Sala |
+| 20 | 23/06 | [Oficina: matrizes em movimento e retomada](unidade-2.qmd#encontro-20) | Sala |
 
-## Unidade 3: Distância, similaridade e representação vetorial de dados
+## 3ª etapa · Unidade 3: Distância, similaridade e representação vetorial de dados
 
-| Encontro | Data | Tema | Tipo |
+| Encontro | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
-| 21 | 2027.2 | [Dados como vetores](unidade-3.qmd#encontro-21) | Aula |
-| 22 | 2027.2 | [Muitas dimensões](unidade-3.qmd#encontro-22) | Aula |
-| 23 | 2027.2 | [Distância euclidiana](unidade-3.qmd#encontro-23) | Aula |
-| 24 | 2027.2 | [Escala e normalização](unidade-3.qmd#encontro-24) | Aula |
-| 25 | 2027.2 | [Similaridade de cosseno](unidade-3.qmd#encontro-25) | Aula |
-| 26 | 2027.2 | [Qual medida usar?](unidade-3.qmd#encontro-26) | Aula |
-| 27 | 2027.2 | [Vizinho mais próximo](unidade-3.qmd#encontro-27) | Aula |
-| 28 | 2027.2 | [Agrupar por proximidade](unidade-3.qmd#encontro-28) | Aula |
-| 29 | 2027.2 | [Ver muitas dimensões em duas](unidade-3.qmd#encontro-29) | Flexível |
-| 30 | 2027.2 | [Avaliação 3: distância e similaridade](unidade-3.qmd#encontro-30) | Avaliação |
+| 21 | 2027.2 | [Dados como vetores](unidade-3.qmd#encontro-21) | Sala |
+| 22 | 2027.2 | [Muitas dimensões](unidade-3.qmd#encontro-22) | Sala |
+| 23 | 2027.2 | [Distância euclidiana](unidade-3.qmd#encontro-23) | Sala |
+| 24 | 2027.2 | [Escala e normalização](unidade-3.qmd#encontro-24) | Sala |
+| 25 | 2027.2 | [Similaridade de cosseno](unidade-3.qmd#encontro-25) | Sala |
+| 26 | 2027.2 | [Qual medida usar?](unidade-3.qmd#encontro-26) | Sala |
+| 27 | 2027.2 | [Laboratório 4: vizinho mais próximo](unidade-3.qmd#encontro-27) | **Laboratório** |
+| 28 | 2027.2 | [Agrupar por proximidade](unidade-3.qmd#encontro-28) | Sala |
+| 29 | 2027.2 | [Ver muitas dimensões em duas](unidade-3.qmd#encontro-29) | Sala |
+| 30 | 2027.2 | [Avaliação 3: distância e similaridade](unidade-3.qmd#encontro-30) | Sala |
 
-## Unidade 4: Otimização e fundamentos matemáticos de Machine Learning
+## 4ª etapa · Unidade 4: Otimização e fundamentos matemáticos de Machine Learning
 
-| Encontro | Data | Tema | Tipo |
+| Encontro | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
-| 31 | 2027.2 | [Modelo, previsão e erro](unidade-4.qmd#encontro-31) | Aula |
-| 32 | 2027.2 | [Procurar o menor custo](unidade-4.qmd#encontro-32) | Aula |
-| 33 | 2027.2 | [Inclinação: para que lado descer?](unidade-4.qmd#encontro-33) | Aula |
-| 34 | 2027.2 | [Gradiente descendente em uma variável](unidade-4.qmd#encontro-34) | Aula |
-| 35 | 2027.2 | [O tamanho do passo](unidade-4.qmd#encontro-35) | Aula |
-| 36 | 2027.2 | [Dois parâmetros e o gradiente](unidade-4.qmd#encontro-36) | Aula |
-| 37 | 2027.2 | [Regressão linear por gradiente descendente](unidade-4.qmd#encontro-37) | Aula |
-| 38 | 2027.2 | [A matemática nas IAs de hoje](unidade-4.qmd#encontro-38) | Flexível |
-| 39 | 2027.2 | [Oficina do Projeto Integrador](unidade-4.qmd#encontro-39) | Aula |
-| 40 | 2027.2 | [Apresentação dos projetos](unidade-4.qmd#encontro-40) | Avaliação |
+| 31 | 2027.2 | [Modelo, previsão e erro](unidade-4.qmd#encontro-31) | Sala |
+| 32 | 2027.2 | [Procurar o menor custo](unidade-4.qmd#encontro-32) | Sala |
+| 33 | 2027.2 | [Inclinação: para que lado descer?](unidade-4.qmd#encontro-33) | Sala |
+| 34 | 2027.2 | [Gradiente descendente em uma variável](unidade-4.qmd#encontro-34) | Sala |
+| 35 | 2027.2 | [O tamanho do passo](unidade-4.qmd#encontro-35) | Sala |
+| 36 | 2027.2 | [Dois parâmetros e o gradiente](unidade-4.qmd#encontro-36) | Sala |
+| 37 | 2027.2 | [Laboratório 5: regressão linear](unidade-4.qmd#encontro-37) | **Laboratório** |
+| 38 | 2027.2 | [A matemática nas IAs de hoje](unidade-4.qmd#encontro-38) | Sala |
+| 39 | 2027.2 | [Laboratório 6: oficina do projeto](unidade-4.qmd#encontro-39) | **Laboratório** |
+| 40 | 2027.2 | [Apresentação dos projetos](unidade-4.qmd#encontro-40) | Sala |

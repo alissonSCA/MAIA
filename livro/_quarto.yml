@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _book
+  resources:
+    - interativos/
 
 lang: pt-BR
 
@@ -21,6 +23,7 @@ book:
     - index.qmd
     - cronograma.qmd
     - unidade-1.qmd
+    - aula-01.qmd
     - unidade-2.qmd
     - unidade-3.qmd
     - unidade-4.qmd

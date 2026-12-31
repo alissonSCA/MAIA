@@ -2,90 +2,96 @@
 title: "Unidade 2: Vetores e matrizes com NumPy"
 ---
 
-Organizar números em vetores e matrizes e dar sentido às operações. Matrizes só aparecem em Matemática II, no 2º ano, por isso a unidade começa do zero.
+Organizar números em vetores e matrizes e dar sentido às operações.
 
-Encontros 11 a 20 · 20 horas · 1ª etapa
+2ª etapa · Encontros 11 a 20 · 14/04 a 23/06
+
+::: {.callout-note title="Relação com as outras disciplinas"}
+Não há repetição com **Matemática I**, que não trata de matrizes. **Física I** estuda soma, decomposição e escalar por vetor no movimento; aqui o foco é o vetor como dado. Em **Programação**, listas aparecem na mesma época e ajudam a entender arrays.
+:::
 
 ## Encontro 11: O que é um vetor? {#encontro-11}
 
-**Objetivo:** Representar um vetor como lista ordenada e como seta no plano.
+**Objetivo:** Representar um vetor como lista ordenada e como seta.
 
-- **Conceito:** Duas leituras do mesmo objeto: dados e deslocamento. A ordem das componentes importa.
-- **Laboratório:** Devolutiva da Avaliação 1. Criar vetores em NumPy e desenhá-los com `quiver`; descrever um colega por três números e discutir o que ficou de fora.
-- **Fechamento:** Desenhar no papel o vetor que o código criou.
+- **Conceito:** Duas leituras do mesmo objeto: dado e deslocamento.
+- **Atividade:** Devolutiva da Avaliação 1. Descrever objetos por dois números, desenhá-los como setas e discutir o que ficou de fora.
+- **Fechamento:** Os vetores $(2,3)$ e $(3,2)$ são iguais?
+- **Interativo:** Arrastar a ponta da seta e ver os números mudarem.
 
 ## Encontro 12: Somar e esticar vetores {#encontro-12}
 
-**Objetivo:** Somar vetores e multiplicar por um número, no papel e no código.
+**Objetivo:** Somar vetores e multiplicar por um número.
 
-- **Conceito:** Soma como caminhos em sequência; multiplicação por escalar como mudança de tamanho ou de sentido.
-- **Laboratório:** Programar o percurso de um drone em etapas e desenhar cada deslocamento e o resultado final.
-- **Fechamento:** Encontrar o vetor que leva o drone de volta ao início.
+- **Conceito:** Soma como caminhos em sequência; escalar como mudança de tamanho ou de sentido.
+- **Atividade:** Planejar no papel quadriculado a rota de um drone e conferir no projetor.
+- **Fechamento:** Encontrar o vetor que leva o drone de volta.
+- **Interativo:** Rota do drone com vetores encadeados.
 
 ## Encontro 13: O tamanho de um vetor {#encontro-13}
 
-**Objetivo:** Calcular e interpretar a norma de um vetor.
+**Objetivo:** Calcular e interpretar a norma.
 
-- **Conceito:** Do teorema de Pitágoras à norma: $\lVert v\rVert=\sqrt{x^2+y^2}$. Extensão para três ou mais componentes.
-- **Laboratório:** Calcular a norma passo a passo e conferir com `np.linalg.norm`; comparar o caminho percorrido com a distância até o início.
+- **Conceito:** Do teorema de Pitágoras a $\lVert v\rVert=\sqrt{x^2+y^2}$, e depois a três ou mais componentes.
+- **Atividade:** Calcular normas à mão e comparar o caminho percorrido com a distância em linha reta em um mapa.
 - **Fechamento:** Achar três vetores diferentes com norma 5.
 
 ## Encontro 14: Produto escalar {#encontro-14}
 
-**Objetivo:** Calcular o produto escalar e interpretá-lo como soma ponderada.
+**Objetivo:** Calcular o produto escalar como soma ponderada.
 
-- **Conceito:** Multiplicar componentes correspondentes e somar. Exemplo: média ponderada. A mesma conta aparece em um neurônio artificial.
-- **Laboratório:** Calcular médias com pesos, dar nota a filmes conforme preferências e observar o sinal do resultado ao girar um dos vetores.
-- **Fechamento:** Quando o resultado é zero? Investigar com setas perpendiculares.
+- **Conceito:** Multiplicar componentes correspondentes e somar. A mesma conta aparece na média ponderada e em um neurônio artificial.
+- **Atividade:** Dar nota a filmes conforme preferências; investigar o sinal ao girar uma das setas.
+- **Fechamento:** Quando o resultado é zero?
+- **Interativo:** Girar uma seta e acompanhar o sinal do produto escalar.
 
 ## Encontro 15: Matrizes como tabelas {#encontro-15}
 
-**Objetivo:** Criar matrizes, localizar elementos e fazer soma e transposta.
+**Objetivo:** Localizar elementos, somar e transpor matrizes.
 
-- **Conceito:** Linhas, colunas e formato; soma de matrizes; o que a transposta troca.
-- **Laboratório:** Organizar notas de uma turma fictícia em uma matriz; obter médias por estudante e por prova; somar matrizes de vendas.
-- **Fechamento:** Prever o formato (`shape`) de cinco matrizes.
+- **Conceito:** Linhas, colunas e formato.
+- **Atividade:** Montar com cartões uma matriz de notas fictícias, somar duas tabelas e transpor trocando os cartões de lugar.
+- **Fechamento:** Prever o formato de cinco matrizes.
 
 ## Encontro 16: Multiplicar matrizes {#encontro-16}
 
 **Objetivo:** Multiplicar matrizes e reconhecer quando a conta é possível.
 
-- **Conceito:** Cada elemento do resultado é um produto escalar. Formatos compatíveis e matriz identidade.
-- **Laboratório:** Fazer um caso 2×2 à mão e conferir com `@`; calcular a média ponderada da turma toda de uma vez.
-- **Fechamento:** Testar se $AB$ e $BA$ dão o mesmo resultado.
+- **Conceito:** Cada resultado é um produto escalar de linha por coluna. Matriz identidade.
+- **Atividade:** Resolver casos 2×2 em dupla e calcular a média ponderada de uma turma fictícia de uma vez.
+- **Fechamento:** $AB$ e $BA$ dão o mesmo resultado?
+- **Interativo:** Multiplicação passo a passo, com linha e coluna destacadas.
 
-## Encontro 17: Imagens são matrizes {#encontro-17}
+## Encontro 17: Laboratório 3: imagens são matrizes {#encontro-17}
 
-**Objetivo:** Abrir uma imagem como matriz e alterá-la com operações numéricas.
+**Objetivo:** Alterar uma imagem com operações numéricas.
 
-- **Conceito:** Pixel como número; tons de cinza de 0 a 255; imagem colorida como três matrizes.
-- **Laboratório:** Criar um desenho em pixels; abrir uma foto sem rostos; recortar, clarear, inverter e transpor.
-- **Fechamento:** Mostrar uma imagem alterada para a turma descobrir qual operação foi usada.
+- **Conceito:** Tons de cinza de 0 a 255; imagem colorida como três matrizes.
+- **Atividade:** Abrir uma foto sem rostos em NumPy, recortar, clarear, inverter e transpor. Entrega em dupla.
+- **Fechamento:** A turma descobre qual operação foi usada em cada imagem.
 
 ## Encontro 18: Sistemas lineares {#encontro-18}
 
-**Objetivo:** Escrever um sistema 2×2 como $Ax=b$ e resolvê-lo no computador.
+**Objetivo:** Escrever um sistema 2×2 como $Ax=b$ e interpretar a solução.
 
-- **Conceito:** Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.
-- **Laboratório:** Resolver um problema de ingressos à mão, no gráfico e com `np.linalg.solve`; observar o que ocorre com retas paralelas.
-- **Fechamento:** Conferir a solução multiplicando $A$ por $x$. Montar uma folha de resumo de uma página para consulta na avaliação.
+- **Conceito:** Duas condições ao mesmo tempo; solução como encontro de retas; casos sem solução única.
+- **Atividade:** Resolver um problema de ingressos à mão e no gráfico; ver no projetor a resolução com `np.linalg.solve`.
+- **Fechamento:** Conferir a solução multiplicando $A$ por $x$. Montar uma folha de resumo para a avaliação.
+- **Interativo:** Mover duas retas e observar um, nenhum ou infinitos encontros.
 
 ## Encontro 19: Avaliação 2: vetores e matrizes {#encontro-19}
 
 **Objetivo:** Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.
 
-- **Conceito:** Parte escrita, sem computador: contas pequenas e interpretação (40 min).
-- **Laboratório:** Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.
-- **Fechamento:** Autoavaliação e registro das dúvidas que ficaram.
+- **Conceito:** Orientações.
+- **Atividade:** Avaliação escrita individual, com contas pequenas e interpretação, com consulta à folha de resumo.
+- **Fechamento:** Autoavaliação e registro das dúvidas.
 
 ## Encontro 20: Oficina: matrizes em movimento e retomada {#encontro-20}
 
 **Objetivo:** Usar matrizes para transformar figuras e retomar o que ficou pendente.
 
-- **Conceito:** Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.
-- **Laboratório:** Devolutiva da Avaliação 2 e estações de retomada, conforme a dificuldade de cada grupo. Em seguida, transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito.
-- **Fechamento:** Balanço do semestre e combinados de recuperação paralela.
-
-::: {.callout-note title="Encontro flexível"}
-Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
-:::
+- **Conceito:** Uma matriz pode ampliar, refletir ou girar pontos.
+- **Atividade:** Devolutiva da Avaliação 2 e estações de retomada. Em seguida, descobrir a matriz por trás de cada transformação.
+- **Fechamento:** Balanço do semestre.
+- **Interativo:** Alterar os quatro números da matriz e ver a figura se transformar.

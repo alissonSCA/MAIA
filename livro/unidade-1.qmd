@@ -2,86 +2,95 @@
 title: "Unidade 1: Python como ferramenta para estudar matemática"
 ---
 
-Usar o notebook como caderno de matemática: calcular, montar tabelas, desenhar gráficos e testar hipóteses. Não supõe experiência com programação.
+Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do zero. A linguagem é ensinada em Programação e Engenharia de Software; aqui ela serve para fazer perguntas de matemática.
 
-Encontros 1 a 10 · 20 horas · 1ª etapa
+1ª etapa · Encontros 1 a 10 · 27/01 a 07/04
+
+::: {.callout-note title="Relação com as outras disciplinas"}
+**Matemática I** trata de conceito de função, domínio, zeros, sinal e inequações. Aqui, só usamos a função como modelo e observamos o efeito dos parâmetros. **Programação** ensina variáveis, condições, laços e funções. Aqui, os alunos leem e modificam trechos curtos já prontos.
+:::
 
 ## Encontro 1: Onde está a matemática da IA? {#encontro-01}
 
-**Objetivo:** Reconhecer que dados, imagens e textos viram números e executar o primeiro notebook.
+**Objetivo:** Reconhecer que imagens, gostos e previsões viram números.
 
-- **Conceito:** Três exemplos (recomendação de filmes, foto, previsão) e a pergunta: que números o computador usa aqui? Apresentação da disciplina e das avaliações.
-- **Laboratório:** Diagnóstico curto, sem nota: porcentagem, potências, plano cartesiano e leitura de gráficos. Depois, abrir o notebook, executar células e usar o Python como calculadora.
-- **Fechamento:** Cada estudante registra no notebook uma dúvida e um exemplo de IA do cotidiano.
+- **Conceito:** Três perguntas: como o computador vê uma imagem, compara gostos e faz uma previsão?
+- **Atividade:** Explorar as três situações no projetor e refazer uma no papel quadriculado. Depois, diagnóstico curto, sem nota: porcentagem, potências, plano cartesiano e leitura de gráficos.
+- **Fechamento:** Cada estudante escreve um exemplo de IA do cotidiano e os números que ela usaria.
+- **Interativo:** Desenho em pixels, comparador de gostos e reta de previsão ([aula pronta](aula-01.qmd)).
 
-## Encontro 2: Números, variáveis e tipos {#encontro-02}
+## Encontro 2: Modelos: uma regra que faz previsões {#encontro-02}
 
-**Objetivo:** Guardar valores em variáveis e prever o resultado de uma expressão numérica.
+**Objetivo:** Usar uma regra simples para prever e reconhecer entrada, saída e parâmetros.
 
-- **Conceito:** Variável como nome para um valor; inteiros e decimais; ordem das operações; por que `0.1 + 0.2` não mostra exatamente `0.3`.
-- **Laboratório:** Traduzir fórmulas para Python: IMC, desconto, velocidade média. Prever no papel antes de executar.
-- **Fechamento:** Corrigir em dupla um notebook com três erros plantados.
+- **Conceito:** Um modelo recebe um número e devolve uma previsão. Em $y=ax+b$, quem muda é a entrada; quem se ajusta são $a$ e $b$.
+- **Atividade:** Em grupos, criar no papel uma regra para o preço de uma corrida ou de um lanche, trocar com outro grupo e testar. Traduzir a regra para uma linha de Python.
+- **Fechamento:** O que na sua regra é entrada e o que é parâmetro?
 
-## Encontro 3: Funções: da regra ao código {#encontro-03}
+## Encontro 3: Laboratório 1: o notebook como caderno {#encontro-03}
 
-**Objetivo:** Escrever uma função matemática em Python e montar sua tabela de valores.
+**Objetivo:** Executar, alterar e comentar um notebook pronto.
 
-- **Conceito:** Função como regra entrada → saída; $f(x)=ax+b$ e o papel de $a$ e $b$.
-- **Laboratório:** Criar funções com `def`, calcular valores e comparar dois planos de celular para achar onde o preço empata.
-- **Fechamento:** Explicar em uma frase o que $a$ e $b$ significam no problema dos planos.
+- **Conceito:** Célula de texto e célula de código; prever antes de executar.
+- **Atividade:** Mudar valores de um modelo pronto, ler mensagens de erro e gerar o primeiro gráfico. Observar por que `0.1 + 0.2` não mostra exatamente `0.3`.
+- **Fechamento:** Salvar o notebook com uma previsão que deu errado e a explicação.
 
-## Encontro 4: NumPy: muitos números de uma vez {#encontro-04}
+## Encontro 4: Muitos números de uma vez {#encontro-04}
 
-**Objetivo:** Criar arrays de uma dimensão e acessar seus elementos.
+**Objetivo:** Localizar e selecionar elementos em uma sequência de números.
 
-- **Conceito:** Sequência de números como um só objeto; posição começa em zero; passo constante com `arange` e `linspace`.
-- **Laboratório:** Montar arrays com temperaturas de uma semana; selecionar, fatiar, achar máximo, mínimo e média.
-- **Fechamento:** Desafio: gerar os múltiplos de 5 de duas maneiras.
+- **Conceito:** O array do NumPy como fila numerada; a posição começa em zero; passo constante.
+- **Atividade:** Jogo das posições com cartões: prever o que cada seleção devolve. Conferir no projetor e registrar no caderno.
+- **Fechamento:** Escrever a seleção que devolve os três últimos números.
+- **Interativo:** Fila de números: escolher início, fim e passo e ver quais elementos acendem.
 
-## Encontro 5: Operações vetorizadas {#encontro-05}
+## Encontro 5: Uma conta para todos {#encontro-05}
 
-**Objetivo:** Aplicar uma mesma conta a todos os elementos de um array.
+**Objetivo:** Prever o resultado de uma operação aplicada a todos os elementos.
 
-- **Conceito:** Operação elemento a elemento; comparação com repetir a conta um a um.
-- **Laboratório:** Converter Celsius em Fahrenheit, aplicar reajustes de preço e calcular $f(x)$ para 100 valores de $x$ em uma linha.
-- **Fechamento:** Prever o tamanho e os valores do resultado antes de executar.
+- **Conceito:** Operação elemento a elemento, média, máximo e mínimo.
+- **Atividade:** Converter temperaturas e reajustar preços à mão, em tabela, e comparar com a linha única em NumPy mostrada no projetor.
+- **Fechamento:** Quantas contas uma linha de código substituiu?
 
-## Encontro 6: Gráficos com Matplotlib {#encontro-06}
+## Encontro 6: Gráficos que explicam e gráficos que enganam {#encontro-06}
 
-**Objetivo:** Construir e ler o gráfico de uma função.
+**Objetivo:** Ler e criticar um gráfico a partir da escala e dos eixos.
 
-- **Conceito:** Do par $(x, y)$ à curva; escala, eixos, título e legenda; como uma escala mal escolhida engana.
-- **Laboratório:** Traçar retas variando $a$ e $b$; refazer o gráfico dos planos de celular e localizar o empate.
-- **Fechamento:** Trocar de gráfico com um colega e interpretar sem ler o código.
+- **Conceito:** Do par $(x,y)$ à curva; escala, título e legenda.
+- **Atividade:** Analisar gráficos com eixo cortado, achar o problema e redesenhar a versão honesta no papel quadriculado.
+- **Fechamento:** Uma frase que o gráfico permite dizer e outra que ele não permite.
+- **Interativo:** Mudar a escala do eixo e ver a mesma informação parecer diferente.
 
-## Encontro 7: Famílias de funções {#encontro-07}
+## Encontro 7: O que cada parâmetro muda {#encontro-07}
 
-**Objetivo:** Comparar as funções afim, quadrática e exponencial ao variar parâmetros.
+**Objetivo:** Comparar o crescimento afim, quadrático e exponencial ao variar parâmetros.
 
-- **Conceito:** Três formas de crescer: constante, em parábola e multiplicativa. Vértice da parábola como ponto mais baixo ou mais alto.
-- **Laboratório:** Galeria de gráficos: cada grupo varia um parâmetro e descreve o efeito. Comparar $2x$, $x^2$ e $2^x$ na mesma figura.
-- **Fechamento:** Associar três situações reais à família mais adequada. Guardar a parábola: ela volta na Unidade 4.
+- **Conceito:** Três formas de crescer: somar sempre o mesmo, formar uma parábola, multiplicar sempre pelo mesmo.
+- **Atividade:** Desafio “acerte a curva”: descobrir os parâmetros que reproduzem um gráfico. Sem calcular zeros nem resolver inequações, que ficam para Matemática I.
+- **Fechamento:** Associar três situações reais à forma de crescimento.
+- **Interativo:** Curvas com controles deslizantes e curva-alvo.
 
-## Encontro 8: Decidir: estruturas condicionais {#encontro-08}
+## Encontro 8: Laboratório 2: arrays e gráficos {#encontro-08}
 
-**Objetivo:** Usar condições para representar regras de decisão e funções por partes.
+**Objetivo:** Usar NumPy e Matplotlib para comparar modelos.
 
-- **Conceito:** Verdadeiro e falso; comparação; função definida por partes. A função ReLU como exemplo usado em redes neurais.
-- **Laboratório:** Programar uma tarifa por faixas, a ReLU e um filtro de mensagens que decide por um limite. Mudar o limite e contar os erros.
-- **Fechamento:** Discutir: quem escolhe o limite, e o que acontece quando ele está errado?
+- **Conceito:** Leitura do roteiro e previsão do resultado.
+- **Atividade:** Completar um notebook com lacunas: criar valores de $x$, calcular três modelos e desenhá-los na mesma figura. Entrega em dupla.
+- **Fechamento:** Explicar em duas frases qual modelo cresce mais rápido e a partir de onde.
 
-## Encontro 9: Repetir: laços e aproximações {#encontro-09}
+## Encontro 9: Decidir e repetir {#encontro-09}
 
-**Objetivo:** Usar repetição para acumular valores e procurar o melhor resultado.
+**Objetivo:** Interpretar um limite de decisão e uma busca por tentativas.
 
-- **Conceito:** `for` e `while`; acumulador; tentativa, medida e ajuste.
-- **Laboratório:** Simular crescimento de seguidores mês a mês; varrer valores de $x$ para achar o menor valor de uma parábola.
-- **Fechamento:** Revisão da unidade com uma lista curta, feita em dupla.
+- **Conceito:** Regra com limite, função ReLU e busca do melhor valor por repetição.
+- **Atividade:** Ajustar o limite de um filtro de mensagens e contar os dois tipos de erro. Acompanhar em tabela, no papel, uma busca do menor valor.
+- **Fechamento:** Quem escolhe o limite, e quem é afetado pelo erro? Revisão para a avaliação.
+- **Interativo:** Filtro com limite móvel e contagem de erros.
 
-## Encontro 10: Avaliação 1: Python e funções {#encontro-10}
+## Encontro 10: Avaliação 1: modelos, sequências e gráficos {#encontro-10}
 
-**Objetivo:** Mostrar autonomia para calcular, programar e interpretar gráficos.
+**Objetivo:** Mostrar compreensão de modelos, arrays, gráficos e parâmetros.
 
-- **Conceito:** Orientações e leitura do problema.
-- **Laboratório:** Avaliação prática individual no notebook: uma situação com função, tabela, gráfico, condição e interpretação escrita.
-- **Fechamento:** Autoavaliação: o que já faço sozinho e o que preciso retomar.
+- **Conceito:** Orientações.
+- **Atividade:** Avaliação escrita individual, com leitura de trechos curtos de Python e interpretação de gráficos.
+- **Fechamento:** Autoavaliação.
