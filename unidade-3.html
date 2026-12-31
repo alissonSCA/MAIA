@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-28ce91920ef52408dcbb98b074789704.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-46aa5d68be6b70b825efa6313e44c59c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -136,6 +136,11 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./aula-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./unidade-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></a>
   </div>
 </li>
@@ -180,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#encontro-24" id="toc-encontro-24" class="nav-link" data-scroll-target="#encontro-24">Encontro 24: Escala e normalização</a></li>
   <li><a href="#encontro-25" id="toc-encontro-25" class="nav-link" data-scroll-target="#encontro-25">Encontro 25: Similaridade de cosseno</a></li>
   <li><a href="#encontro-26" id="toc-encontro-26" class="nav-link" data-scroll-target="#encontro-26">Encontro 26: Qual medida usar?</a></li>
-  <li><a href="#encontro-27" id="toc-encontro-27" class="nav-link" data-scroll-target="#encontro-27">Encontro 27: Vizinho mais próximo</a></li>
+  <li><a href="#encontro-27" id="toc-encontro-27" class="nav-link" data-scroll-target="#encontro-27">Encontro 27: Laboratório 4: vizinho mais próximo</a></li>
   <li><a href="#encontro-28" id="toc-encontro-28" class="nav-link" data-scroll-target="#encontro-28">Encontro 28: Agrupar por proximidade</a></li>
   <li><a href="#encontro-29" id="toc-encontro-29" class="nav-link" data-scroll-target="#encontro-29">Encontro 29: Ver muitas dimensões em duas</a></li>
   <li><a href="#encontro-30" id="toc-encontro-30" class="nav-link" data-scroll-target="#encontro-30">Encontro 30: Avaliação 3: distância e similaridade</a></li>
@@ -209,69 +214,85 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Transformar pessoas, filmes, imagens e palavras em vetores e medir o quanto se parecem. É a ideia por trás de recomendação, busca e classificação.</p>
-<p>Encontros 21 a 30 · 20 horas · 2ª etapa</p>
+<p>Transformar filmes, imagens e palavras em vetores e medir o quanto se parecem.</p>
+<p>3ª etapa · Encontros 21 a 30 · 2027.2</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Relação com as outras disciplinas
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Pela ordem do projeto do curso, a trigonometria de <strong>Matemática I</strong> deve vir depois desta unidade. Por isso, o cosseno entra como medida de direção obtida do produto escalar, sem ciclo trigonométrico. De <strong>Programação</strong>, aproveitamos listas, laços e funções, já estudados.</p>
+</div>
+</div>
 <section id="encontro-21" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-21">Encontro 21: Dados como vetores</h2>
 <p><strong>Objetivo:</strong> Transformar objetos em vetores escolhendo características.</p>
 <ul>
 <li><strong>Conceito:</strong> Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.</li>
-<li><strong>Laboratório:</strong> A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.</li>
+<li><strong>Atividade:</strong> A turma dá notas a músicas ou filmes e monta a matriz no quadro, sem identificar as pessoas.</li>
 <li><strong>Fechamento:</strong> Que informação importante não coube nos números?</li>
 </ul>
 </section>
 <section id="encontro-22" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-22">Encontro 22: Muitas dimensões</h2>
-<p><strong>Objetivo:</strong> Explicar dimensionalidade e a ideia intuitiva de espaço vetorial.</p>
+<p><strong>Objetivo:</strong> Explicar dimensão e a ideia intuitiva de espaço vetorial.</p>
 <ul>
-<li><strong>Conceito:</strong> Dimensão como quantidade de números de cada vetor. No espaço, somar vetores e multiplicar por números continua dando vetores do mesmo espaço.</li>
-<li><strong>Laboratório:</strong> Explorar cores como vetores de 3 dimensões e imagens de dígitos 8×8 como vetores de 64. Calcular a “imagem média” de um dígito.</li>
+<li><strong>Conceito:</strong> Dimensão como quantidade de números. Somar vetores e multiplicar por números mantém o resultado no mesmo espaço.</li>
+<li><strong>Atividade:</strong> Misturar cores como vetores de 3 dimensões; ler um dígito 8×8 como vetor de 64.</li>
 <li><strong>Fechamento:</strong> Dizer a dimensão de cinco conjuntos de dados.</li>
+<li><strong>Interativo:</strong> Misturador de cores vermelho, verde e azul.</li>
 </ul>
 </section>
 <section id="encontro-23" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-23">Encontro 23: Distância euclidiana</h2>
-<p><strong>Objetivo:</strong> Calcular a distância entre dois vetores com qualquer número de componentes.</p>
+<p><strong>Objetivo:</strong> Calcular a distância entre vetores com qualquer número de componentes.</p>
 <ul>
 <li><strong>Conceito:</strong> Distância como norma da diferença: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">‖</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow></mrow><annotation encoding="application/x-tex">d(u,v)=\lVert u-v\rVert</annotation></semantics></math>.</li>
-<li><strong>Laboratório:</strong> Calcular distâncias entre gostos da turma, primeiro em duas dimensões e depois em todas; montar a tabela de distâncias.</li>
-<li><strong>Fechamento:</strong> Quem é o par mais próximo? O resultado faz sentido?</li>
+<li><strong>Atividade:</strong> Calcular em grupos a tabela de distâncias entre filmes e localizar o par mais próximo.</li>
+<li><strong>Fechamento:</strong> O resultado faz sentido?</li>
 </ul>
 </section>
 <section id="encontro-24" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-24">Encontro 24: Escala e normalização</h2>
 <p><strong>Objetivo:</strong> Perceber o efeito da escala e normalizar vetores.</p>
 <ul>
-<li><strong>Conceito:</strong> Uma coluna em reais pode esconder outra em anos. Duas ideias diferentes: pôr as colunas na mesma escala e deixar um vetor com norma 1.</li>
-<li><strong>Laboratório:</strong> Comparar celulares por preço e memória antes e depois do ajuste de escala; normalizar vetores e conferir a norma.</li>
-<li><strong>Fechamento:</strong> Explicar por que o vizinho mais próximo mudou.</li>
+<li><strong>Conceito:</strong> Uma coluna em reais pode esconder outra em anos. Duas ideias diferentes: mesma escala nas colunas e vetor com norma 1.</li>
+<li><strong>Atividade:</strong> Comparar celulares por preço e memória antes e depois do ajuste; normalizar vetores à mão.</li>
+<li><strong>Fechamento:</strong> Por que o vizinho mais próximo mudou?</li>
+<li><strong>Interativo:</strong> Mudar a unidade de uma coluna e ver o vizinho mudar.</li>
 </ul>
 </section>
 <section id="encontro-25" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-25">Encontro 25: Similaridade de cosseno</h2>
-<p><strong>Objetivo:</strong> Comparar a direção de dois vetores com o cosseno.</p>
+<p><strong>Objetivo:</strong> Comparar a direção de dois vetores.</p>
 <ul>
-<li><strong>Conceito:</strong> Mesmo sentido, perpendicular e sentido oposto: valores 1, 0 e −1. Fórmula a partir do produto escalar e das normas.</li>
-<li><strong>Laboratório:</strong> Implementar a similaridade e comparar textos curtos pela contagem de palavras, inclusive textos de tamanhos diferentes.</li>
-<li><strong>Fechamento:</strong> Prever a similaridade entre <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">3v</annotation></semantics></math> e conferir.</li>
+<li><strong>Conceito:</strong> Mesmo sentido, perpendicular e sentido oposto: 1, 0 e −1. Cálculo pelo produto escalar e pelas normas.</li>
+<li><strong>Atividade:</strong> Contar palavras de textos curtos, montar os vetores e calcular a similaridade.</li>
+<li><strong>Fechamento:</strong> Prever a similaridade entre <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">3v</annotation></semantics></math>.</li>
+<li><strong>Interativo:</strong> Duas setas móveis com distância e cosseno lado a lado.</li>
 </ul>
 </section>
 <section id="encontro-26" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-26">Encontro 26: Qual medida usar?</h2>
-<p><strong>Objetivo:</strong> Escolher entre distância, cosseno e produto escalar conforme o problema.</p>
+<p><strong>Objetivo:</strong> Escolher entre distância, cosseno e produto escalar.</p>
 <ul>
 <li><strong>Conceito:</strong> O que cada medida valoriza: posição, direção ou direção com tamanho.</li>
-<li><strong>Laboratório:</strong> Construir um recomendador simples com os dados da turma e comparar as recomendações das três medidas.</li>
-<li><strong>Fechamento:</strong> Defender a escolha de uma medida em um minuto.</li>
+<li><strong>Atividade:</strong> Cada grupo recomenda um filme com uma medida diferente e defende a escolha.</li>
+<li><strong>Fechamento:</strong> Um caso em que a medida do seu grupo falha.</li>
 </ul>
 </section>
 <section id="encontro-27" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-27">Encontro 27: Vizinho mais próximo</h2>
+<h2 class="anchored" data-anchor-id="encontro-27">Encontro 27: Laboratório 4: vizinho mais próximo</h2>
 <p><strong>Objetivo:</strong> Classificar um exemplo novo pelo mais parecido.</p>
 <ul>
-<li><strong>Conceito:</strong> Guardar exemplos, medir distâncias, copiar o rótulo do mais próximo. Separar dados para teste.</li>
-<li><strong>Laboratório:</strong> Implementar o vizinho mais próximo só com NumPy e classificar dígitos; olhar os erros e calcular a proporção de acertos.</li>
-<li><strong>Fechamento:</strong> Por que testar com os mesmos exemplos guardados não vale?</li>
+<li><strong>Conceito:</strong> Guardar exemplos, medir distâncias e copiar o rótulo do mais próximo. Separar dados para teste.</li>
+<li><strong>Atividade:</strong> Completar um notebook que classifica dígitos com NumPy, examinar os erros e calcular a proporção de acertos. Entrega em dupla.</li>
+<li><strong>Fechamento:</strong> Por que testar com os exemplos guardados não vale?</li>
 </ul>
 </section>
 <section id="encontro-28" class="level2">
@@ -279,39 +300,28 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objetivo:</strong> Formar grupos de dados sem usar rótulos.</p>
 <ul>
 <li><strong>Conceito:</strong> Ligar cada ponto ao centro mais próximo e recalcular o centro pela média.</li>
-<li><strong>Laboratório:</strong> Fazer uma rodada no papel, com pontos no quadriculado, e depois repetir o processo no código com gráfico a cada passo.</li>
-<li><strong>Fechamento:</strong> Mudar os centros iniciais e comparar os grupos.</li>
+<li><strong>Atividade:</strong> Fazer uma rodada no papel quadriculado e continuar no projetor.</li>
+<li><strong>Fechamento:</strong> Mudar os centros iniciais muda os grupos?</li>
+<li><strong>Interativo:</strong> Agrupamento passo a passo, com centros móveis.</li>
 </ul>
 </section>
 <section id="encontro-29" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-29">Encontro 29: Ver muitas dimensões em duas</h2>
-<p><strong>Objetivo:</strong> Representar dados de várias dimensões em um gráfico plano e reconhecer a perda.</p>
+<p><strong>Objetivo:</strong> Ler um gráfico plano de dados com várias dimensões e reconhecer a perda.</p>
 <ul>
-<li><strong>Conceito:</strong> Sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.</li>
-<li><strong>Laboratório:</strong> Desenhar os dígitos em duas dimensões, com a projeção já fornecida, e conferir se vizinhos no gráfico são vizinhos nos dados. Lançamento do Projeto Integrador e formação das equipes.</li>
-<li><strong>Fechamento:</strong> Cada equipe escolhe um tema e uma pergunta para o projeto.</li>
+<li><strong>Conceito:</strong> A sombra de um objeto como analogia; escolher duas colunas ou usar uma projeção pronta.</li>
+<li><strong>Atividade:</strong> Desenhar sombras de objetos e comparar projeções. Lançamento do Projeto Integrador e formação das equipes.</li>
+<li><strong>Fechamento:</strong> Cada equipe escolhe tema e pergunta. Revisão para a avaliação.</li>
+<li><strong>Interativo:</strong> Girar uma nuvem de pontos em 3D e ver sua sombra em 2D.</li>
 </ul>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Encontro flexível
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.</p>
-</div>
-</div>
 </section>
 <section id="encontro-30" class="level2">
 <h2 class="anchored" data-anchor-id="encontro-30">Encontro 30: Avaliação 3: distância e similaridade</h2>
 <p><strong>Objetivo:</strong> Calcular, escolher e interpretar medidas de proximidade.</p>
 <ul>
-<li><strong>Conceito:</strong> Parte escrita: contas pequenas e escolha justificada de uma medida (40 min).</li>
-<li><strong>Laboratório:</strong> Parte prática no notebook: encontrar os itens mais parecidos em um conjunto novo e comentar o resultado.</li>
-<li><strong>Fechamento:</strong> Entrega da proposta do projeto: pergunta, dados e divisão de tarefas.</li>
+<li><strong>Conceito:</strong> Orientações.</li>
+<li><strong>Atividade:</strong> Avaliação escrita individual, com contas pequenas e escolha justificada de uma medida.</li>
+<li><strong>Fechamento:</strong> Entrega da proposta do projeto.</li>
 </ul>
 
 

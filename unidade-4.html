@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-28ce91920ef52408dcbb98b074789704.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-46aa5d68be6b70b825efa6313e44c59c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -136,6 +136,11 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./aula-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./unidade-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></a>
   </div>
 </li>
@@ -180,9 +185,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#encontro-34" id="toc-encontro-34" class="nav-link" data-scroll-target="#encontro-34">Encontro 34: Gradiente descendente em uma variável</a></li>
   <li><a href="#encontro-35" id="toc-encontro-35" class="nav-link" data-scroll-target="#encontro-35">Encontro 35: O tamanho do passo</a></li>
   <li><a href="#encontro-36" id="toc-encontro-36" class="nav-link" data-scroll-target="#encontro-36">Encontro 36: Dois parâmetros e o gradiente</a></li>
-  <li><a href="#encontro-37" id="toc-encontro-37" class="nav-link" data-scroll-target="#encontro-37">Encontro 37: Regressão linear por gradiente descendente</a></li>
+  <li><a href="#encontro-37" id="toc-encontro-37" class="nav-link" data-scroll-target="#encontro-37">Encontro 37: Laboratório 5: regressão linear</a></li>
   <li><a href="#encontro-38" id="toc-encontro-38" class="nav-link" data-scroll-target="#encontro-38">Encontro 38: A matemática nas IAs de hoje</a></li>
-  <li><a href="#encontro-39" id="toc-encontro-39" class="nav-link" data-scroll-target="#encontro-39">Encontro 39: Oficina do Projeto Integrador</a></li>
+  <li><a href="#encontro-39" id="toc-encontro-39" class="nav-link" data-scroll-target="#encontro-39">Encontro 39: Laboratório 6: oficina do projeto</a></li>
   <li><a href="#encontro-40" id="toc-encontro-40" class="nav-link" data-scroll-target="#encontro-40">Encontro 40: Apresentação dos projetos</a></li>
   </ul>
 </nav>
@@ -209,99 +214,105 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Entender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas: a inclinação é estudada por tabelas, gráficos e pequenas variações.</p>
-<p>Encontros 31 a 40 · 20 horas · 2ª etapa</p>
-<section id="encontro-31" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-31">Encontro 31: Modelo, previsão e erro</h2>
-<p><strong>Objetivo:</strong> Medir o quanto uma reta erra ao prever dados.</p>
-<ul>
-<li><strong>Conceito:</strong> Modelo como função com números ajustáveis; erro de cada ponto; custo como média dos erros ao quadrado.</li>
-<li><strong>Laboratório:</strong> Devolutiva da Avaliação 3. Ajustar uma reta “no olho” a dados de estudo e nota, calcular o custo e disputar o menor valor.</li>
-<li><strong>Fechamento:</strong> Por que não basta somar os erros com sinal?</li>
-</ul>
-</section>
-<section id="encontro-32" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-32">Encontro 32: Procurar o menor custo</h2>
-<p><strong>Objetivo:</strong> Relacionar o valor de um parâmetro ao custo do modelo.</p>
-<ul>
-<li><strong>Conceito:</strong> O custo também é uma função: para cada inclinação da reta, um custo. O gráfico é uma parábola, como na Unidade 1.</li>
-<li><strong>Laboratório:</strong> Com <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">y=ax</annotation></semantics></math>, testar muitos valores de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, desenhar o custo e localizar o mínimo.</li>
-<li><strong>Fechamento:</strong> E se houvesse mil parâmetros? Por que testar tudo não funciona?</li>
-</ul>
-</section>
-<section id="encontro-33" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-33">Encontro 33: Inclinação: para que lado descer?</h2>
-<p><strong>Objetivo:</strong> Estimar a inclinação de uma curva em um ponto e usar seu sinal.</p>
-<ul>
-<li><strong>Conceito:</strong> Variação da saída dividida por uma variação pequena da entrada. Inclinação positiva: para descer, diminua <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>; negativa: aumente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</li>
-<li><strong>Laboratório:</strong> Calcular inclinações por aproximação em vários pontos de uma parábola e desenhar as setas de descida.</li>
-<li><strong>Fechamento:</strong> Jogo “descer a serra na neblina”: decidir o passo só com a inclinação. Entrega do projeto: dados organizados em matriz.</li>
-</ul>
-</section>
-<section id="encontro-34" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-34">Encontro 34: Gradiente descendente em uma variável</h2>
-<p><strong>Objetivo:</strong> Programar o laço do gradiente descendente e acompanhar a convergência.</p>
-<ul>
-<li><strong>Conceito:</strong> Novo valor = valor atual − taxa × inclinação. Repetir até a mudança ficar pequena.</li>
-<li><strong>Laboratório:</strong> Fazer três passos à mão, programar o laço e desenhar o caminho na curva e a queda do custo.</li>
-<li><strong>Fechamento:</strong> Começar de outro ponto: o destino muda?</li>
-</ul>
-</section>
-<section id="encontro-35" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-35">Encontro 35: O tamanho do passo</h2>
-<p><strong>Objetivo:</strong> Avaliar o efeito da taxa de aprendizado.</p>
-<ul>
-<li><strong>Conceito:</strong> Passo pequeno demora; passo grande pode oscilar ou se afastar do mínimo.</li>
-<li><strong>Laboratório:</strong> Comparar quatro taxas em um mesmo gráfico e escrever um guia para diagnosticar cada comportamento.</li>
-<li><strong>Fechamento:</strong> Diagnosticar três gráficos de custo sem ver o código.</li>
-</ul>
-</section>
-<section id="encontro-36" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-36">Encontro 36: Dois parâmetros e o gradiente</h2>
-<p><strong>Objetivo:</strong> Interpretar o gradiente como seta que aponta para a maior subida.</p>
-<ul>
-<li><strong>Conceito:</strong> Curvas de nível como mapa de relevo; uma inclinação para cada parâmetro; o caminho contrário ao gradiente.</li>
-<li><strong>Laboratório:</strong> Explorar o custo de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y=ax+b</annotation></semantics></math> em um mapa de cores e traçar o caminho da descida nos dois parâmetros.</li>
-<li><strong>Fechamento:</strong> Marcar no mapa a próxima posição. Entrega do projeto: gráficos e análise de proximidade.</li>
-</ul>
-</section>
-<section id="encontro-37" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-37">Encontro 37: Regressão linear por gradiente descendente</h2>
-<p><strong>Objetivo:</strong> Ajustar uma reta a dados e interpretar o resultado.</p>
-<ul>
-<li><strong>Conceito:</strong> Juntar as peças: dados, modelo, custo, gradiente e repetição. Por que ajustar a escala ajuda.</li>
-<li><strong>Laboratório:</strong> Implementar o ajuste completo, comparar com a reta feita no olho e com <code>np.polyfit</code>, e fazer uma previsão.</li>
-<li><strong>Fechamento:</strong> Até onde dá para confiar na previsão fora dos dados?</li>
-</ul>
-</section>
-<section id="encontro-38" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-38">Encontro 38: A matemática nas IAs de hoje</h2>
-<p><strong>Objetivo:</strong> Reconhecer vetores, similaridade e otimização em sistemas atuais.</p>
-<ul>
-<li><strong>Conceito:</strong> Três paradas: aprendizado de máquina, visão computacional e IA generativa. Palavras como vetores e treino como redução de erro.</li>
-<li><strong>Laboratório:</strong> Investigar um conjunto pequeno de vetores de palavras, já fornecido, e discutir vieses. Tempo de equipe para a etapa de gradiente descendente do projeto.</li>
-<li><strong>Fechamento:</strong> Mapa da disciplina: ligar cada unidade a um exemplo real.</li>
-</ul>
+<p>Entender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas.</p>
+<p>4ª etapa · Encontros 31 a 40 · 2027.2</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Encontro flexível
+<span class="screen-reader-only">Nota</span>Relação com as outras disciplinas
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.</p>
+<p>A parábola e seu ponto mínimo já devem ter sido vistos em <strong>Matemática I</strong>; aqui viram gráfico do custo, sem refazer fórmulas do vértice. <strong>Programação</strong> apresenta NumPy e Matplotlib no fim do ano, quando a turma já os terá usado aqui.</p>
 </div>
 </div>
+<section id="encontro-31" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-31">Encontro 31: Modelo, previsão e erro</h2>
+<p><strong>Objetivo:</strong> Medir o quanto uma reta erra.</p>
+<ul>
+<li><strong>Conceito:</strong> Erro de cada ponto; custo como média dos erros ao quadrado.</li>
+<li><strong>Atividade:</strong> Devolutiva da Avaliação 3. Ajustar uma reta com barbante sobre pontos no papel, calcular o custo e disputar o menor valor.</li>
+<li><strong>Fechamento:</strong> Por que não basta somar os erros com sinal?</li>
+<li><strong>Interativo:</strong> Reta móvel com os quadrados dos erros desenhados.</li>
+</ul>
+</section>
+<section id="encontro-32" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-32">Encontro 32: Procurar o menor custo</h2>
+<p><strong>Objetivo:</strong> Relacionar o valor de um parâmetro ao custo.</p>
+<ul>
+<li><strong>Conceito:</strong> Para cada inclinação da reta, um custo. O gráfico é uma parábola.</li>
+<li><strong>Atividade:</strong> Cada grupo calcula o custo para um valor de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>; a turma junta os pontos e desenha a curva.</li>
+<li><strong>Fechamento:</strong> E se houvesse mil parâmetros?</li>
+</ul>
+</section>
+<section id="encontro-33" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-33">Encontro 33: Inclinação: para que lado descer?</h2>
+<p><strong>Objetivo:</strong> Estimar a inclinação de uma curva e usar seu sinal.</p>
+<ul>
+<li><strong>Conceito:</strong> Variação da saída dividida por uma variação pequena da entrada.</li>
+<li><strong>Atividade:</strong> Jogo “descer a serra na neblina”: decidir o passo só com a inclinação. Calcular inclinações por aproximação em tabela.</li>
+<li><strong>Fechamento:</strong> Inclinação positiva: para que lado ir? Entrega do projeto: dados em matriz.</li>
+<li><strong>Interativo:</strong> Zoom em um ponto da curva até ela parecer uma reta.</li>
+</ul>
+</section>
+<section id="encontro-34" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-34">Encontro 34: Gradiente descendente em uma variável</h2>
+<p><strong>Objetivo:</strong> Executar o método e acompanhar a convergência.</p>
+<ul>
+<li><strong>Conceito:</strong> Novo valor = valor atual − taxa × inclinação.</li>
+<li><strong>Atividade:</strong> Fazer três passos à mão, prever o quarto e conferir. Ler o laço em Python que repete a mesma conta.</li>
+<li><strong>Fechamento:</strong> Começar de outro ponto muda o destino?</li>
+<li><strong>Interativo:</strong> Descida passo a passo na curva, com a queda do custo.</li>
+</ul>
+</section>
+<section id="encontro-35" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-35">Encontro 35: O tamanho do passo</h2>
+<p><strong>Objetivo:</strong> Avaliar o efeito da taxa de aprendizado.</p>
+<ul>
+<li><strong>Conceito:</strong> Passo pequeno demora; passo grande pode oscilar ou se afastar.</li>
+<li><strong>Atividade:</strong> Testar taxas no projetor e montar um guia de diagnóstico.</li>
+<li><strong>Fechamento:</strong> Diagnosticar três gráficos de custo.</li>
+<li><strong>Interativo:</strong> A mesma descida, com controle da taxa.</li>
+</ul>
+</section>
+<section id="encontro-36" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-36">Encontro 36: Dois parâmetros e o gradiente</h2>
+<p><strong>Objetivo:</strong> Interpretar o gradiente como seta de maior subida.</p>
+<ul>
+<li><strong>Conceito:</strong> Curvas de nível como mapa de relevo; caminho contrário ao gradiente.</li>
+<li><strong>Atividade:</strong> Traçar no papel a descida em um mapa de curvas de nível. Verificação curta, escrita, sobre a unidade.</li>
+<li><strong>Fechamento:</strong> Entrega do projeto: gráficos e análise de proximidade.</li>
+<li><strong>Interativo:</strong> Mapa de curvas de nível com a seta do gradiente.</li>
+</ul>
+</section>
+<section id="encontro-37" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-37">Encontro 37: Laboratório 5: regressão linear</h2>
+<p><strong>Objetivo:</strong> Ajustar uma reta a dados por gradiente descendente.</p>
+<ul>
+<li><strong>Conceito:</strong> Dados, modelo, custo, gradiente e repetição, agora juntos.</li>
+<li><strong>Atividade:</strong> Completar o notebook do ajuste, comparar com <code>np.polyfit</code> e fazer uma previsão. As equipes já usam os dados do projeto.</li>
+<li><strong>Fechamento:</strong> Até onde dá para confiar na previsão?</li>
+</ul>
+</section>
+<section id="encontro-38" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-38">Encontro 38: A matemática nas IAs de hoje</h2>
+<p><strong>Objetivo:</strong> Reconhecer vetores, similaridade e otimização em sistemas atuais.</p>
+<ul>
+<li><strong>Conceito:</strong> Aprendizado de máquina, visão computacional e IA generativa.</li>
+<li><strong>Atividade:</strong> Explorar palavras como vetores e discutir vieses. Tempo de equipe para o texto do projeto.</li>
+<li><strong>Fechamento:</strong> Ligar cada unidade a um exemplo real.</li>
+<li><strong>Interativo:</strong> Mapa de palavras: escolher uma e ver as mais próximas.</li>
+</ul>
 </section>
 <section id="encontro-39" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-39">Encontro 39: Oficina do Projeto Integrador</h2>
+<h2 class="anchored" data-anchor-id="encontro-39">Encontro 39: Laboratório 6: oficina do projeto</h2>
 <p><strong>Objetivo:</strong> Concluir e revisar o notebook do projeto.</p>
 <ul>
 <li><strong>Conceito:</strong> Como contar uma história com dados: pergunta, método, resultado e limite.</li>
-<li><strong>Laboratório:</strong> Trabalho em equipe com atendimento; troca de notebooks entre equipes e revisão com a lista de critérios.</li>
+<li><strong>Atividade:</strong> Trabalho em equipe e troca de notebooks para revisão com a lista de critérios.</li>
 <li><strong>Fechamento:</strong> Entregar o notebook que executa do início ao fim.</li>
 </ul>
 </section>
@@ -310,8 +321,8 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Objetivo:</strong> Apresentar e defender as escolhas matemáticas do projeto.</p>
 <ul>
 <li><strong>Conceito:</strong> Combinados da apresentação e da escuta.</li>
-<li><strong>Laboratório:</strong> Apresentações curtas, com uma pergunta de outra equipe e uma do professor para cada grupo.</li>
-<li><strong>Fechamento:</strong> Autoavaliação, balanço do ano e conexão com as disciplinas do 2º ano.</li>
+<li><strong>Atividade:</strong> Apresentações curtas, com uma pergunta de outra equipe e uma do professor.</li>
+<li><strong>Fechamento:</strong> Balanço do ano.</li>
 </ul>
 
 

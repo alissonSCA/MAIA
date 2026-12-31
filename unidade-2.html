@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./unidade-3.html" rel="next">
-<link href="./unidade-1.html" rel="prev">
+<link href="./aula-01.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-28ce91920ef52408dcbb98b074789704.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-46aa5d68be6b70b825efa6313e44c59c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -136,6 +136,11 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./aula-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./unidade-2.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Unidade 2: Vetores e matrizes com NumPy</span></a>
   </div>
 </li>
@@ -180,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#encontro-14" id="toc-encontro-14" class="nav-link" data-scroll-target="#encontro-14">Encontro 14: Produto escalar</a></li>
   <li><a href="#encontro-15" id="toc-encontro-15" class="nav-link" data-scroll-target="#encontro-15">Encontro 15: Matrizes como tabelas</a></li>
   <li><a href="#encontro-16" id="toc-encontro-16" class="nav-link" data-scroll-target="#encontro-16">Encontro 16: Multiplicar matrizes</a></li>
-  <li><a href="#encontro-17" id="toc-encontro-17" class="nav-link" data-scroll-target="#encontro-17">Encontro 17: Imagens são matrizes</a></li>
+  <li><a href="#encontro-17" id="toc-encontro-17" class="nav-link" data-scroll-target="#encontro-17">Encontro 17: Laboratório 3: imagens são matrizes</a></li>
   <li><a href="#encontro-18" id="toc-encontro-18" class="nav-link" data-scroll-target="#encontro-18">Encontro 18: Sistemas lineares</a></li>
   <li><a href="#encontro-19" id="toc-encontro-19" class="nav-link" data-scroll-target="#encontro-19">Encontro 19: Avaliação 2: vetores e matrizes</a></li>
   <li><a href="#encontro-20" id="toc-encontro-20" class="nav-link" data-scroll-target="#encontro-20">Encontro 20: Oficina: matrizes em movimento e retomada</a></li>
@@ -209,110 +214,116 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Organizar números em vetores e matrizes e dar sentido às operações. Matrizes só aparecem em Matemática II, no 2º ano, por isso a unidade começa do zero.</p>
-<p>Encontros 11 a 20 · 20 horas · 1ª etapa</p>
-<section id="encontro-11" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-11">Encontro 11: O que é um vetor?</h2>
-<p><strong>Objetivo:</strong> Representar um vetor como lista ordenada e como seta no plano.</p>
-<ul>
-<li><strong>Conceito:</strong> Duas leituras do mesmo objeto: dados e deslocamento. A ordem das componentes importa.</li>
-<li><strong>Laboratório:</strong> Devolutiva da Avaliação 1. Criar vetores em NumPy e desenhá-los com <code>quiver</code>; descrever um colega por três números e discutir o que ficou de fora.</li>
-<li><strong>Fechamento:</strong> Desenhar no papel o vetor que o código criou.</li>
-</ul>
-</section>
-<section id="encontro-12" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-12">Encontro 12: Somar e esticar vetores</h2>
-<p><strong>Objetivo:</strong> Somar vetores e multiplicar por um número, no papel e no código.</p>
-<ul>
-<li><strong>Conceito:</strong> Soma como caminhos em sequência; multiplicação por escalar como mudança de tamanho ou de sentido.</li>
-<li><strong>Laboratório:</strong> Programar o percurso de um drone em etapas e desenhar cada deslocamento e o resultado final.</li>
-<li><strong>Fechamento:</strong> Encontrar o vetor que leva o drone de volta ao início.</li>
-</ul>
-</section>
-<section id="encontro-13" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-13">Encontro 13: O tamanho de um vetor</h2>
-<p><strong>Objetivo:</strong> Calcular e interpretar a norma de um vetor.</p>
-<ul>
-<li><strong>Conceito:</strong> Do teorema de Pitágoras à norma: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">‖</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow><mo>=</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\lVert v\rVert=\sqrt{x^2+y^2}</annotation></semantics></math>. Extensão para três ou mais componentes.</li>
-<li><strong>Laboratório:</strong> Calcular a norma passo a passo e conferir com <code>np.linalg.norm</code>; comparar o caminho percorrido com a distância até o início.</li>
-<li><strong>Fechamento:</strong> Achar três vetores diferentes com norma 5.</li>
-</ul>
-</section>
-<section id="encontro-14" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-14">Encontro 14: Produto escalar</h2>
-<p><strong>Objetivo:</strong> Calcular o produto escalar e interpretá-lo como soma ponderada.</p>
-<ul>
-<li><strong>Conceito:</strong> Multiplicar componentes correspondentes e somar. Exemplo: média ponderada. A mesma conta aparece em um neurônio artificial.</li>
-<li><strong>Laboratório:</strong> Calcular médias com pesos, dar nota a filmes conforme preferências e observar o sinal do resultado ao girar um dos vetores.</li>
-<li><strong>Fechamento:</strong> Quando o resultado é zero? Investigar com setas perpendiculares.</li>
-</ul>
-</section>
-<section id="encontro-15" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-15">Encontro 15: Matrizes como tabelas</h2>
-<p><strong>Objetivo:</strong> Criar matrizes, localizar elementos e fazer soma e transposta.</p>
-<ul>
-<li><strong>Conceito:</strong> Linhas, colunas e formato; soma de matrizes; o que a transposta troca.</li>
-<li><strong>Laboratório:</strong> Organizar notas de uma turma fictícia em uma matriz; obter médias por estudante e por prova; somar matrizes de vendas.</li>
-<li><strong>Fechamento:</strong> Prever o formato (<code>shape</code>) de cinco matrizes.</li>
-</ul>
-</section>
-<section id="encontro-16" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-16">Encontro 16: Multiplicar matrizes</h2>
-<p><strong>Objetivo:</strong> Multiplicar matrizes e reconhecer quando a conta é possível.</p>
-<ul>
-<li><strong>Conceito:</strong> Cada elemento do resultado é um produto escalar. Formatos compatíveis e matriz identidade.</li>
-<li><strong>Laboratório:</strong> Fazer um caso 2×2 à mão e conferir com <code>@</code>; calcular a média ponderada da turma toda de uma vez.</li>
-<li><strong>Fechamento:</strong> Testar se <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BA</annotation></semantics></math> dão o mesmo resultado.</li>
-</ul>
-</section>
-<section id="encontro-17" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-17">Encontro 17: Imagens são matrizes</h2>
-<p><strong>Objetivo:</strong> Abrir uma imagem como matriz e alterá-la com operações numéricas.</p>
-<ul>
-<li><strong>Conceito:</strong> Pixel como número; tons de cinza de 0 a 255; imagem colorida como três matrizes.</li>
-<li><strong>Laboratório:</strong> Criar um desenho em pixels; abrir uma foto sem rostos; recortar, clarear, inverter e transpor.</li>
-<li><strong>Fechamento:</strong> Mostrar uma imagem alterada para a turma descobrir qual operação foi usada.</li>
-</ul>
-</section>
-<section id="encontro-18" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-18">Encontro 18: Sistemas lineares</h2>
-<p><strong>Objetivo:</strong> Escrever um sistema 2×2 como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Ax=b</annotation></semantics></math> e resolvê-lo no computador.</p>
-<ul>
-<li><strong>Conceito:</strong> Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.</li>
-<li><strong>Laboratório:</strong> Resolver um problema de ingressos à mão, no gráfico e com <code>np.linalg.solve</code>; observar o que ocorre com retas paralelas.</li>
-<li><strong>Fechamento:</strong> Conferir a solução multiplicando <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> por <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Montar uma folha de resumo de uma página para consulta na avaliação.</li>
-</ul>
-</section>
-<section id="encontro-19" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-19">Encontro 19: Avaliação 2: vetores e matrizes</h2>
-<p><strong>Objetivo:</strong> Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.</p>
-<ul>
-<li><strong>Conceito:</strong> Parte escrita, sem computador: contas pequenas e interpretação (40 min).</li>
-<li><strong>Laboratório:</strong> Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.</li>
-<li><strong>Fechamento:</strong> Autoavaliação e registro das dúvidas que ficaram.</li>
-</ul>
-</section>
-<section id="encontro-20" class="level2">
-<h2 class="anchored" data-anchor-id="encontro-20">Encontro 20: Oficina: matrizes em movimento e retomada</h2>
-<p><strong>Objetivo:</strong> Usar matrizes para transformar figuras e retomar o que ficou pendente.</p>
-<ul>
-<li><strong>Conceito:</strong> Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.</li>
-<li><strong>Laboratório:</strong> Devolutiva da Avaliação 2 e estações de retomada, conforme a dificuldade de cada grupo. Em seguida, transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito.</li>
-<li><strong>Fechamento:</strong> Balanço do semestre e combinados de recuperação paralela.</li>
-</ul>
+<p>Organizar números em vetores e matrizes e dar sentido às operações.</p>
+<p>2ª etapa · Encontros 11 a 20 · 14/04 a 23/06</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Encontro flexível
+<span class="screen-reader-only">Nota</span>Relação com as outras disciplinas
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.</p>
+<p>Não há repetição com <strong>Matemática I</strong>, que não trata de matrizes. <strong>Física I</strong> estuda soma, decomposição e escalar por vetor no movimento; aqui o foco é o vetor como dado. Em <strong>Programação</strong>, listas aparecem na mesma época e ajudam a entender arrays.</p>
 </div>
 </div>
+<section id="encontro-11" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-11">Encontro 11: O que é um vetor?</h2>
+<p><strong>Objetivo:</strong> Representar um vetor como lista ordenada e como seta.</p>
+<ul>
+<li><strong>Conceito:</strong> Duas leituras do mesmo objeto: dado e deslocamento.</li>
+<li><strong>Atividade:</strong> Devolutiva da Avaliação 1. Descrever objetos por dois números, desenhá-los como setas e discutir o que ficou de fora.</li>
+<li><strong>Fechamento:</strong> Os vetores <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,3)</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,2)</annotation></semantics></math> são iguais?</li>
+<li><strong>Interativo:</strong> Arrastar a ponta da seta e ver os números mudarem.</li>
+</ul>
+</section>
+<section id="encontro-12" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-12">Encontro 12: Somar e esticar vetores</h2>
+<p><strong>Objetivo:</strong> Somar vetores e multiplicar por um número.</p>
+<ul>
+<li><strong>Conceito:</strong> Soma como caminhos em sequência; escalar como mudança de tamanho ou de sentido.</li>
+<li><strong>Atividade:</strong> Planejar no papel quadriculado a rota de um drone e conferir no projetor.</li>
+<li><strong>Fechamento:</strong> Encontrar o vetor que leva o drone de volta.</li>
+<li><strong>Interativo:</strong> Rota do drone com vetores encadeados.</li>
+</ul>
+</section>
+<section id="encontro-13" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-13">Encontro 13: O tamanho de um vetor</h2>
+<p><strong>Objetivo:</strong> Calcular e interpretar a norma.</p>
+<ul>
+<li><strong>Conceito:</strong> Do teorema de Pitágoras a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">‖</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow><mo>=</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\lVert v\rVert=\sqrt{x^2+y^2}</annotation></semantics></math>, e depois a três ou mais componentes.</li>
+<li><strong>Atividade:</strong> Calcular normas à mão e comparar o caminho percorrido com a distância em linha reta em um mapa.</li>
+<li><strong>Fechamento:</strong> Achar três vetores diferentes com norma 5.</li>
+</ul>
+</section>
+<section id="encontro-14" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-14">Encontro 14: Produto escalar</h2>
+<p><strong>Objetivo:</strong> Calcular o produto escalar como soma ponderada.</p>
+<ul>
+<li><strong>Conceito:</strong> Multiplicar componentes correspondentes e somar. A mesma conta aparece na média ponderada e em um neurônio artificial.</li>
+<li><strong>Atividade:</strong> Dar nota a filmes conforme preferências; investigar o sinal ao girar uma das setas.</li>
+<li><strong>Fechamento:</strong> Quando o resultado é zero?</li>
+<li><strong>Interativo:</strong> Girar uma seta e acompanhar o sinal do produto escalar.</li>
+</ul>
+</section>
+<section id="encontro-15" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-15">Encontro 15: Matrizes como tabelas</h2>
+<p><strong>Objetivo:</strong> Localizar elementos, somar e transpor matrizes.</p>
+<ul>
+<li><strong>Conceito:</strong> Linhas, colunas e formato.</li>
+<li><strong>Atividade:</strong> Montar com cartões uma matriz de notas fictícias, somar duas tabelas e transpor trocando os cartões de lugar.</li>
+<li><strong>Fechamento:</strong> Prever o formato de cinco matrizes.</li>
+</ul>
+</section>
+<section id="encontro-16" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-16">Encontro 16: Multiplicar matrizes</h2>
+<p><strong>Objetivo:</strong> Multiplicar matrizes e reconhecer quando a conta é possível.</p>
+<ul>
+<li><strong>Conceito:</strong> Cada resultado é um produto escalar de linha por coluna. Matriz identidade.</li>
+<li><strong>Atividade:</strong> Resolver casos 2×2 em dupla e calcular a média ponderada de uma turma fictícia de uma vez.</li>
+<li><strong>Fechamento:</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> e <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BA</annotation></semantics></math> dão o mesmo resultado?</li>
+<li><strong>Interativo:</strong> Multiplicação passo a passo, com linha e coluna destacadas.</li>
+</ul>
+</section>
+<section id="encontro-17" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-17">Encontro 17: Laboratório 3: imagens são matrizes</h2>
+<p><strong>Objetivo:</strong> Alterar uma imagem com operações numéricas.</p>
+<ul>
+<li><strong>Conceito:</strong> Tons de cinza de 0 a 255; imagem colorida como três matrizes.</li>
+<li><strong>Atividade:</strong> Abrir uma foto sem rostos em NumPy, recortar, clarear, inverter e transpor. Entrega em dupla.</li>
+<li><strong>Fechamento:</strong> A turma descobre qual operação foi usada em cada imagem.</li>
+</ul>
+</section>
+<section id="encontro-18" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-18">Encontro 18: Sistemas lineares</h2>
+<p><strong>Objetivo:</strong> Escrever um sistema 2×2 como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Ax=b</annotation></semantics></math> e interpretar a solução.</p>
+<ul>
+<li><strong>Conceito:</strong> Duas condições ao mesmo tempo; solução como encontro de retas; casos sem solução única.</li>
+<li><strong>Atividade:</strong> Resolver um problema de ingressos à mão e no gráfico; ver no projetor a resolução com <code>np.linalg.solve</code>.</li>
+<li><strong>Fechamento:</strong> Conferir a solução multiplicando <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> por <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Montar uma folha de resumo para a avaliação.</li>
+<li><strong>Interativo:</strong> Mover duas retas e observar um, nenhum ou infinitos encontros.</li>
+</ul>
+</section>
+<section id="encontro-19" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-19">Encontro 19: Avaliação 2: vetores e matrizes</h2>
+<p><strong>Objetivo:</strong> Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.</p>
+<ul>
+<li><strong>Conceito:</strong> Orientações.</li>
+<li><strong>Atividade:</strong> Avaliação escrita individual, com contas pequenas e interpretação, com consulta à folha de resumo.</li>
+<li><strong>Fechamento:</strong> Autoavaliação e registro das dúvidas.</li>
+</ul>
+</section>
+<section id="encontro-20" class="level2">
+<h2 class="anchored" data-anchor-id="encontro-20">Encontro 20: Oficina: matrizes em movimento e retomada</h2>
+<p><strong>Objetivo:</strong> Usar matrizes para transformar figuras e retomar o que ficou pendente.</p>
+<ul>
+<li><strong>Conceito:</strong> Uma matriz pode ampliar, refletir ou girar pontos.</li>
+<li><strong>Atividade:</strong> Devolutiva da Avaliação 2 e estações de retomada. Em seguida, descobrir a matriz por trás de cada transformação.</li>
+<li><strong>Fechamento:</strong> Balanço do semestre.</li>
+<li><strong>Interativo:</strong> Alterar os quatro números da matriz e ver a figura se transformar.</li>
+</ul>
 
 
 </section>
@@ -820,8 +831,8 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Página">
   <div class="nav-page nav-page-previous">
-      <a href="./unidade-1.html" class="pagination-link" aria-label="Unidade 1: Python como ferramenta para estudar matemática">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Unidade 1: Python como ferramenta para estudar matemática</span></span>
+      <a href="./aula-01.html" class="pagination-link" aria-label="Aula 1: Onde está a matemática da IA?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Aula 1: Onde está a matemática da IA?</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
