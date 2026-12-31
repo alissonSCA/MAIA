@@ -1,16 +1,14 @@
----
-title: "Unidade 2: Vetores e matrizes com NumPy"
----
+# Plano da Unidade 2: Vetores e matrizes com NumPy {.unnumbered}
 
 Organizar números em vetores e matrizes e dar sentido às operações.
 
-2ª etapa · Encontros 11 a 20 · 14/04 a 23/06
+2ª etapa · Aulas 11 a 20 · 14/04 a 23/06
 
 ::: {.callout-note title="Relação com as outras disciplinas"}
 Não há repetição com **Matemática I**, que não trata de matrizes. **Física I** estuda soma, decomposição e escalar por vetor no movimento; aqui o foco é o vetor como dado. Em **Programação**, listas aparecem na mesma época e ajudam a entender arrays.
 :::
 
-## Encontro 11: O que é um vetor? {#encontro-11}
+## Aula 11: O que é um vetor? {#encontro-11}
 
 **Objetivo:** Representar um vetor como lista ordenada e como seta.
 
@@ -19,7 +17,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Fechamento:** Os vetores $(2,3)$ e $(3,2)$ são iguais?
 - **Interativo:** Arrastar a ponta da seta e ver os números mudarem.
 
-## Encontro 12: Somar e esticar vetores {#encontro-12}
+## Aula 12: Somar e esticar vetores {#encontro-12}
 
 **Objetivo:** Somar vetores e multiplicar por um número.
 
@@ -28,7 +26,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Fechamento:** Encontrar o vetor que leva o drone de volta.
 - **Interativo:** Rota do drone com vetores encadeados.
 
-## Encontro 13: O tamanho de um vetor {#encontro-13}
+## Aula 13: O tamanho de um vetor {#encontro-13}
 
 **Objetivo:** Calcular e interpretar a norma.
 
@@ -36,7 +34,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Atividade:** Calcular normas à mão e comparar o caminho percorrido com a distância em linha reta em um mapa.
 - **Fechamento:** Achar três vetores diferentes com norma 5.
 
-## Encontro 14: Produto escalar {#encontro-14}
+## Aula 14: Produto escalar {#encontro-14}
 
 **Objetivo:** Calcular o produto escalar como soma ponderada.
 
@@ -45,7 +43,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Fechamento:** Quando o resultado é zero?
 - **Interativo:** Girar uma seta e acompanhar o sinal do produto escalar.
 
-## Encontro 15: Matrizes como tabelas {#encontro-15}
+## Aula 15: Matrizes como tabelas {#encontro-15}
 
 **Objetivo:** Localizar elementos, somar e transpor matrizes.
 
@@ -53,7 +51,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Atividade:** Montar com cartões uma matriz de notas fictícias, somar duas tabelas e transpor trocando os cartões de lugar.
 - **Fechamento:** Prever o formato de cinco matrizes.
 
-## Encontro 16: Multiplicar matrizes {#encontro-16}
+## Aula 16: Multiplicar matrizes {#encontro-16}
 
 **Objetivo:** Multiplicar matrizes e reconhecer quando a conta é possível.
 
@@ -62,7 +60,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Fechamento:** $AB$ e $BA$ dão o mesmo resultado?
 - **Interativo:** Multiplicação passo a passo, com linha e coluna destacadas.
 
-## Encontro 17: Laboratório 3: imagens são matrizes {#encontro-17}
+## Aula 17: Laboratório 3: imagens são matrizes {#encontro-17}
 
 **Objetivo:** Alterar uma imagem com operações numéricas.
 
@@ -70,7 +68,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Atividade:** Abrir uma foto sem rostos em NumPy, recortar, clarear, inverter e transpor. Entrega em dupla.
 - **Fechamento:** A turma descobre qual operação foi usada em cada imagem.
 
-## Encontro 18: Sistemas lineares {#encontro-18}
+## Aula 18: Sistemas lineares {#encontro-18}
 
 **Objetivo:** Escrever um sistema 2×2 como $Ax=b$ e interpretar a solução.
 
@@ -79,7 +77,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Fechamento:** Conferir a solução multiplicando $A$ por $x$. Montar uma folha de resumo para a avaliação.
 - **Interativo:** Mover duas retas e observar um, nenhum ou infinitos encontros.
 
-## Encontro 19: Avaliação 2: vetores e matrizes {#encontro-19}
+## Aula 19: Avaliação 2: vetores e matrizes {#encontro-19}
 
 **Objetivo:** Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.
 
@@ -87,7 +85,7 @@ Não há repetição com **Matemática I**, que não trata de matrizes. **Físic
 - **Atividade:** Avaliação escrita individual, com contas pequenas e interpretação, com consulta à folha de resumo.
 - **Fechamento:** Autoavaliação e registro das dúvidas.
 
-## Encontro 20: Oficina: matrizes em movimento e retomada {#encontro-20}
+## Aula 20: Oficina: matrizes em movimento e retomada {#encontro-20}
 
 **Objetivo:** Usar matrizes para transformar figuras e retomar o que ficou pendente.
 

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 1 · Onde está a matemática da IA?</title>
+<link rel="stylesheet" href="base.css">
+</head>
+<body data-rodape="Matemática para IA · Aula 1" data-passos="① ver|② comparar|③ prever">
+<div id="stage">
+
+<section class="slide cover" data-cap="Capa">
+  <div class="circ" style="left:1470px;top:-285px;width:610px;height:610px;background:var(--mint)"></div>
+  <div class="circ" style="left:1460px;top:620px;width:620px;height:620px;background:var(--peach)"></div>
+  <div class="circ" style="left:1358px;top:672px;width:265px;height:265px;background:var(--ice)"></div>
+  <div style="position:absolute;left:122px;top:303px;width:125px;height:10px;background:var(--green)"></div>
+  <div style="position:absolute;left:122px;top:350px;width:1230px;font-size:76px;font-weight:700;color:var(--green);line-height:92px">Onde está a<br>matemática da IA?</div>
+  <div style="position:absolute;left:122px;top:640px;font-size:30px;color:var(--ink)">Aula 1</div>
+  <div style="position:absolute;left:122px;top:881px;font-size:29px;font-weight:700">Matemática para IA</div>
+  <div style="position:absolute;left:122px;top:940px;font-size:23px;color:var(--gray)">IFCE Campus Maranguape · Técnico Integrado em Inteligência Artificial</div>
+  <img src="ifce.png" alt="IFCE" style="position:absolute;left:1660px;top:714px;width:137px;height:121px;object-fit:contain">
+</section>
+
+<section class="slide" data-cap="O problema">
+  <h1>O que estas três coisas têm em comum?</h1>
+  <div class="cd ice" style="left:122px;top:270px;width:530px;height:300px"><b class="t">uma foto</b>O celular encontra o rosto e desfoca o fundo.</div>
+  <div class="cd mint" style="left:695px;top:270px;width:530px;height:300px"><b class="t">um filme</b>O aplicativo recomenda algo “parecido com você”.</div>
+  <div class="cd peach" style="left:1268px;top:270px;width:530px;height:300px"><b class="t">uma nota</b>Um programa prevê quanto alguém vai tirar.</div>
+  <p class="frag" style="position:absolute;left:122px;top:620px;margin:0;font-size:38px;color:var(--ink)">O computador não vê, não gosta e não adivinha.</p>
+  <p class="frag" style="position:absolute;left:122px;top:710px;margin:0;font-size:46px;font-weight:700;color:var(--red)">Então, com que números ele trabalha?</p>
+</section>
+
+<section class="slide" data-cap="Roteiro">
+  <h1>O caminho de hoje</h1>
+  <div class="cd ice" style="left:122px;top:260px;width:800px;height:300px"><b class="t">① ver</b>Uma imagem vira uma <b>tabela de números</b>.</div>
+  <div class="cd mint" style="left:962px;top:260px;width:800px;height:300px"><b class="t">② comparar</b>Um gosto vira um <b>ponto</b>, e parecido vira perto.</div>
+  <div class="cd peach" style="left:122px;top:600px;width:800px;height:300px"><b class="t">③ prever</b>Uma <b>regra</b> prevê, e o erro diz se ela é boa.</div>
+  <div class="cd" style="left:962px;top:600px;width:800px;height:300px;background:var(--pale)"><b class="t">no fim</b>Uma atividade curta, sem nota, para eu conhecer a turma.</div>
+</section>
+
+<section class="slide" data-passo="1" data-cap="A imagem é uma tabela (interativo)">
+  <h1>Uma imagem é uma tabela de números</h1>
+  <div class="faixa math">0 = preto &nbsp;·&nbsp; 255 = branco &nbsp;·&nbsp; no meio, os cinzas</div>
+  <div class="grade" id="g4" style="left:122px;top:330px;width:600px;height:600px"></div>
+  <div class="card ice" style="left:780px;top:320px;width:1018px;height:630px;padding:10px 26px">
+    <p>Clique em um quadradinho para mudar o tom.</p>
+    <div><button class="btn full" id="n4">mostrar os números</button><button class="btn" id="i4">inverter</button><button class="btn" id="c4">somar 60</button><button class="btn" id="r4">recomeçar</button></div>
+    <p class="msg" id="m4"></p>
+    <p class="frag">São 8 linhas e 8 colunas: <b>64 números</b>.</p>
+    <p class="frag">Essa tabela se chama <b class="green">matriz</b>. Ela é o assunto da Unidade 2.</p>
+  </div>
+</section>
+
+<section class="slide" data-passo="1" data-cap="Mudar a imagem é fazer conta">
+  <h1>Mudar a imagem é fazer conta</h1>
+  <div class="faixa math">inverter: novo = 255 − antigo</div>
+  <div class="card ice" style="left:122px;top:320px;width:800px;height:620px;padding:20px 26px">
+    <table class="r math" style="width:100%;font-size:34px"><tr><th>antigo</th><th>conta</th><th>novo</th></tr>
+      <tr><td>0</td><td>255 − 0</td><td><b>255</b></td></tr>
+      <tr class="frag"><td>85</td><td>255 − 85</td><td><b>170</b></td></tr>
+      <tr class="frag"><td>200</td><td>255 − 200</td><td><b>55</b></td></tr></table>
+  </div>
+  <div class="cd mint frag" style="left:983px;top:340px;width:815px;height:200px"><b class="t">a mesma conta para todos</b>O computador repete a subtração nos 64 quadradinhos.</div>
+  <div class="cd peach frag" style="left:983px;top:580px;width:815px;height:240px"><b class="t">cuidado</b>O tom vai só até 255. Somando 60 a 230 daria 290, então o valor <b>para em 255</b>.</div>
+</section>
+
+<section class="slide" data-passo="1" data-cap="Sua vez: imagem">
+  <h1>Sua vez</h1>
+  <div class="faixa math">novo = 255 − antigo</div>
+  <div class="card ice" style="left:122px;top:320px;width:1676px;height:200px;padding:14px 26px">
+    <p>1) Um quadradinho vale 90. Quanto ele vale depois de inverter?</p>
+    <p>2) E se inverter duas vezes?</p>
+  </div>
+  <div class="frag fq card keep mint" style="left:122px;top:540px;width:1676px;height:400px;padding:36px 46px">
+    <p class="math">1) 255 − 90 = <b>165</b></p>
+    <p class="math">2) 255 − 165 = <b>90</b></p>
+    <p>Inverter duas vezes devolve a imagem original.</p>
+  </div>
+</section>
+
+<section class="slide" data-passo="2" data-cap="Um gosto vira um ponto">
+  <h1>Um gosto vira um ponto</h1>
+  <div class="faixa math">Bia: ação 4, comédia 2 → (4, 2)</div>
+  <div class="card ice" style="left:122px;top:310px;width:780px;height:640px;padding:20px 26px">
+    <p>Qual filme está mais <b>perto</b> da Bia?</p>
+    <p class="frag math" style="font-size:29px" data-with=".b1">Fuga Total (5, 1): anda 1 e 1<br>√(1² + 1²) = √2 ≈ <b class="green">1,41</b></p>
+    <p class="frag math" style="font-size:29px" data-with=".b2">Dupla Confusão (4, 4): anda 0 e 2<br>√(0² + 2²) = <b>2</b></p>
+    <p class="frag" style="font-size:32px">É o <b>teorema de Pitágoras</b>: a distância é a hipotenusa.</p>
+    <p class="frag" style="font-size:32px">Recomendação: <b class="green">Fuga Total</b>.</p>
+  </div>
+  <svg class="plot" id="p7" style="left:920px;top:310px" width="880" height="640"></svg>
+</section>
+
+<section class="slide" data-passo="2" data-cap="Qual filme é o seu? (interativo)">
+  <h1>Qual filme é o seu?</h1>
+  <div class="faixa">Desafio: encontre um gosto em que dois filmes empatam</div>
+  <div class="ctl" style="left:122px;top:305px;width:760px">
+    <label class="math" id="va8" for="a8"></label><input type="range" id="a8" min="0" max="5" step="0.5" value="4">
+    <label class="math" id="vc8" for="c8"></label><input type="range" id="c8" min="0" max="5" step="0.5" value="2">
+  </div>
+  <div class="card ice" style="left:122px;top:530px;width:780px;height:420px;padding:0">
+    <table class="r math" style="font-size:26px;width:100%" id="t8"></table>
+    <p class="msg green" id="m8" style="min-height:0"></p>
+  </div>
+  <svg class="plot" id="p8" style="left:920px;top:310px" width="880" height="640"></svg>
+</section>
+
+<section class="slide" data-passo="2" data-cap="Sua vez: distância">
+  <h1>Sua vez</h1>
+  <div class="card ice" style="left:122px;top:250px;width:1676px;height:260px;padding:14px 26px">
+    <p>Caio deu <b class="math">(1, 2)</b>: ação 1, comédia 2.</p>
+    <p>1) Qual a distância até Tarde Calma <b class="math">(1, 1)</b>? E até Rir é Fácil <b class="math">(1, 5)</b>?</p>
+    <p>2) O que essas duas notas <b>não</b> dizem sobre o gosto dele?</p>
+  </div>
+  <div class="frag fq card keep mint" style="left:122px;top:540px;width:1676px;height:400px;padding:36px 46px">
+    <p class="math">1) Tarde Calma: <b>1</b> &nbsp;·&nbsp; Rir é Fácil: <b>3</b> → recomendação: Tarde Calma</p>
+    <p>2) Idioma, duração, terror, animação… Só entra na conta o que virou número. <b>Quem escolhe as características é uma pessoa.</b></p>
+  </div>
+</section>
+
+<section class="slide" data-passo="3" data-cap="Uma regra que prevê">
+  <h1>Uma regra que faz previsões</h1>
+  <div class="faixa math">previsão da nota = 1 · horas + 3</div>
+  <div class="card ice" style="left:122px;top:310px;width:780px;height:640px;padding:20px 26px">
+    <table class="r math" style="font-size:27px;width:100%;margin-top:0">
+      <tr><th>horas</th><th>previsão</th><th>nota real</th><th>erro</th></tr>
+      <tr><td>1</td><td>4</td><td>3</td><td><b>1</b></td></tr>
+      <tr class="frag" data-with=".e2"><td>2</td><td>5</td><td>5</td><td><b>0</b></td></tr>
+      <tr class="frag" data-with=".e3"><td>3</td><td>6</td><td>5</td><td><b>1</b></td></tr></table>
+    <p class="frag" style="font-size:31px;margin-top:22px">Aqui, <b>erro = previsão − nota real</b>.</p>
+    <p class="frag" style="font-size:31px">Dados inventados. A regra é um <b>modelo</b>: ajuda a prever, mas não garante a nota de ninguém.</p>
+  </div>
+  <svg class="plot" id="p10" style="left:920px;top:310px" width="880" height="640"></svg>
+</section>
+
+<section class="slide" data-passo="3" data-cap="Ajuste a reta (interativo)">
+  <h1>Ajuste a reta</h1>
+  <div class="faixa math" id="f11"></div>
+  <div class="ctl" style="left:122px;top:305px;width:760px">
+    <label class="math" id="va11" for="a11"></label><input type="range" id="a11" min="-1" max="3" step="0.1" value="0">
+    <label class="math" id="vb11" for="b11"></label><input type="range" id="b11" min="0" max="8" step="0.1" value="7">
+  </div>
+  <div class="card ice" style="left:122px;top:540px;width:780px;height:410px;padding:0">
+    <p>Média dos erros ao quadrado: <b class="math orange" id="e11"></b></p>
+    <p>Menor até agora: <b class="math" id="l11"></b></p>
+    <button class="btn" id="r11">recomeçar</button>
+    <p class="msg" id="m11" style="min-height:0"></p>
+  </div>
+  <svg class="plot" id="p11" style="left:920px;top:310px" width="880" height="640"></svg>
+</section>
+
+<section class="slide" data-passo="3" data-cap="Pausa">
+  <h1>Pausa: responda antes de seguir</h1>
+  <div class="faixa math">previsão da nota = 1 · horas + 3</div>
+  <div class="card ice" style="left:122px;top:320px;width:1676px;height:200px;padding:14px 26px">
+    <p>1) Qual é a previsão para 4 horas? A nota real foi 6. Qual foi o erro?</p>
+    <p>2) Dá para usar a regra com 20 horas?</p>
+  </div>
+  <div class="frag fq card keep mint" style="left:122px;top:540px;width:1676px;height:400px;padding:36px 46px">
+    <p class="math">1) previsão: 1 · 4 + 3 = <b>7</b> &nbsp;·&nbsp; erro: 7 − 6 = <b>1</b></p>
+    <p>2) A conta dá <b>23</b>, mas a nota vai só até 10. Fazer a conta não torna a previsão válida.</p>
+  </div>
+</section>
+
+<section class="slide" data-cap="De volta à pergunta">
+  <h1>De volta à pergunta</h1>
+  <div style="position:absolute;left:118px;top:250px;width:1664px;height:120px;background:var(--green);border-radius:15px;color:#fff;font-size:34px;font-weight:700;padding:16px 46px;box-sizing:border-box;line-height:1.35">Com que números a IA trabalha? <span style="font-weight:400">Com os que alguém escolheu para representar uma imagem, um gosto ou uma nota.</span></div>
+  <div style="position:absolute;left:118px;top:400px;width:1664px;height:400px;background:var(--mint);border-radius:40px;padding:44px 58px;box-sizing:border-box;font-size:34px;font-weight:700;line-height:76px">
+    ① Imagem → tabela de números (matriz)<br>
+    ② Gosto → ponto (vetor); parecido → perto<br>
+    ③ Previsão → regra; aprender → diminuir o erro<br>
+    Tudo isso volta ao longo do ano, com calma</div>
+  <div style="position:absolute;left:118px;top:830px;width:1664px;text-align:center;font-size:42px;font-weight:700;color:var(--green)">Agora: atividade no papel · Próxima: Aula 2</div>
+</section>
+
+</div>
+<div id="help">← → navegar · F tela cheia · escreva em qualquer lugar · C cor · E borracha · H esconde a barra da lousa</div>
+
+<script src="lousa.js"></script>
+<script src="base.js"></script>
+<script>
+// ---------- imagem 8 × 8 ----------
+(()=>{const T=[0,85,170,255],INI=['00000000','00333300','03000030','03200230','03000030','03022030','00333300','00000000'].map(l=>[...l].map(c=>T[+c])).flat();
+  let M=[...INI],nums=false;const g=svgEl('g4'),m=svgEl('m4');g.style.gridTemplateColumns='repeat(8,1fr)';
+  const B=M.map((_,i)=>{const b=document.createElement('button');b.type='button';b.onclick=()=>{const p=T.findIndex(t=>t>M[i]);M[i]=p<0?0:T[p];r();
+    m.textContent=`linha ${Math.floor(i/8)+1}, coluna ${i%8+1}: vale ${M[i]}`;};g.appendChild(b);return b;});
+  function r(){B.forEach((b,i)=>{const v=M[i];b.style.background=`rgb(${v},${v},${v})`;b.style.color=v>127?'#000':'#fff';b.textContent=nums?v:'';b.setAttribute('aria-label',`linha ${Math.floor(i/8)+1}, coluna ${i%8+1}, valor ${v}`);});
+    svgEl('n4').textContent=nums?'esconder os números':'mostrar os números';}
+  svgEl('n4').onclick=()=>{nums=!nums;r();};
+  svgEl('i4').onclick=()=>{M=M.map(v=>255-v);m.textContent='cada valor virou 255 − valor';r();};
+  svgEl('c4').onclick=()=>{M=M.map(v=>Math.min(255,v+60));m.textContent='+60 em todos, parando em 255';r();};
+  svgEl('r4').onclick=()=>{M=[...INI];m.textContent='';r();};r();})();
+
+// ---------- filmes ----------
+const FILMES=[['Fuga Total',5,1],['Rir é Fácil',1,5],['Dupla Confusão',4,4],['Tarde Calma',1,1]];
+const pFil=id=>plot(svgEl(id),{xr:[-0.3,5.9],yr:[-0.3,5.7],ticksX:[1,2,3,4,5],ticksY:[1,2,3,4,5],title:'cada filme é um ponto',xl:'',yl:'comédia'});
+const ptsFil=P=>tx(P,5.9,0,'ação',NAVY,22,'end',36,-12)+FILMES.map(([n,a,c])=>P.pt(a,c,GREEN,n,false,a>3?-14:16,a===5?40:-16)).join('');
+(()=>{const P=pFil('p7');P.draw({top:ptsFil(P)+
+  `<g class="frag b1">${P.seg(4,2,5,2)}${P.seg(5,2,5,1)}${P.seg(4,2,5,1,ORANGE,5,'')}${tx(P,5,1.5,'1',GRAY,22,'start',10,8)}${tx(P,4.5,2,'1',GRAY,22,'middle',0,-10)}</g>`+
+  `<g class="frag b2">${P.seg(4,2,4,4,BLUE,5,'')}${tx(P,4,3,'2',BLUE,22,'end',-12,8)}</g>`+P.pt(4,2,NAVY,'Bia',false,-16,8)});})();
+(()=>{const a=svgEl('a8'),c=svgEl('c8');function r(){const x=+a.value,y=+c.value;svgEl('va8').textContent='ação = '+F(x,1);svgEl('vc8').textContent='comédia = '+F(y,1);
+  const o=FILMES.map(([n,p,q])=>({n,p,q,d:(p-x)**2+(q-y)**2})).sort((u,v)=>u.d-v.d),e=o.filter(f=>f.d===o[0].d);
+  const P=pFil('p8');P.draw({top:e.map(f=>P.seg(x,y,f.p,f.q,ORANGE,4,'8 6')).join('')+ptsFil(P)+P.pt(x,y,ORANGE,'você',false,x>0.8?-16:16,x>0.8?8:34)});
+  svgEl('t8').innerHTML='<tr><th>filme</th><th>distância</th></tr>'+o.map(f=>`<tr><td>${f.n}</td><td>${f.d===o[0].d?'<b class="green">':'<b>'}${F(Math.sqrt(f.d),2)}</b></td></tr>`).join('');
+  svgEl('m8').textContent=e.length>1?'empate: '+e.map(f=>f.n).join(' e '):'recomendação: '+o[0].n;}
+  a.oninput=c.oninput=r;r();})();
+
+// ---------- reta ----------
+const DADOS=[[1,3],[2,5],[3,5],[4,7],[5,7],[6,9]];
+const pNota=(id,t)=>plot(svgEl(id),{xr:[-0.3,7],yr:[-0.4,10.4],ticksX:[1,2,3,4,5,6],ticksY:[2,4,6,8,10],title:t,xl:'h',yl:'nota'});
+(()=>{const P=pNota('p10','horas de estudo e nota (dados inventados)');const er=(x,y)=>P.seg(x,x+3,x,y,ORANGE,5,'');
+  P.draw({clip:P.curve(x=>x+3,0,7,GREEN,5)+er(1,3)+`<g class="frag e3">${er(3,5)}</g>`,
+    top:P.pt(1,3,NAVY,'',false)+tx(P,1,3.5,'erro 1',ORANGE,22,'start',14,8)+`<g class="frag e2">${P.pt(2,5,NAVY)}</g><g class="frag e3">${P.pt(3,5,NAVY)}${tx(P,3,5.5,'erro 1',ORANGE,22,'start',14,8)}</g>`});})();
+(()=>{const a=svgEl('a11'),b=svgEl('b11'),E=(p,q)=>DADOS.reduce((s,[x,y])=>s+(p*x+q-y)**2,0)/6;let ot=1e9,me=1e9;
+  for(let i=-10;i<=30;i++)for(let j=0;j<=80;j++)ot=Math.min(ot,E(i/10,j/10));
+  function r(){const p=+a.value,q=+b.value,e=E(p,q);me=Math.min(me,e);svgEl('va11').textContent='a = '+F(p,1);svgEl('vb11').textContent='b = '+F(q,1);
+    svgEl('f11').textContent=`previsão da nota = ${F(p,1)} · horas + ${F(q,1)}`;svgEl('e11').textContent=F(e,2);svgEl('l11').textContent=F(me,2);
+    const P=pNota('p11','as barras laranja são os erros');P.draw({clip:DADOS.map(([x,y])=>P.seg(x,p*x+q,x,y,ORANGE,5,'')).join('')+P.curve(x=>p*x+q,0,7,GREEN,5),top:DADOS.map(([x,y])=>P.pt(x,y,NAVY)).join('')});
+    svgEl('m11').innerHTML=e<=ot+1e-9?'<span class="green">é o menor possível com estes controles</span>':e<ot+0.15?'<span class="green">muito perto do melhor</span>':'<span class="orange">ainda dá para diminuir</span>';}
+  a.oninput=b.oninput=r;svgEl('r11').onclick=()=>{a.value=0;b.value=7;me=1e9;r();};r();})();
+</script>
+<script src="navegacao.js"></script>
+</body>
+</html>

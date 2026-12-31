@@ -1,12 +1,10 @@
----
-title: "Projeto Integrador"
----
+# Projeto Integrador {.unnumbered}
 
-Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente. O trabalho no computador se concentra nos laboratórios dos encontros 37 e 39, a partir de um notebook-modelo.
+Em equipes de 3 ou 4, os estudantes escolhem uma pergunta e percorrem, em um único notebook, o caminho completo da disciplina: dados, vetores e matrizes, visualização, distância ou similaridade e ajuste por gradiente descendente. O trabalho no computador se concentra nos laboratórios das aulas 37 e 39, a partir de um notebook-modelo.
 
 ## Etapas
 
-| Encontro | Entrega |
+| Aula | Entrega |
 |:--:|:----------------|
 | 29 | Equipes formadas, tema e pergunta |
 | 30 | Proposta: pergunta, dados e divisão de tarefas |

@@ -8,11 +8,13 @@ Disciplina do 1º ano do Curso Técnico Integrado em Inteligência Artificial do
 
 **https://alissonsca.github.io/MAIA/**
 
+O site é um livro-texto on-line: cada aula é um capítulo, com texto, quadros interativos, exemplos resolvidos, exercícios de fixação e slides. Os capítulos são publicados ao longo do ano.
+
 ## Sobre a disciplina
 
-São 80 horas em 40 encontros semanais de 2 horas, em quatro etapas. A maior parte acontece em sala, com papel e páginas interativas; seis encontros são no laboratório, com Python, NumPy e Matplotlib.
+São 80 horas em 40 aulas semanais de 2 horas, em quatro etapas. A maior parte acontece em sala, com papel e páginas interativas; seis aulas são no laboratório, com Python, NumPy e Matplotlib.
 
-| Etapa | Encontros | Tema |
+| Etapa e unidade | Aulas | Tema |
 |:-------:|:-----:|:-----|
 | 1 | 1 a 10 | Python como ferramenta para estudar matemática |
 | 2 | 11 a 20 | Vetores e matrizes com NumPy |
@@ -23,6 +25,7 @@ São 80 horas em 40 encontros semanais de 2 horas, em quatro etapas. A maior par
 
 - `livro/`: os textos do site, em Quarto (`.qmd`)
 - `livro/interativos/`: os scripts das partes interativas
-- `materiais/`: notebooks, dados e slides das aulas
+- `materiais/slides/`: os slides (abra pelo site para usar no navegador)
+- `materiais/`: notebooks e dados das aulas
 
-Ao mudar algo em `livro/` na `main`, a ação "Gerar o livro" atualiza o site. Para gerar no computador: `bash livro/publicar.sh`.
+Veja como editar em [COMO-EDITAR.md](COMO-EDITAR.md). Ao mudar algo em `livro/` na `main`, a ação "Gerar o livro" atualiza o site. Para gerar no computador: `bash livro/publicar.sh`.

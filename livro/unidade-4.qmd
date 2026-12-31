@@ -1,16 +1,14 @@
----
-title: "Unidade 4: Otimização e fundamentos matemáticos de Machine Learning"
----
+# Plano da Unidade 4: Otimização e fundamentos matemáticos de Machine Learning {.unnumbered}
 
 Entender o que significa um modelo “aprender”: medir o erro e ajustar números para diminuí-lo. Não exige derivadas.
 
-4ª etapa · Encontros 31 a 40 · 2027.2
+4ª etapa · Aulas 31 a 40 · 2027.2
 
 ::: {.callout-note title="Relação com as outras disciplinas"}
 A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; aqui viram gráfico do custo, sem refazer fórmulas do vértice. **Programação** apresenta NumPy e Matplotlib no fim do ano, quando a turma já os terá usado aqui.
 :::
 
-## Encontro 31: Modelo, previsão e erro {#encontro-31}
+## Aula 31: Modelo, previsão e erro {#encontro-31}
 
 **Objetivo:** Medir o quanto uma reta erra.
 
@@ -19,7 +17,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Por que não basta somar os erros com sinal?
 - **Interativo:** Reta móvel com os quadrados dos erros desenhados.
 
-## Encontro 32: Procurar o menor custo {#encontro-32}
+## Aula 32: Procurar o menor custo {#encontro-32}
 
 **Objetivo:** Relacionar o valor de um parâmetro ao custo.
 
@@ -27,7 +25,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Atividade:** Cada grupo calcula o custo para um valor de $a$; a turma junta os pontos e desenha a curva.
 - **Fechamento:** E se houvesse mil parâmetros?
 
-## Encontro 33: Inclinação: para que lado descer? {#encontro-33}
+## Aula 33: Inclinação: para que lado descer? {#encontro-33}
 
 **Objetivo:** Estimar a inclinação de uma curva e usar seu sinal.
 
@@ -36,7 +34,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Inclinação positiva: para que lado ir? Entrega do projeto: dados em matriz.
 - **Interativo:** Zoom em um ponto da curva até ela parecer uma reta.
 
-## Encontro 34: Gradiente descendente em uma variável {#encontro-34}
+## Aula 34: Gradiente descendente em uma variável {#encontro-34}
 
 **Objetivo:** Executar o método e acompanhar a convergência.
 
@@ -45,7 +43,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Começar de outro ponto muda o destino?
 - **Interativo:** Descida passo a passo na curva, com a queda do custo.
 
-## Encontro 35: O tamanho do passo {#encontro-35}
+## Aula 35: O tamanho do passo {#encontro-35}
 
 **Objetivo:** Avaliar o efeito da taxa de aprendizado.
 
@@ -54,7 +52,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Diagnosticar três gráficos de custo.
 - **Interativo:** A mesma descida, com controle da taxa.
 
-## Encontro 36: Dois parâmetros e o gradiente {#encontro-36}
+## Aula 36: Dois parâmetros e o gradiente {#encontro-36}
 
 **Objetivo:** Interpretar o gradiente como seta de maior subida.
 
@@ -63,7 +61,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Entrega do projeto: gráficos e análise de proximidade.
 - **Interativo:** Mapa de curvas de nível com a seta do gradiente.
 
-## Encontro 37: Laboratório 5: regressão linear {#encontro-37}
+## Aula 37: Laboratório 5: regressão linear {#encontro-37}
 
 **Objetivo:** Ajustar uma reta a dados por gradiente descendente.
 
@@ -71,7 +69,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Atividade:** Completar o notebook do ajuste, comparar com `np.polyfit` e fazer uma previsão. As equipes já usam os dados do projeto.
 - **Fechamento:** Até onde dá para confiar na previsão?
 
-## Encontro 38: A matemática nas IAs de hoje {#encontro-38}
+## Aula 38: A matemática nas IAs de hoje {#encontro-38}
 
 **Objetivo:** Reconhecer vetores, similaridade e otimização em sistemas atuais.
 
@@ -80,7 +78,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Fechamento:** Ligar cada unidade a um exemplo real.
 - **Interativo:** Mapa de palavras: escolher uma e ver as mais próximas.
 
-## Encontro 39: Laboratório 6: oficina do projeto {#encontro-39}
+## Aula 39: Laboratório 6: oficina do projeto {#encontro-39}
 
 **Objetivo:** Concluir e revisar o notebook do projeto.
 
@@ -88,7 +86,7 @@ A parábola e seu ponto mínimo já devem ter sido vistos em **Matemática I**; 
 - **Atividade:** Trabalho em equipe e troca de notebooks para revisão com a lista de critérios.
 - **Fechamento:** Entregar o notebook que executa do início ao fim.
 
-## Encontro 40: Apresentação dos projetos {#encontro-40}
+## Aula 40: Apresentação dos projetos {#encontro-40}
 
 **Objetivo:** Apresentar e defender as escolhas matemáticas do projeto.
 

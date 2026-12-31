@@ -1,25 +1,23 @@
----
-title: "Unidade 1: Python como ferramenta para estudar matemática"
----
+# Plano da Unidade 1: Python como ferramenta para estudar matemática {.unnumbered}
 
 Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do zero. A linguagem é ensinada em Programação e Engenharia de Software; aqui ela serve para fazer perguntas de matemática.
 
-1ª etapa · Encontros 1 a 10 · 27/01 a 07/04
+1ª etapa · Aulas 1 a 10 · 27/01 a 07/04
 
 ::: {.callout-note title="Relação com as outras disciplinas"}
 **Matemática I** trata de conceito de função, domínio, zeros, sinal e inequações. Aqui, só usamos a função como modelo e observamos o efeito dos parâmetros. **Programação** ensina variáveis, condições, laços e funções. Aqui, os alunos leem e modificam trechos curtos já prontos.
 :::
 
-## Encontro 1: Onde está a matemática da IA? {#encontro-01}
+## Aula 1: Onde está a matemática da IA? {#encontro-01}
 
 **Objetivo:** Reconhecer que imagens, gostos e previsões viram números.
 
 - **Conceito:** Três perguntas: como o computador vê uma imagem, compara gostos e faz uma previsão?
 - **Atividade:** Explorar as três situações no projetor e refazer uma no papel quadriculado. Depois, diagnóstico curto, sem nota: porcentagem, potências, plano cartesiano e leitura de gráficos.
 - **Fechamento:** Cada estudante escreve um exemplo de IA do cotidiano e os números que ela usaria.
-- **Interativo:** Desenho em pixels, comparador de gostos e reta de previsão ([aula pronta](aula-01.qmd)).
+- **Interativo:** Desenho em pixels, comparador de gostos e reta de previsão ([capítulo](aula-01.qmd)).
 
-## Encontro 2: Modelos: uma regra que faz previsões {#encontro-02}
+## Aula 2: Modelos: uma regra que faz previsões {#encontro-02}
 
 **Objetivo:** Usar uma regra simples para prever e reconhecer entrada, saída e parâmetros.
 
@@ -27,7 +25,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Atividade:** Em grupos, criar no papel uma regra para o preço de uma corrida ou de um lanche, trocar com outro grupo e testar. Traduzir a regra para uma linha de Python.
 - **Fechamento:** O que na sua regra é entrada e o que é parâmetro?
 
-## Encontro 3: Laboratório 1: o notebook como caderno {#encontro-03}
+## Aula 3: Laboratório 1: o notebook como caderno {#encontro-03}
 
 **Objetivo:** Executar, alterar e comentar um notebook pronto.
 
@@ -35,7 +33,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Atividade:** Mudar valores de um modelo pronto, ler mensagens de erro e gerar o primeiro gráfico. Observar por que `0.1 + 0.2` não mostra exatamente `0.3`.
 - **Fechamento:** Salvar o notebook com uma previsão que deu errado e a explicação.
 
-## Encontro 4: Muitos números de uma vez {#encontro-04}
+## Aula 4: Muitos números de uma vez {#encontro-04}
 
 **Objetivo:** Localizar e selecionar elementos em uma sequência de números.
 
@@ -44,7 +42,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Fechamento:** Escrever a seleção que devolve os três últimos números.
 - **Interativo:** Fila de números: escolher início, fim e passo e ver quais elementos acendem.
 
-## Encontro 5: Uma conta para todos {#encontro-05}
+## Aula 5: Uma conta para todos {#encontro-05}
 
 **Objetivo:** Prever o resultado de uma operação aplicada a todos os elementos.
 
@@ -52,7 +50,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Atividade:** Converter temperaturas e reajustar preços à mão, em tabela, e comparar com a linha única em NumPy mostrada no projetor.
 - **Fechamento:** Quantas contas uma linha de código substituiu?
 
-## Encontro 6: Gráficos que explicam e gráficos que enganam {#encontro-06}
+## Aula 6: Gráficos que explicam e gráficos que enganam {#encontro-06}
 
 **Objetivo:** Ler e criticar um gráfico a partir da escala e dos eixos.
 
@@ -61,7 +59,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Fechamento:** Uma frase que o gráfico permite dizer e outra que ele não permite.
 - **Interativo:** Mudar a escala do eixo e ver a mesma informação parecer diferente.
 
-## Encontro 7: O que cada parâmetro muda {#encontro-07}
+## Aula 7: O que cada parâmetro muda {#encontro-07}
 
 **Objetivo:** Comparar o crescimento afim, quadrático e exponencial ao variar parâmetros.
 
@@ -70,7 +68,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Fechamento:** Associar três situações reais à forma de crescimento.
 - **Interativo:** Curvas com controles deslizantes e curva-alvo.
 
-## Encontro 8: Laboratório 2: arrays e gráficos {#encontro-08}
+## Aula 8: Laboratório 2: arrays e gráficos {#encontro-08}
 
 **Objetivo:** Usar NumPy e Matplotlib para comparar modelos.
 
@@ -78,7 +76,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Atividade:** Completar um notebook com lacunas: criar valores de $x$, calcular três modelos e desenhá-los na mesma figura. Entrega em dupla.
 - **Fechamento:** Explicar em duas frases qual modelo cresce mais rápido e a partir de onde.
 
-## Encontro 9: Decidir e repetir {#encontro-09}
+## Aula 9: Decidir e repetir {#encontro-09}
 
 **Objetivo:** Interpretar um limite de decisão e uma busca por tentativas.
 
@@ -87,7 +85,7 @@ Ler e alterar cálculos e gráficos feitos em Python, sem precisar programar do 
 - **Fechamento:** Quem escolhe o limite, e quem é afetado pelo erro? Revisão para a avaliação.
 - **Interativo:** Filtro com limite móvel e contagem de erros.
 
-## Encontro 10: Avaliação 1: modelos, sequências e gráficos {#encontro-10}
+## Aula 10: Avaliação 1: modelos, sequências e gráficos {#encontro-10}
 
 **Objetivo:** Mostrar compreensão de modelos, arrays, gráficos e parâmetros.
 

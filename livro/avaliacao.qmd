@@ -1,6 +1,4 @@
----
-title: "Avaliação"
----
+# Avaliação {.unnumbered}
 
 São quatro etapas no ano, com pelo menos duas avaliações em cada uma. **Os pesos abaixo são uma proposta e serão confirmados no início das aulas.**
 
@@ -8,14 +6,14 @@ São quatro etapas no ano, com pelo menos duas avaliações em cada uma. **Os pe
 
 | Etapa | Instrumento | Quando | Peso |
 |:--:|:-------------|:---|:--:|
-| 1ª | Avaliação 1, escrita | Encontro 10 (07/04) | 60% |
-| 1ª | Produção da etapa: laboratórios 1 e 2 e registros de aula | Encontros 1 a 9 | 40% |
-| 2ª | Avaliação 2, escrita | Encontro 19 (16/06) | 60% |
-| 2ª | Produção da etapa: laboratório 3 e registros de aula | Encontros 11 a 18 | 40% |
-| 3ª | Avaliação 3, escrita | Encontro 30 | 60% |
-| 3ª | Produção da etapa: laboratório 4 e registros de aula | Encontros 21 a 29 | 40% |
-| 4ª | Projeto Integrador | Encontros 29 a 40 | 60% |
-| 4ª | Verificação escrita curta e laboratório 5 | Encontros 36 e 37 | 40% |
+| 1ª | Avaliação 1, escrita | Aula 10 (07/04) | 60% |
+| 1ª | Produção da etapa: laboratórios 1 e 2 e registros de aula | Aulas 1 a 9 | 40% |
+| 2ª | Avaliação 2, escrita | Aula 19 (16/06) | 60% |
+| 2ª | Produção da etapa: laboratório 3 e registros de aula | Aulas 11 a 18 | 40% |
+| 3ª | Avaliação 3, escrita | Aula 30 | 60% |
+| 3ª | Produção da etapa: laboratório 4 e registros de aula | Aulas 21 a 29 | 40% |
+| 4ª | Projeto Integrador | Aulas 29 a 40 | 60% |
+| 4ª | Verificação escrita curta e laboratório 5 | Aulas 36 e 37 | 40% |
 
 ## Aprovação
 

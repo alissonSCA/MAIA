@@ -1,14 +1,12 @@
----
-title: "Cronograma 2027"
----
+# Cronograma 2027 {.unnumbered}
 
-São 40 encontros de 2 horas, às quartas-feiras à tarde, a partir de 27 de janeiro. O ano tem quatro etapas, duas por semestre, e cada etapa corresponde a uma unidade. Seis encontros acontecem no laboratório de informática; os demais, em sala.
+São 40 aulas de 2 horas, às quartas-feiras à tarde, a partir de 27 de janeiro. O ano tem quatro etapas, duas por semestre, e cada etapa corresponde a uma unidade. Seis aulas acontecem no laboratório de informática; as demais, em sala.
 
-No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes). As datas dos encontros 21 a 40 entram quando sair o calendário de 2027.2.
+No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes). As datas das aulas 21 a 40 entram quando sair o calendário de 2027.2.
 
 ## 1ª etapa · Unidade 1: Python como ferramenta para estudar matemática
 
-| Encontro | Data | Tema | Local |
+| Aula | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
 | 1 | 27/01 | [Onde está a matemática da IA?](unidade-1.qmd#encontro-01) | Sala |
 | 2 | 03/02 | [Modelos: uma regra que faz previsões](unidade-1.qmd#encontro-02) | Sala |
@@ -23,7 +21,7 @@ No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes)
 
 ## 2ª etapa · Unidade 2: Vetores e matrizes com NumPy
 
-| Encontro | Data | Tema | Local |
+| Aula | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
 | 11 | 14/04 | [O que é um vetor?](unidade-2.qmd#encontro-11) | Sala |
 | 12 | 28/04 | [Somar e esticar vetores](unidade-2.qmd#encontro-12) | Sala |
@@ -38,7 +36,7 @@ No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes)
 
 ## 3ª etapa · Unidade 3: Distância, similaridade e representação vetorial de dados
 
-| Encontro | Data | Tema | Local |
+| Aula | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
 | 21 | 2027.2 | [Dados como vetores](unidade-3.qmd#encontro-21) | Sala |
 | 22 | 2027.2 | [Muitas dimensões](unidade-3.qmd#encontro-22) | Sala |
@@ -53,7 +51,7 @@ No primeiro semestre não há aula em 10/02 (Carnaval) nem em 21/04 (Tiradentes)
 
 ## 4ª etapa · Unidade 4: Otimização e fundamentos matemáticos de Machine Learning
 
-| Encontro | Data | Tema | Local |
+| Aula | Data | Tema | Local |
 |:--:|:--:|:-----------------|:---|
 | 31 | 2027.2 | [Modelo, previsão e erro](unidade-4.qmd#encontro-31) | Sala |
 | 32 | 2027.2 | [Procurar o menor custo](unidade-4.qmd#encontro-32) | Sala |

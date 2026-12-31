@@ -75,6 +75,6 @@
     $('rt-va').textContent = br(a); $('rt-vb').textContent = br(b); $('rt-e').textContent = br(e, 2); $('rt-m').textContent = br(melhor, 2);
     for (const [k, v] of [['x1', RX(0)], ['y1', RY(b)], ['x2', RX(7)], ['y2', RY(7 * a + b)]]) ret.setAttribute(k, v);
     P.forEach(([x, y], i) => { for (const [k, v] of [['x1', RX(x)], ['x2', RX(x)], ['y1', RY(y)], ['y2', RY(a * x + b)]]) er[i].setAttribute(k, v); });
-    $('rt-msg').textContent = e <= otimo + 1e-9 ? 'Este é o menor erro possível com estes controles!' : e < otimo + 0.15 ? 'Muito perto do melhor ajuste.' : 'Dá para diminuir o erro. Mude um número de cada vez.'; };
+    $('rt-msg').textContent = e <= otimo + 1e-9 ? 'Este é o menor valor possível com estes controles!' : e < otimo + 0.15 ? 'Muito perto do melhor ajuste.' : 'Dá para diminuir o erro. Mude um número de cada vez.'; };
   $('rt-a').oninput = $('rt-b').oninput = reta; reta();
 })();
