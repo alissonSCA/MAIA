@@ -8,8 +8,8 @@ A avaliação é contínua e acompanha as duas etapas do ano, com pelo menos dua
 
 | Etapa | Instrumento | Quando | Peso |
 |:--:|:-------------|:---|:--:|
-| 1ª | Avaliação 1: Python e funções | Encontro 10 | 40% |
-| 1ª | Avaliação 2: vetores e matrizes | Encontro 20 | 40% |
+| 1ª | Avaliação 1: Python e funções | Encontro 10 (07/04) | 40% |
+| 1ª | Avaliação 2: vetores e matrizes | Encontro 19 (16/06) | 40% |
 | 1ª | Caderno de laboratório | Encontros 1 a 20 | 20% |
 | 2ª | Avaliação 3: distância e similaridade | Encontro 30 | 40% |
 | 2ª | Projeto Integrador | Encontros 29 a 40 | 40% |

@@ -68,24 +68,24 @@ Encontros 11 a 20 · 20 horas · 1ª etapa
 
 - **Conceito:** Duas condições ao mesmo tempo; solução como encontro de duas retas; casos sem solução única.
 - **Laboratório:** Resolver um problema de ingressos à mão, no gráfico e com `np.linalg.solve`; observar o que ocorre com retas paralelas.
-- **Fechamento:** Conferir a solução multiplicando $A$ por $x$.
+- **Fechamento:** Conferir a solução multiplicando $A$ por $x$. Montar uma folha de resumo de uma página para consulta na avaliação.
 
-## Encontro 19: Oficina: matrizes em movimento {#encontro-19}
-
-**Objetivo:** Usar matrizes para transformar figuras e consolidar a unidade.
-
-- **Conceito:** Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.
-- **Laboratório:** Transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito. Segunda parte: estações de revisão conforme a dificuldade de cada grupo.
-- **Fechamento:** Montar uma folha de resumo de uma página para consulta na avaliação.
-
-::: {.callout-note title="Encontro flexível"}
-Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
-:::
-
-## Encontro 20: Avaliação 2: vetores e matrizes {#encontro-20}
+## Encontro 19: Avaliação 2: vetores e matrizes {#encontro-19}
 
 **Objetivo:** Resolver e interpretar problemas com vetores, matrizes, imagens e sistemas.
 
 - **Conceito:** Parte escrita, sem computador: contas pequenas e interpretação (40 min).
 - **Laboratório:** Parte prática no notebook: uma matriz de dados ou imagem e um sistema linear.
-- **Fechamento:** Fechamento da 1ª etapa e combinados de recuperação paralela.
+- **Fechamento:** Autoavaliação e registro das dúvidas que ficaram.
+
+## Encontro 20: Oficina: matrizes em movimento e retomada {#encontro-20}
+
+**Objetivo:** Usar matrizes para transformar figuras e retomar o que ficou pendente.
+
+- **Conceito:** Uma matriz pode ampliar, refletir ou girar um conjunto de pontos.
+- **Laboratório:** Devolutiva da Avaliação 2 e estações de retomada, conforme a dificuldade de cada grupo. Em seguida, transformar uma figura feita de pontos e descobrir a matriz usada em cada efeito.
+- **Fechamento:** Balanço do semestre e combinados de recuperação paralela.
+
+::: {.callout-note title="Encontro flexível"}
+Se a turma precisar de mais tempo, parte deste encontro pode virar retomada.
+:::

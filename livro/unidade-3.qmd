@@ -11,7 +11,7 @@ Encontros 21 a 30 · 20 horas · 2ª etapa
 **Objetivo:** Transformar objetos em vetores escolhendo características.
 
 - **Conceito:** Linha é um objeto, coluna é uma característica. Escolher características é uma decisão humana.
-- **Laboratório:** Devolutiva da Avaliação 2. A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.
+- **Laboratório:** A turma monta uma tabela de músicas ou filmes com notas de 0 a 5 e a converte em matriz.
 - **Fechamento:** Que informação importante não coube nos números?
 
 ## Encontro 22: Muitas dimensões {#encontro-22}
